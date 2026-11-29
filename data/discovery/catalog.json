@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T08:11:46.267Z",
+  "updatedAt": "2026-11-29T21:07:52.095Z",
   "works": {
     "v69315": {
       "id": "v69315",
@@ -283958,10 +283958,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:24.699Z",
-          "nextAttemptAt": "2026-11-29T17:52:24.699Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:19.196Z",
+          "nextAttemptAt": "2026-11-30T18:12:19.196Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -284157,10 +284157,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:25.325Z",
-          "nextAttemptAt": "2026-11-29T17:52:25.325Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:24.497Z",
+          "nextAttemptAt": "2026-11-30T18:12:24.497Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -284628,10 +284628,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:25.943Z",
-          "nextAttemptAt": "2026-11-29T17:52:25.943Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:29.808Z",
+          "nextAttemptAt": "2026-11-30T18:12:29.808Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -284815,10 +284815,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:26.555Z",
-          "nextAttemptAt": "2026-11-29T17:52:26.555Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:35.116Z",
+          "nextAttemptAt": "2026-11-30T18:12:35.116Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -285275,10 +285275,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:27.179Z",
-          "nextAttemptAt": "2026-11-29T17:52:27.179Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:40.419Z",
+          "nextAttemptAt": "2026-11-30T18:12:40.419Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -285471,10 +285471,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:27.793Z",
-          "nextAttemptAt": "2026-11-29T17:52:27.793Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:45.744Z",
+          "nextAttemptAt": "2026-11-30T18:12:45.744Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -285698,10 +285698,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:28.416Z",
-          "nextAttemptAt": "2026-11-29T17:52:28.416Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:51.087Z",
+          "nextAttemptAt": "2026-11-30T18:12:51.087Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -285868,10 +285868,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:29.367Z",
-          "nextAttemptAt": "2026-11-29T17:52:29.367Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:56.829Z",
+          "nextAttemptAt": "2026-11-30T18:12:56.829Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -286089,10 +286089,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:29.984Z",
-          "nextAttemptAt": "2026-11-29T17:52:29.984Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:02.164Z",
+          "nextAttemptAt": "2026-11-30T18:13:02.164Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -286231,10 +286231,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:30.608Z",
-          "nextAttemptAt": "2026-11-29T17:52:30.608Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:07.470Z",
+          "nextAttemptAt": "2026-11-30T18:13:07.470Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -286417,10 +286417,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:31.238Z",
-          "nextAttemptAt": "2026-11-29T17:52:31.238Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:12.777Z",
+          "nextAttemptAt": "2026-11-30T18:13:12.777Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -286598,10 +286598,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:31.848Z",
-          "nextAttemptAt": "2026-11-29T17:52:31.848Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:18.094Z",
+          "nextAttemptAt": "2026-11-30T18:13:18.094Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -286767,10 +286767,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:32.466Z",
-          "nextAttemptAt": "2026-11-29T17:52:32.466Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:23.555Z",
+          "nextAttemptAt": "2026-11-30T18:13:23.555Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -287010,10 +287010,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:33.093Z",
-          "nextAttemptAt": "2026-11-29T17:52:33.093Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:28.889Z",
+          "nextAttemptAt": "2026-11-30T18:13:28.889Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -287129,10 +287129,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:33.733Z",
-          "nextAttemptAt": "2026-11-29T17:52:33.733Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:34.216Z",
+          "nextAttemptAt": "2026-11-30T18:13:34.216Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -287336,10 +287336,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:34.344Z",
-          "nextAttemptAt": "2026-11-29T17:52:34.344Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:39.525Z",
+          "nextAttemptAt": "2026-11-30T18:13:39.525Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -287890,10 +287890,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:34.963Z",
-          "nextAttemptAt": "2026-11-29T17:52:34.963Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:44.841Z",
+          "nextAttemptAt": "2026-11-30T18:13:44.841Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -288057,10 +288057,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:35.872Z",
-          "nextAttemptAt": "2026-11-29T17:52:35.872Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:50.489Z",
+          "nextAttemptAt": "2026-11-30T18:13:50.489Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -288284,10 +288284,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:36.487Z",
-          "nextAttemptAt": "2026-11-29T17:52:36.487Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:53:55.800Z",
+          "nextAttemptAt": "2026-11-30T18:13:55.800Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -288389,10 +288389,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:37.098Z",
-          "nextAttemptAt": "2026-11-29T17:52:37.098Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:01.128Z",
+          "nextAttemptAt": "2026-11-30T18:14:01.128Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -288616,10 +288616,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:37.716Z",
-          "nextAttemptAt": "2026-11-29T17:52:37.716Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:06.436Z",
+          "nextAttemptAt": "2026-11-30T18:14:06.436Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -289375,10 +289375,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:38.334Z",
-          "nextAttemptAt": "2026-11-29T17:52:38.334Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:12.386Z",
+          "nextAttemptAt": "2026-11-30T18:14:12.386Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -289634,10 +289634,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:38.956Z",
-          "nextAttemptAt": "2026-11-29T17:52:38.956Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:17.683Z",
+          "nextAttemptAt": "2026-11-30T18:14:17.683Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -290064,10 +290064,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:39.573Z",
-          "nextAttemptAt": "2026-11-29T17:52:39.573Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:22.988Z",
+          "nextAttemptAt": "2026-11-30T18:14:22.988Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -290339,10 +290339,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:40.212Z",
-          "nextAttemptAt": "2026-11-29T17:52:40.212Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:28.304Z",
+          "nextAttemptAt": "2026-11-30T18:14:28.304Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -290947,10 +290947,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:40.839Z",
-          "nextAttemptAt": "2026-11-29T17:52:40.839Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:33.610Z",
+          "nextAttemptAt": "2026-11-30T18:14:33.610Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -291169,10 +291169,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:41.459Z",
-          "nextAttemptAt": "2026-11-29T17:52:41.459Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:38.900Z",
+          "nextAttemptAt": "2026-11-30T18:14:38.900Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -291614,10 +291614,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:42.358Z",
-          "nextAttemptAt": "2026-11-29T17:52:42.358Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:44.588Z",
+          "nextAttemptAt": "2026-11-30T18:14:44.588Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -291806,10 +291806,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:42.969Z",
-          "nextAttemptAt": "2026-11-29T17:52:42.969Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:49.951Z",
+          "nextAttemptAt": "2026-11-30T18:14:49.951Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -292260,10 +292260,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:43.596Z",
-          "nextAttemptAt": "2026-11-29T17:52:43.596Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:54:55.247Z",
+          "nextAttemptAt": "2026-11-30T18:14:55.247Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -292532,10 +292532,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:44.234Z",
-          "nextAttemptAt": "2026-11-29T17:52:44.234Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:00.559Z",
+          "nextAttemptAt": "2026-11-30T18:15:00.559Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -293089,10 +293089,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:44.851Z",
-          "nextAttemptAt": "2026-11-29T17:52:44.851Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:05.882Z",
+          "nextAttemptAt": "2026-11-30T18:15:05.882Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -293338,10 +293338,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:45.468Z",
-          "nextAttemptAt": "2026-11-29T17:52:45.468Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:11.216Z",
+          "nextAttemptAt": "2026-11-30T18:15:11.216Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -293586,10 +293586,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:46.079Z",
-          "nextAttemptAt": "2026-11-29T17:52:46.079Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:16.519Z",
+          "nextAttemptAt": "2026-11-30T18:15:16.519Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -293917,10 +293917,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:46.699Z",
-          "nextAttemptAt": "2026-11-29T17:52:46.699Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:21.833Z",
+          "nextAttemptAt": "2026-11-30T18:15:21.833Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -294158,10 +294158,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:47.308Z",
-          "nextAttemptAt": "2026-11-29T17:52:47.308Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:27.152Z",
+          "nextAttemptAt": "2026-11-30T18:15:27.152Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -294556,10 +294556,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:47.916Z",
-          "nextAttemptAt": "2026-11-29T17:52:47.916Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:32.469Z",
+          "nextAttemptAt": "2026-11-30T18:15:32.469Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -294952,10 +294952,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:48.797Z",
-          "nextAttemptAt": "2026-11-29T17:52:48.797Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:38.175Z",
+          "nextAttemptAt": "2026-11-30T18:15:38.175Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -295510,10 +295510,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:49.412Z",
-          "nextAttemptAt": "2026-11-29T17:52:49.412Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:43.688Z",
+          "nextAttemptAt": "2026-11-30T18:15:43.688Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -295730,10 +295730,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:50.101Z",
-          "nextAttemptAt": "2026-11-29T17:52:50.101Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:49.004Z",
+          "nextAttemptAt": "2026-11-30T18:15:49.004Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -297707,10 +297707,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:50.717Z",
-          "nextAttemptAt": "2026-11-29T17:52:50.717Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:54.326Z",
+          "nextAttemptAt": "2026-11-30T18:15:54.326Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -297889,10 +297889,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:51.340Z",
-          "nextAttemptAt": "2026-11-29T17:52:51.340Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:55:59.643Z",
+          "nextAttemptAt": "2026-11-30T18:15:59.643Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -298133,10 +298133,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:51.969Z",
-          "nextAttemptAt": "2026-11-29T17:52:51.969Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:04.950Z",
+          "nextAttemptAt": "2026-11-30T18:16:04.950Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -298347,10 +298347,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:52.579Z",
-          "nextAttemptAt": "2026-11-29T17:52:52.579Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:10.250Z",
+          "nextAttemptAt": "2026-11-30T18:16:10.250Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -298768,10 +298768,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:53.198Z",
-          "nextAttemptAt": "2026-11-29T17:52:53.198Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:15.599Z",
+          "nextAttemptAt": "2026-11-30T18:16:15.599Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -298944,10 +298944,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:53.819Z",
-          "nextAttemptAt": "2026-11-29T17:52:53.819Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:20.918Z",
+          "nextAttemptAt": "2026-11-30T18:16:20.918Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -299131,10 +299131,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:54.437Z",
-          "nextAttemptAt": "2026-11-29T17:52:54.437Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:26.233Z",
+          "nextAttemptAt": "2026-11-30T18:16:26.233Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -299324,10 +299324,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:55.313Z",
-          "nextAttemptAt": "2026-11-29T17:52:55.313Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:31.860Z",
+          "nextAttemptAt": "2026-11-30T18:16:31.860Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -299566,10 +299566,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:55.931Z",
-          "nextAttemptAt": "2026-11-29T17:52:55.931Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:37.156Z",
+          "nextAttemptAt": "2026-11-30T18:16:37.156Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -299814,10 +299814,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:56.543Z",
-          "nextAttemptAt": "2026-11-29T17:52:56.543Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:42.457Z",
+          "nextAttemptAt": "2026-11-30T18:16:42.457Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -300022,10 +300022,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:57.160Z",
-          "nextAttemptAt": "2026-11-29T17:52:57.160Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:47.768Z",
+          "nextAttemptAt": "2026-11-30T18:16:47.768Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -300418,10 +300418,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:57.774Z",
-          "nextAttemptAt": "2026-11-29T17:52:57.774Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:53.091Z",
+          "nextAttemptAt": "2026-11-30T18:16:53.091Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -300957,10 +300957,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:58.390Z",
-          "nextAttemptAt": "2026-11-29T17:52:58.390Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:56:58.386Z",
+          "nextAttemptAt": "2026-11-30T18:16:58.386Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -301164,10 +301164,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:59.008Z",
-          "nextAttemptAt": "2026-11-29T17:52:59.008Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:03.695Z",
+          "nextAttemptAt": "2026-11-30T18:17:03.695Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -301713,10 +301713,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:59.617Z",
-          "nextAttemptAt": "2026-11-29T17:52:59.617Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:08.998Z",
+          "nextAttemptAt": "2026-11-30T18:17:08.998Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -302531,10 +302531,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:00.243Z",
-          "nextAttemptAt": "2026-11-29T17:53:00.243Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:14.305Z",
+          "nextAttemptAt": "2026-11-30T18:17:14.305Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -303082,10 +303082,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:00.854Z",
-          "nextAttemptAt": "2026-11-29T17:53:00.854Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:19.600Z",
+          "nextAttemptAt": "2026-11-30T18:17:19.600Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -303290,10 +303290,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:01.744Z",
-          "nextAttemptAt": "2026-11-29T17:53:01.744Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:25.242Z",
+          "nextAttemptAt": "2026-11-30T18:17:25.242Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -303990,10 +303990,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:02.357Z",
-          "nextAttemptAt": "2026-11-29T17:53:02.357Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:30.558Z",
+          "nextAttemptAt": "2026-11-30T18:17:30.558Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -305306,10 +305306,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:02.976Z",
-          "nextAttemptAt": "2026-11-29T17:53:02.976Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:35.857Z",
+          "nextAttemptAt": "2026-11-30T18:17:35.857Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -305463,10 +305463,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:03.600Z",
-          "nextAttemptAt": "2026-11-29T17:53:03.600Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:41.188Z",
+          "nextAttemptAt": "2026-11-30T18:17:41.188Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -308505,10 +308505,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:04.217Z",
-          "nextAttemptAt": "2026-11-29T17:53:04.217Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:46.494Z",
+          "nextAttemptAt": "2026-11-30T18:17:46.494Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -308716,10 +308716,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:04.838Z",
-          "nextAttemptAt": "2026-11-29T17:53:04.838Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:51.796Z",
+          "nextAttemptAt": "2026-11-30T18:17:51.796Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -308928,10 +308928,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:05.453Z",
-          "nextAttemptAt": "2026-11-29T17:53:05.453Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:57:57.150Z",
+          "nextAttemptAt": "2026-11-30T18:17:57.150Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -309121,10 +309121,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:06.065Z",
-          "nextAttemptAt": "2026-11-29T17:53:06.065Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:02.476Z",
+          "nextAttemptAt": "2026-11-30T18:18:02.476Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -309267,10 +309267,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:06.683Z",
-          "nextAttemptAt": "2026-11-29T17:53:06.683Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:07.833Z",
+          "nextAttemptAt": "2026-11-30T18:18:07.833Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -309486,10 +309486,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:07.295Z",
-          "nextAttemptAt": "2026-11-29T17:53:07.295Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:13.292Z",
+          "nextAttemptAt": "2026-11-30T18:18:13.292Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -309710,10 +309710,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:08.211Z",
-          "nextAttemptAt": "2026-11-29T17:53:08.211Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:19.175Z",
+          "nextAttemptAt": "2026-11-30T18:18:19.175Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -309959,10 +309959,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:08.830Z",
-          "nextAttemptAt": "2026-11-29T17:53:08.830Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:24.480Z",
+          "nextAttemptAt": "2026-11-30T18:18:24.480Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -310166,10 +310166,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:09.456Z",
-          "nextAttemptAt": "2026-11-29T17:53:09.456Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:29.785Z",
+          "nextAttemptAt": "2026-11-30T18:18:29.785Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -310379,10 +310379,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:10.074Z",
-          "nextAttemptAt": "2026-11-29T17:53:10.074Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:35.098Z",
+          "nextAttemptAt": "2026-11-30T18:18:35.098Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -310609,10 +310609,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:10.684Z",
-          "nextAttemptAt": "2026-11-29T17:53:10.684Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:40.406Z",
+          "nextAttemptAt": "2026-11-30T18:18:40.406Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -310794,10 +310794,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:11.298Z",
-          "nextAttemptAt": "2026-11-29T17:53:11.298Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:45.713Z",
+          "nextAttemptAt": "2026-11-30T18:18:45.713Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -311035,10 +311035,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:11.911Z",
-          "nextAttemptAt": "2026-11-29T17:53:11.911Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:51.028Z",
+          "nextAttemptAt": "2026-11-30T18:18:51.028Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -311222,10 +311222,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:12.529Z",
-          "nextAttemptAt": "2026-11-29T17:53:12.529Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:58:56.329Z",
+          "nextAttemptAt": "2026-11-30T18:18:56.329Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -311400,10 +311400,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:13.146Z",
-          "nextAttemptAt": "2026-11-29T17:53:13.146Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:01.795Z",
+          "nextAttemptAt": "2026-11-30T18:19:01.795Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -311588,10 +311588,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:13.770Z",
-          "nextAttemptAt": "2026-11-29T17:53:13.770Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:07.105Z",
+          "nextAttemptAt": "2026-11-30T18:19:07.105Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -311828,10 +311828,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:14.671Z",
-          "nextAttemptAt": "2026-11-29T17:53:14.671Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:12.687Z",
+          "nextAttemptAt": "2026-11-30T18:19:12.687Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -312000,10 +312000,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:15.298Z",
-          "nextAttemptAt": "2026-11-29T17:53:15.298Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:17.993Z",
+          "nextAttemptAt": "2026-11-30T18:19:17.993Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -312213,10 +312213,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:15.945Z",
-          "nextAttemptAt": "2026-11-29T17:53:15.945Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:23.301Z",
+          "nextAttemptAt": "2026-11-30T18:19:23.301Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -312449,10 +312449,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:16.581Z",
-          "nextAttemptAt": "2026-11-29T17:53:16.581Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:28.620Z",
+          "nextAttemptAt": "2026-11-30T18:19:28.620Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -312599,10 +312599,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:17.193Z",
-          "nextAttemptAt": "2026-11-29T17:53:17.193Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:33.918Z",
+          "nextAttemptAt": "2026-11-30T18:19:33.918Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -313637,10 +313637,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:17.809Z",
-          "nextAttemptAt": "2026-11-29T17:53:17.809Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:39.217Z",
+          "nextAttemptAt": "2026-11-30T18:19:39.217Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -313853,10 +313853,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:18.422Z",
-          "nextAttemptAt": "2026-11-29T17:53:18.422Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:44.517Z",
+          "nextAttemptAt": "2026-11-30T18:19:44.517Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -314065,10 +314065,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:19.041Z",
-          "nextAttemptAt": "2026-11-29T17:53:19.041Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:49.811Z",
+          "nextAttemptAt": "2026-11-30T18:19:49.811Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -314290,10 +314290,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:19.652Z",
-          "nextAttemptAt": "2026-11-29T17:53:19.652Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:59:55.298Z",
+          "nextAttemptAt": "2026-11-30T18:19:55.298Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -314476,10 +314476,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:20.267Z",
-          "nextAttemptAt": "2026-11-29T17:53:20.267Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:00.603Z",
+          "nextAttemptAt": "2026-11-30T18:20:00.603Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -314657,10 +314657,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:21.154Z",
-          "nextAttemptAt": "2026-11-29T17:53:21.154Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:06.341Z",
+          "nextAttemptAt": "2026-11-30T18:20:06.341Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -314879,10 +314879,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:21.768Z",
-          "nextAttemptAt": "2026-11-29T17:53:21.768Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:11.657Z",
+          "nextAttemptAt": "2026-11-30T18:20:11.657Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315052,10 +315052,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:22.380Z",
-          "nextAttemptAt": "2026-11-29T17:53:22.380Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:16.973Z",
+          "nextAttemptAt": "2026-11-30T18:20:16.973Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315265,10 +315265,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:23.020Z",
-          "nextAttemptAt": "2026-11-29T17:53:23.020Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:22.273Z",
+          "nextAttemptAt": "2026-11-30T18:20:22.273Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315474,10 +315474,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:23.635Z",
-          "nextAttemptAt": "2026-11-29T17:53:23.635Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:27.595Z",
+          "nextAttemptAt": "2026-11-30T18:20:27.595Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315651,10 +315651,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:24.246Z",
-          "nextAttemptAt": "2026-11-29T17:53:24.246Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:32.927Z",
+          "nextAttemptAt": "2026-11-30T18:20:32.927Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315794,10 +315794,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:24.883Z",
-          "nextAttemptAt": "2026-11-29T17:53:24.883Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:38.239Z",
+          "nextAttemptAt": "2026-11-30T18:20:38.239Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -315934,10 +315934,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:25.502Z",
-          "nextAttemptAt": "2026-11-29T17:53:25.502Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:43.566Z",
+          "nextAttemptAt": "2026-11-30T18:20:43.566Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -316099,10 +316099,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:26.137Z",
-          "nextAttemptAt": "2026-11-29T17:53:26.137Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:48.871Z",
+          "nextAttemptAt": "2026-11-30T18:20:48.871Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -316344,10 +316344,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:26.760Z",
-          "nextAttemptAt": "2026-11-29T17:53:26.760Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:54.213Z",
+          "nextAttemptAt": "2026-11-30T18:20:54.213Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -316481,10 +316481,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:27.662Z",
-          "nextAttemptAt": "2026-11-29T17:53:27.662Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:00:59.881Z",
+          "nextAttemptAt": "2026-11-30T18:20:59.881Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -316706,10 +316706,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:28.284Z",
-          "nextAttemptAt": "2026-11-29T17:53:28.284Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:05.205Z",
+          "nextAttemptAt": "2026-11-30T18:21:05.205Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -316885,10 +316885,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:28.910Z",
-          "nextAttemptAt": "2026-11-29T17:53:28.910Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:10.534Z",
+          "nextAttemptAt": "2026-11-30T18:21:10.534Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -317097,10 +317097,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:29.536Z",
-          "nextAttemptAt": "2026-11-29T17:53:29.536Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:15.842Z",
+          "nextAttemptAt": "2026-11-30T18:21:15.842Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -317287,10 +317287,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:30.152Z",
-          "nextAttemptAt": "2026-11-29T17:53:30.152Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:21.143Z",
+          "nextAttemptAt": "2026-11-30T18:21:21.143Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -317466,10 +317466,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:30.770Z",
-          "nextAttemptAt": "2026-11-29T17:53:30.770Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:26.458Z",
+          "nextAttemptAt": "2026-11-30T18:21:26.458Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -317637,10 +317637,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:31.397Z",
-          "nextAttemptAt": "2026-11-29T17:53:31.397Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:31.772Z",
+          "nextAttemptAt": "2026-11-30T18:21:31.772Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -317990,10 +317990,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:32.011Z",
-          "nextAttemptAt": "2026-11-29T17:53:32.011Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:37.070Z",
+          "nextAttemptAt": "2026-11-30T18:21:37.070Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -318181,10 +318181,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:32.624Z",
-          "nextAttemptAt": "2026-11-29T17:53:32.624Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:42.383Z",
+          "nextAttemptAt": "2026-11-30T18:21:42.383Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -318397,10 +318397,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:33.249Z",
-          "nextAttemptAt": "2026-11-29T17:53:33.249Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:47.697Z",
+          "nextAttemptAt": "2026-11-30T18:21:47.697Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -318621,10 +318621,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:34.153Z",
-          "nextAttemptAt": "2026-11-29T17:53:34.153Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:53.305Z",
+          "nextAttemptAt": "2026-11-30T18:21:53.305Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -318851,10 +318851,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:34.773Z",
-          "nextAttemptAt": "2026-11-29T17:53:34.773Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:01:58.623Z",
+          "nextAttemptAt": "2026-11-30T18:21:58.623Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319048,10 +319048,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:35.388Z",
-          "nextAttemptAt": "2026-11-29T17:53:35.388Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:03.933Z",
+          "nextAttemptAt": "2026-11-30T18:22:03.933Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319204,10 +319204,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:36.012Z",
-          "nextAttemptAt": "2026-11-29T17:53:36.012Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:09.309Z",
+          "nextAttemptAt": "2026-11-30T18:22:09.309Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319401,10 +319401,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:36.622Z",
-          "nextAttemptAt": "2026-11-29T17:53:36.622Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:14.661Z",
+          "nextAttemptAt": "2026-11-30T18:22:14.661Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319564,10 +319564,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:37.237Z",
-          "nextAttemptAt": "2026-11-29T17:53:37.237Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:19.962Z",
+          "nextAttemptAt": "2026-11-30T18:22:19.962Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319772,10 +319772,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:37.877Z",
-          "nextAttemptAt": "2026-11-29T17:53:37.877Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:25.275Z",
+          "nextAttemptAt": "2026-11-30T18:22:25.275Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -319984,10 +319984,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:38.491Z",
-          "nextAttemptAt": "2026-11-29T17:53:38.491Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:30.604Z",
+          "nextAttemptAt": "2026-11-30T18:22:30.604Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320183,10 +320183,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:39.104Z",
-          "nextAttemptAt": "2026-11-29T17:53:39.104Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:35.923Z",
+          "nextAttemptAt": "2026-11-30T18:22:35.923Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320367,10 +320367,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:39.716Z",
-          "nextAttemptAt": "2026-11-29T17:53:39.716Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:41.250Z",
+          "nextAttemptAt": "2026-11-30T18:22:41.250Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320483,10 +320483,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:40.612Z",
-          "nextAttemptAt": "2026-11-29T17:53:40.612Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:46.933Z",
+          "nextAttemptAt": "2026-11-30T18:22:46.933Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320612,10 +320612,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:41.236Z",
-          "nextAttemptAt": "2026-11-29T17:53:41.236Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:52.268Z",
+          "nextAttemptAt": "2026-11-30T18:22:52.268Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320771,10 +320771,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:41.853Z",
-          "nextAttemptAt": "2026-11-29T17:53:41.853Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:02:57.579Z",
+          "nextAttemptAt": "2026-11-30T18:22:57.579Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -320967,10 +320967,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:42.473Z",
-          "nextAttemptAt": "2026-11-29T17:53:42.473Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:02.874Z",
+          "nextAttemptAt": "2026-11-30T18:23:02.874Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -321073,10 +321073,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:43.092Z",
-          "nextAttemptAt": "2026-11-29T17:53:43.092Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:08.189Z",
+          "nextAttemptAt": "2026-11-30T18:23:08.189Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -321542,10 +321542,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:43.706Z",
-          "nextAttemptAt": "2026-11-29T17:53:43.706Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:13.525Z",
+          "nextAttemptAt": "2026-11-30T18:23:13.525Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -321768,10 +321768,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:44.323Z",
-          "nextAttemptAt": "2026-11-29T17:53:44.323Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:18.831Z",
+          "nextAttemptAt": "2026-11-30T18:23:18.831Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -321986,10 +321986,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:44.937Z",
-          "nextAttemptAt": "2026-11-29T17:53:44.937Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:24.151Z",
+          "nextAttemptAt": "2026-11-30T18:23:24.151Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -322168,10 +322168,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:45.550Z",
-          "nextAttemptAt": "2026-11-29T17:53:45.550Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:29.453Z",
+          "nextAttemptAt": "2026-11-30T18:23:29.453Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -322389,10 +322389,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:46.181Z",
-          "nextAttemptAt": "2026-11-29T17:53:46.181Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:34.768Z",
+          "nextAttemptAt": "2026-11-30T18:23:34.768Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -322589,10 +322589,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:47.078Z",
-          "nextAttemptAt": "2026-11-29T17:53:47.078Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:40.388Z",
+          "nextAttemptAt": "2026-11-30T18:23:40.388Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -322827,10 +322827,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:47.707Z",
-          "nextAttemptAt": "2026-11-29T17:53:47.707Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:45.695Z",
+          "nextAttemptAt": "2026-11-30T18:23:45.695Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -323022,10 +323022,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:48.337Z",
-          "nextAttemptAt": "2026-11-29T17:53:48.337Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:51.010Z",
+          "nextAttemptAt": "2026-11-30T18:23:51.010Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -323433,10 +323433,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:48.946Z",
-          "nextAttemptAt": "2026-11-29T17:53:48.946Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:03:56.317Z",
+          "nextAttemptAt": "2026-11-30T18:23:56.317Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -323646,10 +323646,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:49.561Z",
-          "nextAttemptAt": "2026-11-29T17:53:49.561Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:01.639Z",
+          "nextAttemptAt": "2026-11-30T18:24:01.639Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -323830,10 +323830,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:50.206Z",
-          "nextAttemptAt": "2026-11-29T17:53:50.206Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:06.957Z",
+          "nextAttemptAt": "2026-11-30T18:24:06.957Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -324044,10 +324044,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:50.826Z",
-          "nextAttemptAt": "2026-11-29T17:53:50.826Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:12.311Z",
+          "nextAttemptAt": "2026-11-30T18:24:12.311Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -324287,10 +324287,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:51.448Z",
-          "nextAttemptAt": "2026-11-29T17:53:51.448Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:17.612Z",
+          "nextAttemptAt": "2026-11-30T18:24:17.612Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -326648,10 +326648,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:52.060Z",
-          "nextAttemptAt": "2026-11-29T17:53:52.060Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:22.930Z",
+          "nextAttemptAt": "2026-11-30T18:24:22.930Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -327212,10 +327212,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:52.683Z",
-          "nextAttemptAt": "2026-11-29T17:53:52.683Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:28.236Z",
+          "nextAttemptAt": "2026-11-30T18:24:28.236Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -327366,10 +327366,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:53.590Z",
-          "nextAttemptAt": "2026-11-29T17:53:53.590Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:33.911Z",
+          "nextAttemptAt": "2026-11-30T18:24:33.911Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -327539,10 +327539,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:54.204Z",
-          "nextAttemptAt": "2026-11-29T17:53:54.204Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:39.224Z",
+          "nextAttemptAt": "2026-11-30T18:24:39.224Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -327706,10 +327706,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:54.816Z",
-          "nextAttemptAt": "2026-11-29T17:53:54.816Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:44.533Z",
+          "nextAttemptAt": "2026-11-30T18:24:44.533Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -329640,10 +329640,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:55.442Z",
-          "nextAttemptAt": "2026-11-29T17:53:55.442Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:49.865Z",
+          "nextAttemptAt": "2026-11-30T18:24:49.865Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -329866,10 +329866,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:56.072Z",
-          "nextAttemptAt": "2026-11-29T17:53:56.072Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:04:55.202Z",
+          "nextAttemptAt": "2026-11-30T18:24:55.202Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -330089,10 +330089,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:56.693Z",
-          "nextAttemptAt": "2026-11-29T17:53:56.693Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:00.508Z",
+          "nextAttemptAt": "2026-11-30T18:25:00.508Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -330306,10 +330306,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:57.311Z",
-          "nextAttemptAt": "2026-11-29T17:53:57.311Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:05.833Z",
+          "nextAttemptAt": "2026-11-30T18:25:05.833Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -330502,10 +330502,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:57.925Z",
-          "nextAttemptAt": "2026-11-29T17:53:57.925Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:11.148Z",
+          "nextAttemptAt": "2026-11-30T18:25:11.148Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -330618,10 +330618,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:58.542Z",
-          "nextAttemptAt": "2026-11-29T17:53:58.542Z",
-          "failures": 27,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:16.477Z",
+          "nextAttemptAt": "2026-11-30T18:25:16.477Z",
+          "failures": 28,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -356364,10 +356364,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:33:59.163Z",
-          "nextAttemptAt": "2026-11-29T17:53:59.163Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:21.800Z",
+          "nextAttemptAt": "2026-11-30T18:25:21.800Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -356604,10 +356604,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:00.045Z",
-          "nextAttemptAt": "2026-11-29T17:54:00.045Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:27.470Z",
+          "nextAttemptAt": "2026-11-30T18:25:27.470Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -357229,10 +357229,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:00.667Z",
-          "nextAttemptAt": "2026-11-29T17:54:00.667Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:32.778Z",
+          "nextAttemptAt": "2026-11-30T18:25:32.778Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -357425,10 +357425,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:01.284Z",
-          "nextAttemptAt": "2026-11-29T17:54:01.284Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:38.084Z",
+          "nextAttemptAt": "2026-11-30T18:25:38.084Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -357663,10 +357663,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:01.908Z",
-          "nextAttemptAt": "2026-11-29T17:54:01.908Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:43.396Z",
+          "nextAttemptAt": "2026-11-30T18:25:43.396Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -357842,10 +357842,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:02.519Z",
-          "nextAttemptAt": "2026-11-29T17:54:02.519Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:48.702Z",
+          "nextAttemptAt": "2026-11-30T18:25:48.702Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -358071,10 +358071,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:03.145Z",
-          "nextAttemptAt": "2026-11-29T17:54:03.145Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:54.020Z",
+          "nextAttemptAt": "2026-11-30T18:25:54.020Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -358449,10 +358449,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:03.779Z",
-          "nextAttemptAt": "2026-11-29T17:54:03.779Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:05:59.334Z",
+          "nextAttemptAt": "2026-11-30T18:25:59.334Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -358614,10 +358614,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:04.450Z",
-          "nextAttemptAt": "2026-11-29T17:54:04.450Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:04.646Z",
+          "nextAttemptAt": "2026-11-30T18:26:04.646Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -358770,10 +358770,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:05.088Z",
-          "nextAttemptAt": "2026-11-29T17:54:05.088Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:09.959Z",
+          "nextAttemptAt": "2026-11-30T18:26:09.959Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -358930,10 +358930,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:05.707Z",
-          "nextAttemptAt": "2026-11-29T17:54:05.707Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:15.278Z",
+          "nextAttemptAt": "2026-11-30T18:26:15.278Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -360235,10 +360235,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:07.582Z",
-          "nextAttemptAt": "2026-11-29T17:54:07.582Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:20.910Z",
+          "nextAttemptAt": "2026-11-30T18:26:20.910Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -360764,10 +360764,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:09.181Z",
-          "nextAttemptAt": "2026-11-29T17:54:09.181Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:26.205Z",
+          "nextAttemptAt": "2026-11-30T18:26:26.205Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -361641,10 +361641,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:09.796Z",
-          "nextAttemptAt": "2026-11-29T17:54:09.796Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:31.508Z",
+          "nextAttemptAt": "2026-11-30T18:26:31.508Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -362854,10 +362854,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:10.407Z",
-          "nextAttemptAt": "2026-11-29T17:54:10.407Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:36.810Z",
+          "nextAttemptAt": "2026-11-30T18:26:36.810Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -363605,10 +363605,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:11.018Z",
-          "nextAttemptAt": "2026-11-29T17:54:11.018Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:42.121Z",
+          "nextAttemptAt": "2026-11-30T18:26:42.121Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -363791,10 +363791,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:11.631Z",
-          "nextAttemptAt": "2026-11-29T17:54:11.631Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:47.428Z",
+          "nextAttemptAt": "2026-11-30T18:26:47.428Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -363940,10 +363940,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:12.249Z",
-          "nextAttemptAt": "2026-11-29T17:54:12.249Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:52.880Z",
+          "nextAttemptAt": "2026-11-30T18:26:52.880Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -364153,10 +364153,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:12.875Z",
-          "nextAttemptAt": "2026-11-29T17:54:12.875Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:06:58.193Z",
+          "nextAttemptAt": "2026-11-30T18:26:58.193Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -364944,10 +364944,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:13.496Z",
-          "nextAttemptAt": "2026-11-29T17:54:13.496Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:03.504Z",
+          "nextAttemptAt": "2026-11-30T18:27:03.504Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -365291,10 +365291,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:14.116Z",
-          "nextAttemptAt": "2026-11-29T17:54:14.116Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:08.805Z",
+          "nextAttemptAt": "2026-11-30T18:27:08.805Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -365648,10 +365648,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:15.017Z",
-          "nextAttemptAt": "2026-11-29T17:54:15.017Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:14.433Z",
+          "nextAttemptAt": "2026-11-30T18:27:14.433Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -365821,10 +365821,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:15.642Z",
-          "nextAttemptAt": "2026-11-29T17:54:15.642Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:19.741Z",
+          "nextAttemptAt": "2026-11-30T18:27:19.741Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366002,10 +366002,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:16.254Z",
-          "nextAttemptAt": "2026-11-29T17:54:16.254Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:25.051Z",
+          "nextAttemptAt": "2026-11-30T18:27:25.051Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366140,10 +366140,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:16.871Z",
-          "nextAttemptAt": "2026-11-29T17:54:16.871Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:30.374Z",
+          "nextAttemptAt": "2026-11-30T18:27:30.374Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366309,10 +366309,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:17.504Z",
-          "nextAttemptAt": "2026-11-29T17:54:17.504Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:35.670Z",
+          "nextAttemptAt": "2026-11-30T18:27:35.670Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366490,10 +366490,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:18.123Z",
-          "nextAttemptAt": "2026-11-29T17:54:18.123Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:40.973Z",
+          "nextAttemptAt": "2026-11-30T18:27:40.973Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366708,10 +366708,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:18.742Z",
-          "nextAttemptAt": "2026-11-29T17:54:18.742Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:46.280Z",
+          "nextAttemptAt": "2026-11-30T18:27:46.280Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -366856,10 +366856,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:34:19.361Z",
-          "nextAttemptAt": "2026-11-29T17:54:19.361Z",
-          "failures": 26,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T21:07:51.591Z",
+          "nextAttemptAt": "2026-11-30T18:27:51.591Z",
+          "failures": 27,
+          "reason": "http_502"
         }
       },
       "vndbNames": [
@@ -615217,10 +615217,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:22.823Z",
-          "nextAttemptAt": "2026-11-29T17:52:22.823Z",
-          "failures": 19,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:03.189Z",
+          "nextAttemptAt": "2026-11-30T18:12:03.189Z",
+          "failures": 20,
+          "reason": "http_502"
         },
         "cover": {
           "status": "success",
@@ -657650,10 +657650,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:23.447Z",
-          "nextAttemptAt": "2026-11-29T17:52:23.447Z",
-          "failures": 9,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:08.515Z",
+          "nextAttemptAt": "2026-11-30T18:12:08.515Z",
+          "failures": 10,
+          "reason": "http_502"
         },
         "cover": {
           "status": "success",
@@ -698627,10 +698627,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-11-28T20:32:24.076Z",
-          "nextAttemptAt": "2026-11-29T17:52:24.076Z",
-          "failures": 9,
-          "reason": "http_404"
+          "checkedAt": "2026-11-29T20:52:13.880Z",
+          "nextAttemptAt": "2026-11-30T18:12:13.880Z",
+          "failures": 10,
+          "reason": "http_502"
         },
         "cover": {
           "status": "success",
