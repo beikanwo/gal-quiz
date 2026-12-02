@@ -43,7 +43,8 @@
             "E x E",
             "E × E",
             "Empty Embryo",
-            "Empty x Embryo"
+            "Empty x Embryo",
+            "E×E"
           ],
           "released": "2007-06-01",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v83/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/30/111730.jpg\" data-cover-full=\"https://t.vndb.org/cv/30/111730.jpg\" alt=\"ExE封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ExE</h3><p>ゆずソフト</p><div class=\"card-heat muted\">2007-06-01</div></a></article>"
@@ -72,7 +73,9 @@
             "Bra-Ban!",
             "Braban!",
             "BRA-BAN! ~the bonds of melody~",
-            "ぶらばん!～The bonds of melody～"
+            "ぶらばん!～The bonds of melody～",
+            "管乐恋曲！~The bonds of melody~",
+            "ぶらばん! ~The bonds of melody"
           ],
           "released": "2006-07-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v532/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/60/88660.jpg\" data-cover-full=\"https://t.vndb.org/cv/60/88660.jpg\" alt=\"管乐恋曲！封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>管乐恋曲！</h3><p>ゆずソフト</p><div class=\"card-heat muted\">2006-07-28</div></a></article>"
@@ -83,7 +86,8 @@
             "青空がっこのせんせい君。",
             "青空がっこのせんせい君。",
             "Aozora Gakko no Sensei-kun.",
-            "Aozora Gakko no Senseikun."
+            "Aozora Gakko no Senseikun.",
+            "青空学校的老师君。"
           ],
           "released": "2007-01-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v632/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/27/101527.jpg\" data-cover-full=\"https://t.vndb.org/cv/27/101527.jpg\" alt=\"青空がっこのせんせい君。封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>青空がっこのせんせい君。</h3><p>すたじおみりす</p><div class=\"card-heat muted\">2007-01-26</div></a></article>"
@@ -118,7 +122,8 @@
           "aliases": [
             "天神乱漫 LUCKY or UNLUCKY!?",
             "天神乱漫 LUCKY or UNLUCKY!?",
-            "Tenshin Ranman Lucky or Unlucky!?"
+            "Tenshin Ranman Lucky or Unlucky!?",
+            "天神乱漫"
           ],
           "released": "2009-05-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1322/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/11/27811.jpg\" alt=\"天神乱漫 LUCKY or UNLUCKY!?封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>天神乱漫 LUCKY or UNLUCKY!?</h3><p>ゆずソフト</p><div class=\"card-heat muted\">2009-05-29</div></a></article>"
@@ -140,10 +145,11 @@
           "aliases": [
             "はじめてのおてつだい",
             "はじめてのおてつだい",
-            "Hajimete no Otetsudai"
+            "Hajimete no Otetsudai",
+            "第一次帮忙"
           ],
           "released": "2005-10-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1618/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>はじめてのおてつだい</span></div><h3>はじめてのおてつだい</h3><p>Studio Ring</p><div class=\"card-heat muted\">2005-10-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1618/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/25/152625.jpg\" data-cover-full=\"https://t.vndb.org/cv/25/152625.jpg\" alt=\"はじめてのおてつだい封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>はじめてのおてつだい</h3><p>Studio Ring</p><div class=\"card-heat muted\">2005-10-28</div></a></article>"
         },
         {
           "name": "恋色空模样",
@@ -177,7 +183,8 @@
           "aliases": [
             "絶望 ～青い果実の散花～",
             "絶望 ～青い果実の散花～",
-            "Zetsubou ~Aoi Kajitsu no Sanka~"
+            "Zetsubou ~Aoi Kajitsu no Sanka~",
+            "绝望 ～青涩果实的散花～"
           ],
           "released": "1999-09-10",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2027/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/90836.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/90836.jpg\" alt=\"絶望 ～青い果実の散花～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>絶望 ～青い果実の散花～</h3><p>スタジオメビウス</p><div class=\"card-heat muted\">1999-09-10</div></a></article>"
@@ -188,7 +195,8 @@
             "The God of Death",
             "The God of Death",
             "ザ ゴッド オブ デス",
-            "ゴッデス"
+            "ゴッデス",
+            "死亡之神"
           ],
           "released": "2005-07-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2352/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>The God of Death</span></div><h3>The God of Death</h3><p>スタジオメビウス</p><div class=\"card-heat muted\">2005-07-29</div></a></article>"
@@ -210,7 +218,8 @@
           "aliases": [
             "しょうよん！コドモ☆ちゃれんじ",
             "しょうよん！コドモ☆ちゃれんじ",
-            "Shouyon! Kodomo☆Challenge"
+            "Shouyon! Kodomo☆Challenge",
+            "摇啊摇！～萌娃大挑战☆～"
           ],
           "released": "2005-12-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7253/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>しょうよん！コドモ☆ちゃれんじ</span></div><h3>しょうよん！コドモ☆ちゃれんじ</h3><p>チームエグゾーダス</p><div class=\"card-heat muted\">2005-12-30</div></a></article>"
@@ -253,10 +262,11 @@
           "aliases": [
             "許嫁",
             "許嫁",
-            "Iinazuke"
+            "Iinazuke",
+            "许嫁"
           ],
           "released": "1998-11-13",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v11582/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/06/53006.jpg\" alt=\"許嫁封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>許嫁</h3><p>ZERO</p><div class=\"card-heat muted\">1998-11-13</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v11582/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/155626.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/155626.jpg\" alt=\"許嫁封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>許嫁</h3><p>ZERO</p><div class=\"card-heat muted\">1998-11-13</div></a></article>"
         },
         {
           "name": "天色幻想岛",
@@ -346,7 +356,8 @@
             "暗黒SNOW",
             "暗黒SNOW",
             "Dark SNOW",
-            "ダークスノー"
+            "ダークスノー",
+            "暗黑SNOW"
           ],
           "released": "2004-04-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v34192/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/153801.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/153801.jpg\" alt=\"暗黒SNOW封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>暗黒SNOW</h3><p>スタジオメビウス</p><div class=\"card-heat muted\">2004-04-23</div></a></article>"
@@ -379,7 +390,8 @@
             "LLLJ",
             "L3J",
             "ララジャム",
-            "Lala Jam"
+            "Lala Jam",
+            "逐光柠檬协奏曲 | 聚光灯下的青柠恋曲 | 橘光柠水随想曲"
           ],
           "released": "2025-09-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v56650/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/06/109906.jpg\" data-cover-full=\"https://t.vndb.org/cv/06/109906.jpg\" alt=\"聚光灯下的青柠恋曲封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>聚光灯下的青柠恋曲</h3><p>ゆずソフト</p><div class=\"card-heat muted\">2025-09-26</div></a></article>"
@@ -389,7 +401,8 @@
           "aliases": [
             "AYAKASHI アヤカシ",
             "AYAKASHI アヤカシ",
-            "Ayakashi"
+            "Ayakashi",
+            "AYAKASHI 妖"
           ],
           "released": "2005-10-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v25/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>AYAKASHI アヤカシ</span></div><h3>AYAKASHI アヤカシ</h3><p>ApRicoT</p><div class=\"card-heat muted\">2005-10-28</div></a></article>"
@@ -431,7 +444,8 @@
           "aliases": [
             "メタモルファンタジー",
             "メタモルファンタジー",
-            "Metamor Fantasy"
+            "Metamor Fantasy",
+            "变身幻想  + SP"
           ],
           "released": "2001-11-22",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1129/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/14/89714.jpg\" data-cover-full=\"https://t.vndb.org/cv/14/89714.jpg\" alt=\"メタモルファンタジー封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>メタモルファンタジー</h3><p>エスクード</p><div class=\"card-heat muted\">2001-11-22</div></a></article>"
@@ -480,7 +494,8 @@
             "ひのまるっ",
             "ひのまるっ",
             "Hinomaru",
-            "Hinomaru-Instruction"
+            "Hinomaru-Instruction",
+            "日之丸"
           ],
           "released": "2010-02-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3240/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/127696.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/127696.jpg\" alt=\"ひのまるっ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ひのまるっ</h3><p>WHEEL</p><div class=\"card-heat muted\">2010-02-25</div></a></article>"
@@ -490,7 +505,8 @@
           "aliases": [
             "ジュエルスオーシャン",
             "ジュエルスオーシャン",
-            "Jewels Ocean"
+            "Jewels Ocean",
+            "宝石海洋"
           ],
           "released": "2004-03-19",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3329/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/43/89643.jpg\" data-cover-full=\"https://t.vndb.org/cv/43/89643.jpg\" alt=\"ジュエルスオーシャン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ジュエルスオーシャン</h3><p>エスクード</p><div class=\"card-heat muted\">2004-03-19</div></a></article>"
@@ -500,7 +516,8 @@
           "aliases": [
             "太陽のプロミア",
             "太陽のプロミア",
-            "Taiyou no Promia"
+            "Taiyou no Promia",
+            "太阳的普罗米亚"
           ],
           "released": "2011-05-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4259/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/63/89263.jpg\" data-cover-full=\"https://t.vndb.org/cv/63/89263.jpg\" alt=\"太陽のプロミア封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>太陽のプロミア</h3><p>Seven Wonder</p><div class=\"card-heat muted\">2011-05-27</div></a></article>"
@@ -510,7 +527,8 @@
           "aliases": [
             "桜花センゴク!～信長ちゃんの恋して野望!?～",
             "桜花センゴク!～信長ちゃんの恋して野望!?～",
-            "Ouka Sengoku! ~Nobunaga-chan no Koishite Yabou!?~"
+            "Ouka Sengoku! ~Nobunaga-chan no Koishite Yabou!?~",
+            "樱花战国!～信长酱恋爱野望!?～"
           ],
           "released": "2010-10-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4822/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/65/28665.jpg\" alt=\"桜花センゴク!～信長ちゃんの恋して野望!?～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>桜花センゴク!～信長ちゃんの恋して野望!?～</h3><p>ApRicoT</p><div class=\"card-heat muted\">2010-10-29</div></a></article>"
@@ -520,7 +538,8 @@
           "aliases": [
             "とびっきりRUIN",
             "とびっきりRUIN",
-            "Tobikkiri Ruin"
+            "Tobikkiri Ruin",
+            "格外RUIN"
           ],
           "released": "2000-12-22",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4966/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/12/6112.jpg\" alt=\"とびっきりRUIN封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>とびっきりRUIN</h3><p>エスクード</p><div class=\"card-heat muted\">2000-12-22</div></a></article>"
@@ -540,7 +559,8 @@
           "aliases": [
             "なでしこドリップ",
             "なでしこドリップ",
-            "Nadeshiko Drip"
+            "Nadeshiko Drip",
+            "抚子滴落"
           ],
           "released": "2011-06-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6820/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/99/26499.jpg\" alt=\"なでしこドリップ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>なでしこドリップ</h3><p>Apricot Plum</p><div class=\"card-heat muted\">2011-06-24</div></a></article>"
@@ -551,7 +571,9 @@
             "流聖天使プリマヴェール",
             "流聖天使プリマヴェール",
             "Ryuusei Tenshi Primaveil",
-            "Shooting Holiness Prima Veil V"
+            "Shooting Holiness Prima Veil V",
+            "流聖天使プリマヴェール ～捕らわれの天使～ + 流聖天使プリマヴェールV",
+            "流圣天使普莉玛贝璐 ～被俘的天使～ + 流圣天使普莉玛贝璐V"
           ],
           "released": "2000-07-21",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7143/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>流聖天使プリマヴェール</span></div><h3>流聖天使プリマヴェール</h3><p>エスクード</p><div class=\"card-heat muted\">2000-07-21</div></a></article>"
@@ -561,7 +583,8 @@
           "aliases": [
             "ラブリー・ラブドール",
             "ラブリー・ラブドール",
-            "Lovely Lovedoll"
+            "Lovely Lovedoll",
+            "可爱·爱情人偶"
           ],
           "released": "2002-08-02",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7666/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ラブリー・ラブドール</span></div><h3>ラブリー・ラブドール</h3><p>エスクード</p><div class=\"card-heat muted\">2002-08-02</div></a></article>"
@@ -571,7 +594,8 @@
           "aliases": [
             "太陽のプロミア　Flowering Days",
             "太陽のプロミア　Flowering Days",
-            "Taiyou no Promia Flowering Days"
+            "Taiyou no Promia Flowering Days",
+            "太阳的普罗米亚　Flowering Days"
           ],
           "released": "2012-02-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v8231/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/84/127684.jpg\" data-cover-full=\"https://t.vndb.org/cv/84/127684.jpg\" alt=\"太陽のプロミア　Flowering Days封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>太陽のプロミア　Flowering Days</h3><p>Seven Wonder</p><div class=\"card-heat muted\">2012-02-24</div></a></article>"
@@ -584,7 +608,8 @@
             "Ojou-sama wa Gokigen Naname",
             "大小姐心情很糟糕",
             "お嬢ナナ",
-            "Ojounana"
+            "Ojounana",
+            "大小姐心情很糟糕 + 七波After"
           ],
           "released": "2013-05-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v11726/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/67/113867.jpg\" data-cover-full=\"https://t.vndb.org/cv/67/113867.jpg\" alt=\"お嬢様はご機嫌ナナメ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>お嬢様はご機嫌ナナメ</h3><p>ensemble</p><div class=\"card-heat muted\">2013-05-24</div></a></article>"
@@ -621,7 +646,10 @@
             "Koi Suru Kimochi no Kasanekata",
             "Koikata: How Our Love Grows",
             "恋爱心情的重叠方式",
-            "Koikata"
+            "Koikata",
+            "Koi Suru Kimochi no  Kasanekata",
+            "恋慕之心的交织方式",
+            "千層戀心"
           ],
           "released": "2015-11-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v17632/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/72/113872.jpg\" data-cover-full=\"https://t.vndb.org/cv/72/113872.jpg\" alt=\"千层恋心封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>千层恋心</h3><p>ensemble</p><div class=\"card-heat muted\">2015-11-27</div></a></article>"
@@ -660,7 +688,8 @@
             "玉响未来",
             "タマユラミライ",
             "Tamayura Mirai",
-            "玉響未來"
+            "玉響未來",
+            "玉响未来 | 玉響未來"
           ],
           "released": "2019-05-31",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v23501/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/72/78272.jpg\" data-cover-full=\"https://t.vndb.org/cv/72/78272.jpg\" alt=\"玉响未来封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>玉响未来</h3><p>Azurite</p><div class=\"card-heat muted\">2019-05-31</div></a></article>"
@@ -673,7 +702,8 @@
             "かけぬけ★青春スパーキング！",
             "Kakenuke★Seishun Sparking!",
             "Kakenuke★Forward to Our Sparking Youth!",
-            "綻放★青春全力向前衝！"
+            "綻放★青春全力向前衝！",
+            "闪耀★青春追逐记/绽放★青春全力向前冲！"
           ],
           "released": "2020-08-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28286/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/65/95965.jpg\" data-cover-full=\"https://t.vndb.org/cv/65/95965.jpg\" alt=\"绽放★青春全力向前冲！封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>绽放★青春全力向前冲！</h3><p>SAGA PLANETS</p><div class=\"card-heat muted\">2020-08-28</div></a></article>"
@@ -685,7 +715,8 @@
             "ガラス姫と鏡の従者",
             "Glass Hime to Kagami no Juusha",
             "Princess of glass and Retinue of mirrors",
-            "玻璃公主与镜之从者"
+            "玻璃公主与镜之从者",
+            "玻璃姬与镜之从者"
           ],
           "released": "2021-01-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v29402/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/89/101689.jpg\" data-cover-full=\"https://t.vndb.org/cv/89/101689.jpg\" alt=\"ガラス姫と鏡の従者封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ガラス姫と鏡の従者</h3><p>戯画</p><div class=\"card-heat muted\">2021-01-29</div></a></article>"
@@ -695,7 +726,8 @@
           "aliases": [
             "コイ×ミツ ～千葉静玖とサボテンの手紙～",
             "コイ×ミツ ～千葉静玖とサボテンの手紙～",
-            "Koi x Mitsu ~Senba Shizuku to Saboten no Tegami~"
+            "Koi x Mitsu ~Senba Shizuku to Saboten no Tegami~",
+            "甜恋×蜜语 ~千叶静玖与仙人掌的书信~"
           ],
           "released": "2021-04-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v30233/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/31/104531.jpg\" data-cover-full=\"https://t.vndb.org/cv/31/104531.jpg\" alt=\"コイ×ミツ ～千葉静玖とサボテンの手紙～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>コイ×ミツ ～千葉静玖とサボテンの手紙～</h3><p>とるてそふと</p><div class=\"card-heat muted\">2021-04-30</div></a></article>"
@@ -705,7 +737,8 @@
           "aliases": [
             "コイ×ミツ ～絹織双鳩とお菓子の国の約束～",
             "コイ×ミツ ～絹織双鳩とお菓子の国の約束～",
-            "Koi x Mitsu ~Kinuori Futaba to Okashi no Kuni no Yakusoku~"
+            "Koi x Mitsu ~Kinuori Futaba to Okashi no Kuni no Yakusoku~",
+            "甜恋×蜜语 绢织双鸠与点心国的约定"
           ],
           "released": "2021-04-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v30234/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>コイ×ミツ ～絹織双鳩とお菓子の国の約束～</span></div><h3>コイ×ミツ ～絹織双鳩とお菓子の国の約束～</h3><p>とるてそふと</p><div class=\"card-heat muted\">2021-04-30</div></a></article>"
@@ -716,7 +749,9 @@
             "アマエミ-longing for you-",
             "绘缘蜜恋-longing for you-",
             "アマエミ-longing for you-",
-            "Amaemi -longing for you-"
+            "Amaemi -longing for you-",
+            "アマエミ -longing for you",
+            "绘缘蜜恋"
           ],
           "released": "2022-06-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32183/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/20/106020.jpg\" data-cover-full=\"https://t.vndb.org/cv/20/106020.jpg\" alt=\"绘缘蜜恋-longing for you-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>绘缘蜜恋-longing for you-</h3><p>あざらしそふと</p><div class=\"card-heat muted\">2022-06-24</div></a></article>"
@@ -741,7 +776,8 @@
             "アンミツ",
             "ambimitsu",
             "엠비셔스 미션",
-            "안미츠"
+            "안미츠",
+            "雄星壮志-Ambitious Mission"
           ],
           "released": "2022-05-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v33036/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/48/114848.jpg\" data-cover-full=\"https://t.vndb.org/cv/48/114848.jpg\" alt=\"AMBITIOUS MISSION封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>AMBITIOUS MISSION</h3><p>SAGA PLANETS</p><div class=\"card-heat muted\">2022-05-27</div></a></article>"
@@ -784,7 +820,8 @@
           "aliases": [
             "Magus Tale Infinity",
             "Magus Tale Infinity",
-            "マギウステイル インフィニティ"
+            "マギウステイル インフィニティ",
+            "MagusTale Infinity-世界树与恋爱魔法使  FANDISK"
           ],
           "released": "2008-06-13",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v690/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/32/89532.jpg\" data-cover-full=\"https://t.vndb.org/cv/32/89532.jpg\" alt=\"Magus Tale Infinity封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Magus Tale Infinity</h3><p>ワールプール</p><div class=\"card-heat muted\">2008-06-13</div></a></article>"
@@ -808,7 +845,8 @@
             "乙女恋心プリスター",
             "乙女恋心プリスター",
             "Otome Renshin Prister",
-            "ORP"
+            "ORP",
+            "少女恋心普莉斯塔"
           ],
           "released": "2010-01-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1376/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>乙女恋心プリスター</span></div><h3>乙女恋心プリスター</h3><p>エスクード</p><div class=\"card-heat muted\">2010-01-29</div></a></article>"
@@ -819,7 +857,9 @@
             "Pia♥キャロットへようこそ!!G.P.",
             "Pia♥キャロットへようこそ!!G.P.",
             "Pia♥Carrot e Youkoso!! G.P.",
-            "Pia Carrot e Youkoso!! Gakuen Princess"
+            "Pia Carrot e Youkoso!! Gakuen Princess",
+            "（十）快餐店之恋！！G.P.",
+            "歡迎來到咖啡屋！！G.P."
           ],
           "released": "2008-01-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1517/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/50/94450.jpg\" data-cover-full=\"https://t.vndb.org/cv/50/94450.jpg\" alt=\"Pia♥キャロットへようこそ!!G.P.封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Pia♥キャロットへようこそ!!G.P.</h3><p>カクテル・ソフト</p><div class=\"card-heat muted\">2008-01-25</div></a></article>"
@@ -830,7 +870,8 @@
             "77（セブンズ） ～And, two stars meet again～",
             "77～双星再会之时～",
             "77（セブンズ） ～And, two stars meet again～",
-            "77 (Sevens) ~And, two stars meet again~"
+            "77 (Sevens) ~And, two stars meet again~",
+            "77和 ~双星再会之时~"
           ],
           "released": "2009-07-31",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1547/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/06/89406.jpg\" data-cover-full=\"https://t.vndb.org/cv/06/89406.jpg\" alt=\"77～双星再会之时～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>77～双星再会之时～</h3><p>ワールプール</p><div class=\"card-heat muted\">2009-07-31</div></a></article>"
@@ -850,7 +891,8 @@
           "aliases": [
             "輝光翼戦記 天空のユミナFD -ForeverDreams-",
             "輝光翼戦記 天空のユミナFD -ForeverDreams-",
-            "Kikouyoku Senki Tenkuu no Yumina FD  -ForeverDreams-"
+            "Kikouyoku Senki Tenkuu no Yumina FD  -ForeverDreams-",
+            "辉光翼战记 天空的由弥那FD -ForeverDreams-"
           ],
           "released": "2010-01-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2886/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/40/27640.jpg\" alt=\"輝光翼戦記 天空のユミナFD -ForeverDreams-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>輝光翼戦記 天空のユミナFD -ForeverDreams-</h3><p>ETERNAL</p><div class=\"card-heat muted\">2010-01-29</div></a></article>"
@@ -861,7 +903,9 @@
             "Pia♥キャロットへようこそ!!4",
             "Pia♥キャロットへようこそ!!4",
             "Pia♥Carrot e Youkoso!! 4",
-            "Welcome to Pia Carrot 4"
+            "Welcome to Pia Carrot 4",
+            "（十二）快餐店之恋！！4",
+            "歡迎來到咖啡屋！！4"
           ],
           "released": "2009-12-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2936/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/32/94432.jpg\" data-cover-full=\"https://t.vndb.org/cv/32/94432.jpg\" alt=\"Pia♥キャロットへようこそ!!4封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Pia♥キャロットへようこそ!!4</h3><p>カクテル・ソフト</p><div class=\"card-heat muted\">2009-12-25</div></a></article>"
@@ -881,7 +925,8 @@
           "aliases": [
             "乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～",
             "乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～",
-            "Otome Renshin Prister Fandisc ~Motto H ni Koi Seyo Otome!~"
+            "Otome Renshin Prister Fandisc ~Motto H ni Koi Seyo Otome!~",
+            "少女恋心普莉斯塔FANDISC ～更加H地恋爱吧少女!～"
           ],
           "released": "2010-07-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3925/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～</span></div><h3>乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～</h3><p>エスクード</p><div class=\"card-heat muted\">2010-07-30</div></a></article>"
@@ -904,7 +949,8 @@
             "輝光翼戦記 銀の刻のコロナ",
             "輝光翼戦記 銀の刻のコロナ",
             "Kikouyoku Senki Gin no Toki no Corona",
-            "Corona the Dragon Maiden"
+            "Corona the Dragon Maiden",
+            "辉光翼战记 银之刻的克罗娜"
           ],
           "released": "2011-12-16",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6668/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/07/26107.jpg\" alt=\"輝光翼戦記 銀の刻のコロナ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>輝光翼戦記 銀の刻のコロナ</h3><p>ETERNAL</p><div class=\"card-heat muted\">2011-12-16</div></a></article>"
@@ -914,7 +960,8 @@
           "aliases": [
             "舞風のメルト -Where leads to feeling destination-",
             "舞風のメルト -Where leads to feeling destination-",
-            "Maikaze no Melt -Where Leads to Feeling Destination-"
+            "Maikaze no Melt -Where Leads to Feeling Destination-",
+            "舞风的物语 -Where leads to feeling destination-"
           ],
           "released": "2011-06-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6678/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/24/97524.jpg\" data-cover-full=\"https://t.vndb.org/cv/24/97524.jpg\" alt=\"舞風のメルト -Where leads to feeling destination-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>舞風のメルト -Where leads to feeling destination-</h3><p>ワールプール</p><div class=\"card-heat muted\">2011-06-24</div></a></article>"
@@ -925,7 +972,8 @@
             "竜翼のメロディア -Diva with the blessed dragonol-",
             "龙翼的咏叹调 -与圣龙之翼共舞的歌姬-",
             "竜翼のメロディア -Diva with the blessed dragonol-",
-            "Ryuuyoku no Melodia -Diva With the Blessed Dragonol-"
+            "Ryuuyoku no Melodia -Diva With the Blessed Dragonol-",
+            "龙翼的旋律"
           ],
           "released": "2012-09-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10244/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/97126.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/97126.jpg\" alt=\"龙翼的咏叹调 -与圣龙之翼共舞的歌姬-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>龙翼的咏叹调 -与圣龙之翼共舞的歌姬-</h3><p>ワールプール</p><div class=\"card-heat muted\">2012-09-28</div></a></article>"
@@ -950,7 +998,8 @@
             "輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-",
             "輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-",
             "Kikouyoku Senki Gin no Toki no Corona -Fortune Dragon's-",
-            "銀の刻のコロナFD"
+            "銀の刻のコロナFD",
+            "辉光翼战记 银之刻的克罗娜 -Fortune Dragon’s-"
           ],
           "released": "2013-01-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v11316/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/27/25527.jpg\" alt=\"輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-</h3><p>ETERNAL</p><div class=\"card-heat muted\">2013-01-25</div></a></article>"
@@ -962,7 +1011,8 @@
             "うそつき王子と悩めるお姫さま –Princess syndrome–",
             "Usotsuki Ouji to Nayameru Ohime-sama -Princess Syndrome-",
             "うそつき王子と悩めるお姫さま –プリンセスシンドローム–",
-            "usomeru"
+            "usomeru",
+            "说谎的王子和忧郁的公主—公主综合症—"
           ],
           "released": "2013-10-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v12602/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/89/101789.jpg\" data-cover-full=\"https://t.vndb.org/cv/89/101789.jpg\" alt=\"うそつき王子と悩めるお姫さま –Princess syndrome–封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>うそつき王子と悩めるお姫さま –Princess syndrome–</h3><p>ワールプール</p><div class=\"card-heat muted\">2013-10-25</div></a></article>"
@@ -976,7 +1026,8 @@
             "Hapymaher -Fragmentation Dream-",
             "ハピメア FD",
             "Hapimea FD",
-            "幸福噩梦FD"
+            "幸福噩梦FD",
+            "幸福噩梦 FD"
           ],
           "released": "2014-02-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13108/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/66/89366.jpg\" data-cover-full=\"https://t.vndb.org/cv/66/89366.jpg\" alt=\"HAPYMAHER: Fragmentation Dream封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>HAPYMAHER: Fragmentation Dream</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2014-02-28</div></a></article>"
@@ -988,7 +1039,8 @@
             "柯罗的怀表",
             "クロノクロック",
             "Chrono Clock",
-            "ChronoClock"
+            "ChronoClock",
+            "克洛的时钟/柯罗的怀表"
           ],
           "released": "2015-04-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v16208/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/23/76523.jpg\" data-cover-full=\"https://t.vndb.org/cv/23/76523.jpg\" alt=\"柯罗的怀表封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>柯罗的怀表</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2015-04-24</div></a></article>"
@@ -999,7 +1051,8 @@
             "ワールド・エレクション",
             "ワールド・エレクション",
             "World Election",
-            "ワルエレ"
+            "ワルエレ",
+            "世界选举"
           ],
           "released": "2016-02-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18141/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/91426.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/91426.jpg\" alt=\"ワールド・エレクション封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ワールド・エレクション</h3><p>ワールプール</p><div class=\"card-heat muted\">2016-02-26</div></a></article>"
@@ -1060,7 +1113,8 @@
             "根暗なクラスメイトが俺の胃袋を掴んで放してくれない",
             "Nekura na Classmate ga Ore no Ibukuro o Tsukande Hanashite Kurenai",
             "根クラ",
-            "根暗なクラスメイトの胸を間違って揉んだら、いつの間にか胃袋を掴まれていました！"
+            "根暗なクラスメイトの胸を間違って揉んだら、いつの間にか胃袋を掴まれていました！",
+            "阴沉的同班同学抓住我的胃袋不放"
           ],
           "released": "2025-04-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v40725/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/108507.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/108507.jpg\" alt=\"根暗なクラスメイトが俺の胃袋を掴んで放してくれない封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>根暗なクラスメイトが俺の胃袋を掴んで放してくれない</h3><p>株式会社エンターグラム / Kinetic Novels</p><div class=\"card-heat muted\">2025-04-24</div></a></article>"
@@ -1073,7 +1127,8 @@
             "FORTUNE×WORLD ~Bokura ga Game o Tsukuru Riyuu~",
             "ぼくゲ",
             "ボロゲ",
-            "Boroge"
+            "Boroge",
+            "幸福×世界~我们制作游戏的理由~"
           ],
           "released": "2026-10-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v48838/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/46/137146.jpg\" data-cover-full=\"https://t.vndb.org/cv/46/137146.jpg\" alt=\"FORTUNE×WORLD～僕らがゲームを作る理由～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>FORTUNE×WORLD～僕らがゲームを作る理由～</h3><p>GLOVETY</p><div class=\"card-heat muted\">2026-10-30</div></a></article>"
@@ -1083,7 +1138,8 @@
           "aliases": [
             "Relirium -レリリウム- 遺跡と出逢いと冒険と",
             "Relirium -レリリウム- 遺跡と出逢いと冒険と",
-            "Relirium - Iseki to Deai to Bouken to"
+            "Relirium - Iseki to Deai to Bouken to",
+            "Relirium - 废墟 遭遇与冒险"
           ],
           "released": "2026-05-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v61834/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/79/123979.jpg\" data-cover-full=\"https://t.vndb.org/cv/79/123979.jpg\" alt=\"Relirium -レリリウム- 遺跡と出逢いと冒険と封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Relirium -レリリウム- 遺跡と出逢いと冒険と</h3><p>ワールプール</p><div class=\"card-heat muted\">2026-05-29</div></a></article>"
@@ -1095,7 +1151,8 @@
             "カフェトリカルカフェ",
             "Cafe-Trical-Cafe",
             "Cafetori",
-            "カフェトリ"
+            "カフェトリ",
+            "特里卡尔咖啡馆"
           ],
           "released": "2027",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v66697/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/73/137673.jpg\" data-cover-full=\"https://t.vndb.org/cv/73/137673.jpg\" alt=\"カフェトリカルカフェ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>カフェトリカルカフェ</h3><p>まどそふと</p><div class=\"card-heat muted\">2027</div></a></article>"
@@ -1105,7 +1162,8 @@
           "aliases": [
             "ぽっと -Rondo for Dears-",
             "ぽっと -Rondo for Dears-",
-            "Pot -Rondo for Dears-"
+            "Pot -Rondo for Dears-",
+            "小壶-Rondo for Dears-"
           ],
           "released": "2006-12-08",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1256/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/17/29117.jpg\" alt=\"ぽっと -Rondo for Dears-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ぽっと -Rondo for Dears-</h3><p>あんく</p><div class=\"card-heat muted\">2006-12-08</div></a></article>"
@@ -1143,10 +1201,11 @@
             "bokuboku",
             "bokunatsu",
             "bokunatu",
-            "Me, and Our Summer"
+            "Me, and Our Summer",
+            "我与、我们的夏天"
           ],
           "released": "2002-02-01",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2574/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/45/28545.jpg\" alt=\"僕と、僕らの夏封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>僕と、僕らの夏</h3><p>light</p><div class=\"card-heat muted\">2002-02-01</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2574/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/10/98110.jpg\" data-cover-full=\"https://t.vndb.org/cv/10/98110.jpg\" alt=\"僕と、僕らの夏封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>僕と、僕らの夏</h3><p>light</p><div class=\"card-heat muted\">2002-02-01</div></a></article>"
         },
         {
           "name": "あまつみそらに！",
@@ -1155,7 +1214,8 @@
             "あまつみそらに！",
             "Amatsu Misora ni!",
             "あまみそ",
-            "Amamiso"
+            "Amamiso",
+            "在天津御空之中！"
           ],
           "released": "2010-05-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2835/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/15/112015.jpg\" data-cover-full=\"https://t.vndb.org/cv/15/112015.jpg\" alt=\"あまつみそらに！封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>あまつみそらに！</h3><p>クロシェット</p><div class=\"card-heat muted\">2010-05-28</div></a></article>"
@@ -1201,7 +1261,9 @@
             "あえて無視するキミとの未来 ～Relay broadcast～",
             "硬要无视与你的未来 ~Relay broadcast~",
             "あえて無視するキミとの未来 ～Relay broadcast～",
-            "Aete Mushi Suru Kimi to no Mirai ~Relay Broadcast~"
+            "Aete Mushi Suru Kimi to no Mirai ~Relay Broadcast~",
+            "あえて無視するキミとの未来～Relay broadcast～",
+            "硬要无视与你的未来"
           ],
           "released": "2012-11-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10803/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/71/94771.jpg\" data-cover-full=\"https://t.vndb.org/cv/71/94771.jpg\" alt=\"硬要无视与你的未来 ~Relay broadcast~封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>硬要无视与你的未来 ~Relay broadcast~</h3><p>ALcot ハニカム</p><div class=\"card-heat muted\">2012-11-30</div></a></article>"
@@ -1225,7 +1287,8 @@
             "Clover Day's",
             "幸運草的約定",
             "クローバーデイズ",
-            "CLD"
+            "CLD",
+            "幸运草的约定 | 四叶草的约定 | Clover Day's"
           ],
           "released": "2014-03-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13325/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/50/94750.jpg\" data-cover-full=\"https://t.vndb.org/cv/50/94750.jpg\" alt=\"幸运草的约定封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>幸运草的约定</h3><p>ALcot</p><div class=\"card-heat muted\">2014-03-28</div></a></article>"
@@ -1248,10 +1311,13 @@
             "LOVEREC.",
             "LOVEREC.",
             "ラブレコ．",
-            "Rabureko"
+            "Rabureko",
+            "LOVE REC.",
+            "Love Rec.",
+            "心动映画集"
           ],
           "released": "2015-06-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v16906/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/77/93777.jpg\" data-cover-full=\"https://t.vndb.org/cv/77/93777.jpg\" alt=\"LOVEREC.封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>LOVEREC.</h3><p>ALcot</p><div class=\"card-heat muted\">2015-06-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v16906/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/93/129893.jpg\" data-cover-full=\"https://t.vndb.org/cv/93/129893.jpg\" alt=\"LOVEREC.封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>LOVEREC.</h3><p>ALcot</p><div class=\"card-heat muted\">2015-06-26</div></a></article>"
         },
         {
           "name": "缘契初情乃今家舍妹",
@@ -1310,7 +1376,8 @@
             "はじめてのおるすばん",
             "Hajimete no Orusuban",
             "HajiRusu",
-            "はじるす"
+            "はじるす",
+            "第一次看家"
           ],
           "released": "2001-12-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1126/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/82/129482.jpg\" data-cover-full=\"https://t.vndb.org/cv/82/129482.jpg\" alt=\"はじめてのおるすばん封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>はじめてのおるすばん</h3><p>ZERO</p><div class=\"card-heat muted\">2001-12-28</div></a></article>"
@@ -1323,7 +1390,8 @@
             "Itaike na Kanojo",
             "itakano",
             "Ijimerarekko Monogatari ~Itaike na Kanojo~",
-            "いじめられっ子物語　～いたいけな彼女～"
+            "いじめられっ子物語　～いたいけな彼女～",
+            "我的娇弱女友"
           ],
           "released": "2003-10-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1417/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>いたいけな彼女</span></div><h3>いたいけな彼女</h3><p>ZERO</p><div class=\"card-heat muted\">2003-10-24</div></a></article>"
@@ -1333,7 +1401,8 @@
           "aliases": [
             "はじめてのおいしゃさん",
             "はじめてのおいしゃさん",
-            "Hajimete no Oisha-san"
+            "Hajimete no Oisha-san",
+            "第一次当医生"
           ],
           "released": "2002-04-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1619/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/81/129481.jpg\" data-cover-full=\"https://t.vndb.org/cv/81/129481.jpg\" alt=\"はじめてのおいしゃさん封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>はじめてのおいしゃさん</h3><p>ZERO</p><div class=\"card-heat muted\">2002-04-26</div></a></article>"
@@ -1345,7 +1414,8 @@
             "ななみとこのみのおしえてA・B・C",
             "Nanami to Konomi no Oshiete ABC",
             "Please Teach Me ABC",
-            "ななみとこのみのおしえてえー・びー・しー"
+            "ななみとこのみのおしえてえー・びー・しー",
+            "奈奈美和好美的教教看A·B·C"
           ],
           "released": "2003-12-16",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1620/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ななみとこのみのおしえてA・B・C</span></div><h3>ななみとこのみのおしえてA・B・C</h3><p>Studio Ring</p><div class=\"card-heat muted\">2003-12-16</div></a></article>"
@@ -1355,7 +1425,8 @@
           "aliases": [
             "おやつのじかん",
             "おやつのじかん",
-            "Oyatsu no Jikan"
+            "Oyatsu no Jikan",
+            "点心时间"
           ],
           "released": "2004-12-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5835/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/68/60768.jpg\" alt=\"おやつのじかん封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>おやつのじかん</h3><p>Studio Ring</p><div class=\"card-heat muted\">2004-12-24</div></a></article>"
@@ -1365,7 +1436,8 @@
           "aliases": [
             "リリミエスタ",
             "リリミエスタ",
-            "Lili:Miesta"
+            "Lili:Miesta",
+            "莉莉米埃斯塔"
           ],
           "released": "2007-03-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v652/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/66/103566.jpg\" data-cover-full=\"https://t.vndb.org/cv/66/103566.jpg\" alt=\"リリミエスタ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>リリミエスタ</h3><p>SMEE</p><div class=\"card-heat muted\">2007-03-23</div></a></article>"
@@ -1376,7 +1448,8 @@
             "ツナバン♥らぶみくす",
             "ツナバン♥らぶみくす",
             "TsunaBan ♥ Love Mix",
-            "Tsunagaru Bangle ♥ Love Mix"
+            "Tsunagaru Bangle ♥ Love Mix",
+            "相连手环♥恋爱混合"
           ],
           "released": "2008-07-18",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v816/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/74/148474.jpg\" data-cover-full=\"https://t.vndb.org/cv/74/148474.jpg\" alt=\"ツナバン♥らぶみくす封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ツナバン♥らぶみくす</h3><p>ういんどみる</p><div class=\"card-heat muted\">2008-07-18</div></a></article>"
@@ -1455,7 +1528,7 @@
             "Muvluv Supplement"
           ],
           "released": "2004-12-17",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v404/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/59/75659.jpg\" data-cover-full=\"https://t.vndb.org/cv/59/75659.jpg\" alt=\"マブラヴ サプリメント封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ サプリメント</h3><p>アージュ</p><div class=\"card-heat muted\">2004-12-17</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v404/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/90539.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/90539.jpg\" alt=\"マブラヴ サプリメント封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ サプリメント</h3><p>アージュ</p><div class=\"card-heat muted\">2004-12-17</div></a></article>"
         },
         {
           "name": "マブラヴ ALTERED FABLE",
@@ -1537,16 +1610,16 @@
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4572/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/80696.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/80696.jpg\" alt=\"ら～じPonPon封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ら～じPonPon</h3><p>オーバーフロー</p><div class=\"card-heat muted\">1999-11-26</div></a></article>"
         },
         {
-          "name": "オーバーフロー　ぷれじゃ～ボックス",
+          "name": "オーバーフロー ぷれじゃ～ボックス",
           "aliases": [
-            "オーバーフロー　ぷれじゃ～ボックス",
-            "オーバーフロー　ぷれじゃ～ボックス",
+            "オーバーフロー ぷれじゃ～ボックス",
+            "オーバーフロー ぷれじゃ～ボックス",
             "Overflow Pleasure Box",
-            "オーバーフロー　ぷれじゃ～ぼっくす",
-            "オーバーフロー　ぷれじゃーボックス"
+            "オーバーフロー ぷれじゃ～ぼっくす",
+            "オーバーフロー ぷれじゃーボックス"
           ],
           "released": "2001-04-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4573/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/104601.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/104601.jpg\" alt=\"オーバーフロー　ぷれじゃ～ボックス封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>オーバーフロー　ぷれじゃ～ボックス</h3><p>オーバーフロー</p><div class=\"card-heat muted\">2001-04-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4573/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/104601.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/104601.jpg\" alt=\"オーバーフロー ぷれじゃ～ボックス封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>オーバーフロー ぷれじゃ～ボックス</h3><p>オーバーフロー</p><div class=\"card-heat muted\">2001-04-27</div></a></article>"
         },
         {
           "name": "大空寺危機一髪!",
@@ -3216,7 +3289,7 @@
             "Lilac"
           ],
           "released": "2026-03-31",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v48262/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/29/108229.jpg\" data-cover-full=\"https://t.vndb.org/cv/29/108229.jpg\" alt=\"Lilac封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Lilac</h3><p>Frontwing</p><div class=\"card-heat muted\">2026-03-31</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v48262/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/29/108229.jpg\" data-cover-full=\"https://t.vndb.org/cv/29/108229.jpg\" alt=\"Lilac封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Lilac</h3><p>フロントウイング</p><div class=\"card-heat muted\">2026-03-31</div></a></article>"
         },
         {
           "name": "丽露娅与夏夏的纯白谎言",
@@ -3231,7 +3304,7 @@
             "lilnatsu"
           ],
           "released": "2024-07-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v49056/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/45/75145.jpg\" data-cover-full=\"https://t.vndb.org/cv/45/75145.jpg\" alt=\"丽露娅与夏夏的纯白谎言封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>丽露娅与夏夏的纯白谎言</h3><p>Frontwing</p><div class=\"card-heat muted\">2024-07-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v49056/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/45/75145.jpg\" data-cover-full=\"https://t.vndb.org/cv/45/75145.jpg\" alt=\"丽露娅与夏夏的纯白谎言封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>丽露娅与夏夏的纯白谎言</h3><p>フロントウイング</p><div class=\"card-heat muted\">2024-07-25</div></a></article>"
         },
         {
           "name": "KANADE",
@@ -3240,7 +3313,7 @@
             "KANADE"
           ],
           "released": "2025-06-12",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52778/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/60/105460.jpg\" data-cover-full=\"https://t.vndb.org/cv/60/105460.jpg\" alt=\"KANADE封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>KANADE</h3><p>Frontwing</p><div class=\"card-heat muted\">2025-06-12</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52778/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/60/105460.jpg\" data-cover-full=\"https://t.vndb.org/cv/60/105460.jpg\" alt=\"KANADE封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>KANADE</h3><p>フロントウイング</p><div class=\"card-heat muted\">2025-06-12</div></a></article>"
         },
         {
           "name": "ZePhid",
@@ -3273,7 +3346,7 @@
             "DDD"
           ],
           "released": "2027",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68402/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/49/143349.jpg\" data-cover-full=\"https://t.vndb.org/cv/49/143349.jpg\" alt=\"激论激议激辩学生会封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>激论激议激辩学生会</h3><p>Frontwing</p><div class=\"card-heat muted\">2027</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68402/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/49/143349.jpg\" data-cover-full=\"https://t.vndb.org/cv/49/143349.jpg\" alt=\"激论激议激辩学生会封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>激论激议激辩学生会</h3><p>フロントウイング</p><div class=\"card-heat muted\">2027</div></a></article>"
         },
         {
           "name": "幻のディストピア",
@@ -3470,7 +3543,7 @@
             "鏖咒之嶼"
           ],
           "released": "2024-05-31",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v48959/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/32/73632.jpg\" data-cover-full=\"https://t.vndb.org/cv/32/73632.jpg\" alt=\"鏖呪ノ嶼封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>鏖呪ノ嶼</h3><p>CLOCKUP</p><div class=\"card-heat muted\">2024-05-31</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v48959/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/67/155067.jpg\" data-cover-full=\"https://t.vndb.org/cv/67/155067.jpg\" alt=\"鏖呪ノ嶼封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>鏖呪ノ嶼</h3><p>CLOCKUP</p><div class=\"card-heat muted\">2024-05-31</div></a></article>"
         },
         {
           "name": "lesson",
@@ -3973,7 +4046,7 @@
             "ef - the first tale."
           ],
           "released": "2006-12-22",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v88/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/16/77716.jpg\" data-cover-full=\"https://t.vndb.org/cv/16/77716.jpg\" alt=\"悠久之翼封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>悠久之翼</h3><p>minori</p><div class=\"card-heat muted\">2006-12-22</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v88/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/62/91562.jpg\" data-cover-full=\"https://t.vndb.org/cv/62/91562.jpg\" alt=\"悠久之翼封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>悠久之翼</h3><p>minori</p><div class=\"card-heat muted\">2006-12-22</div></a></article>"
         },
         {
           "name": "水夏",
@@ -4998,7 +5071,7 @@
             "幸福饲育 ～姗姗来迟的番外篇～"
           ],
           "released": "2003-05-03",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v982/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/34/1234.jpg\" alt=\"はぴぶり いまさら ふぁんでぃすく封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>はぴぶり いまさら ふぁんでぃすく</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2003-05-03</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v982/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/62/152062.jpg\" data-cover-full=\"https://t.vndb.org/cv/62/152062.jpg\" alt=\"はぴぶり いまさら ふぁんでぃすく封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>はぴぶり いまさら ふぁんでぃすく</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2003-05-03</div></a></article>"
         },
         {
           "name": "あると",
@@ -5670,16 +5743,18 @@
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v51922/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/93169.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/93169.jpg\" alt=\"唇心絮语封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>唇心絮语</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2024-11-29</div></a></article>"
         },
         {
-          "name": "メイド教育",
+          "name": "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
           "aliases": [
-            "メイド教育",
+            "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+            "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+            "Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-",
             "メイド教育",
             "Maid Kyouiku",
             "女仆教育",
             "女僕教育"
           ],
-          "released": "2026",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v60096/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>メイド教育</span></div><h3>メイド教育</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2026</div></a></article>"
+          "released": "2026-12",
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v60096/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>メイド教育ー没落貴族・瑠璃川椿とメイドたちー</span></div><h3>メイド教育ー没落貴族・瑠璃川椿とメイドたちー</h3><p>パープルソフトウェア</p><div class=\"card-heat muted\">2026-12</div></a></article>"
         },
         {
           "name": "时空轮回",
@@ -5736,7 +5811,7 @@
             "Famicom偵探俱樂部 站在身後的少女"
           ],
           "released": "1989-05-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v295/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/45/87845.jpg\" data-cover-full=\"https://t.vndb.org/cv/45/87845.jpg\" alt=\"ファミコン探偵倶楽部PartII うしろに立つ少女封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ファミコン探偵倶楽部PartII うしろに立つ少女</h3><p>MAGES. / Nintendo R&amp;D1</p><div class=\"card-heat muted\">1989-05-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v295/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/53/87653.jpg\" data-cover-full=\"https://t.vndb.org/cv/53/87653.jpg\" alt=\"ファミコン探偵倶楽部PartII うしろに立つ少女封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ファミコン探偵倶楽部PartII うしろに立つ少女</h3><p>MAGES. / Nintendo R&amp;D1</p><div class=\"card-heat muted\">1989-05-23</div></a></article>"
         },
         {
           "name": "Chaos;Head",
@@ -5901,7 +5976,7 @@
             "機械學報告"
           ],
           "released": "2012-06-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5883/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/53/75853.jpg\" data-cover-full=\"https://t.vndb.org/cv/53/75853.jpg\" alt=\"机器人笔记封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>机器人笔记</h3><p>ニトロプラス / MAGES.</p><div class=\"card-heat muted\">2012-06-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5883/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/87/94587.jpg\" data-cover-full=\"https://t.vndb.org/cv/87/94587.jpg\" alt=\"机器人笔记封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>机器人笔记</h3><p>ニトロプラス / MAGES.</p><div class=\"card-heat muted\">2012-06-28</div></a></article>"
         },
         {
           "name": "Lの季節 2 invisible memories",
@@ -6619,7 +6694,7 @@
             "想君：秋之回憶"
           ],
           "released": "2002-11-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1170/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/120534.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/120534.jpg\" alt=\"变成回忆的你～告别回忆～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>变成回忆的你～告别回忆～</h3><p>キッド / MAGES. / SDR Project</p><div class=\"card-heat muted\">2002-11-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1170/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/79/75879.jpg\" data-cover-full=\"https://t.vndb.org/cv/79/75879.jpg\" alt=\"变成回忆的你～告别回忆～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>变成回忆的你～告别回忆～</h3><p>キッド / MAGES. / SDR Project</p><div class=\"card-heat muted\">2002-11-28</div></a></article>"
         },
         {
           "name": "告别回忆～从今以后～",
@@ -6739,7 +6814,7 @@
             "6英寸我亲爱的"
           ],
           "released": "1998-12-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1833/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/52/88552.jpg\" data-cover-full=\"https://t.vndb.org/cv/52/88552.jpg\" alt=\"6インチまいだーりん封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>6インチまいだーりん</h3><p>キッド / あいりゅ</p><div class=\"card-heat muted\">1998-12-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1833/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/52/88552.jpg\" data-cover-full=\"https://t.vndb.org/cv/52/88552.jpg\" alt=\"6インチまいだーりん封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>6インチまいだーりん</h3><p>キッド</p><div class=\"card-heat muted\">1998-12-23</div></a></article>"
         },
         {
           "name": "メモリーズオフ -フェスタ-",
@@ -6774,7 +6849,7 @@
             "MMM"
           ],
           "released": "2002-04-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3696/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/94/88194.jpg\" data-cover-full=\"https://t.vndb.org/cv/94/88194.jpg\" alt=\"My Merry May封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>My Merry May</h3><p>キッド</p><div class=\"card-heat muted\">2002-04-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3696/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/104707.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/104707.jpg\" alt=\"My Merry May封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>My Merry May</h3><p>キッド</p><div class=\"card-heat muted\">2002-04-25</div></a></article>"
         },
         {
           "name": "KISSより…",
@@ -6785,7 +6860,7 @@
             "胜过KISS…"
           ],
           "released": "1999-03-18",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4200/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/44/96944.jpg\" data-cover-full=\"https://t.vndb.org/cv/44/96944.jpg\" alt=\"KISSより…封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>KISSより…</h3><p>キッド / あいりゅ</p><div class=\"card-heat muted\">1999-03-18</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4200/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/44/96944.jpg\" data-cover-full=\"https://t.vndb.org/cv/44/96944.jpg\" alt=\"KISSより…封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>KISSより…</h3><p>キッド</p><div class=\"card-heat muted\">1999-03-18</div></a></article>"
         },
         {
           "name": "梦之翼",
@@ -7301,7 +7376,7 @@
             "神魔乐章咏叹调：九和弦"
           ],
           "released": "2014-12-11",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14019/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/95/25295.jpg\" alt=\"Kadenz fermata//Akkord:fortissimo封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Kadenz fermata//Akkord:fortissimo</h3><p>La&#39;cryma / MAGES.</p><div class=\"card-heat muted\">2014-12-11</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14019/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/56/155356.jpg\" data-cover-full=\"https://t.vndb.org/cv/56/155356.jpg\" alt=\"Kadenz fermata//Akkord:fortissimo封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Kadenz fermata//Akkord:fortissimo</h3><p>La&#39;cryma / MAGES.</p><div class=\"card-heat muted\">2014-12-11</div></a></article>"
         },
         {
           "name": "明治东京恋语・暮光之吻",
@@ -7610,7 +7685,7 @@
             "Seeker Eye"
           ],
           "released": "2027-02-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68106/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/94/151394.jpg\" data-cover-full=\"https://t.vndb.org/cv/94/151394.jpg\" alt=\"覗怪封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>覗怪</h3><p>MAGES.</p><div class=\"card-heat muted\">2027-02-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68106/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/95/151395.jpg\" data-cover-full=\"https://t.vndb.org/cv/95/151395.jpg\" alt=\"覗怪封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>覗怪</h3><p>MAGES.</p><div class=\"card-heat muted\">2027-02-25</div></a></article>"
         },
         {
           "name": "发明工坊之原点 ～Tristia:legacy～",
@@ -7623,7 +7698,7 @@
             "發明工坊 - 重现蓝海之都的光芒"
           ],
           "released": "2002-07-20",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v799/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/79436.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/79436.jpg\" alt=\"发明工坊之原点 ～Tristia:legacy～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>发明工坊之原点 ～Tristia:legacy～</h3><p>工画堂スタジオ / くまさんちーむ</p><div class=\"card-heat muted\">2002-07-20</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v799/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/79436.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/79436.jpg\" alt=\"发明工坊之原点 ～Tristia:legacy～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>发明工坊之原点 ～Tristia:legacy～</h3><p>株式会社工画堂スタジオ / くまさんちーむ</p><div class=\"card-heat muted\">2002-07-20</div></a></article>"
         },
         {
           "name": "夢幻奇緣2",
@@ -9093,7 +9168,7 @@
             "SPRB"
           ],
           "released": "2018-06-29",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v20424/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/08/75908.jpg\" data-cover-full=\"https://t.vndb.org/cv/08/75908.jpg\" alt=\"Summer Pockets封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Summer Pockets</h3><p>Key</p><div class=\"card-heat muted\">2018-06-29</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v20424/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/30/85430.jpg\" data-cover-full=\"https://t.vndb.org/cv/30/85430.jpg\" alt=\"Summer Pockets封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Summer Pockets</h3><p>Key</p><div class=\"card-heat muted\">2018-06-29</div></a></article>"
         },
         {
           "name": "身边有她，很幸福～Two Farce～Second Summer",
@@ -9780,7 +9855,7 @@
             "魂响〜玉响〜"
           ],
           "released": "2005-05-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v85/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/31/149331.jpg\" data-cover-full=\"https://t.vndb.org/cv/31/149331.jpg\" alt=\"魂響〜たまゆら〜封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魂響〜たまゆら〜</h3><p>あかべぇそふとつぅ</p><div class=\"card-heat muted\">2005-05-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v85/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/47/100247.jpg\" data-cover-full=\"https://t.vndb.org/cv/47/100247.jpg\" alt=\"魂響〜たまゆら〜封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魂響〜たまゆら〜</h3><p>あかべぇそふとつぅ</p><div class=\"card-heat muted\">2005-05-27</div></a></article>"
         },
         {
           "name": "I/O",
@@ -9791,7 +9866,7 @@
             "Ｉ／Ｏ‐revisionⅡ‐"
           ],
           "released": "2006-01-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v96/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/45/7745.jpg\" alt=\"I/O封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>I/O</h3><p>有限会社レジスタ</p><div class=\"card-heat muted\">2006-01-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v96/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/72/154272.jpg\" data-cover-full=\"https://t.vndb.org/cv/72/154272.jpg\" alt=\"I/O封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>I/O</h3><p>有限会社レジスタ</p><div class=\"card-heat muted\">2006-01-26</div></a></article>"
         },
         {
           "name": "向日葵-天空鹅卵石",
@@ -9806,7 +9881,7 @@
             "ひまわり -Pebble in the Sky-"
           ],
           "released": "2007-12-31",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v210/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/73/98573.jpg\" data-cover-full=\"https://t.vndb.org/cv/73/98573.jpg\" alt=\"向日葵-天空鹅卵石封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>向日葵-天空鹅卵石</h3><p>ぶらんくのーと / Frontwing</p><div class=\"card-heat muted\">2007-12-31</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v210/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/73/98573.jpg\" data-cover-full=\"https://t.vndb.org/cv/73/98573.jpg\" alt=\"向日葵-天空鹅卵石封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>向日葵-天空鹅卵石</h3><p>ぶらんくのーと / フロントウイング</p><div class=\"card-heat muted\">2007-12-31</div></a></article>"
         },
         {
           "name": "Like Life",
@@ -9893,7 +9968,7 @@
             "星座彼氏-秋季篇"
           ],
           "released": "2009-09-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2023/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/61/44761.jpg\" alt=\"Starry☆Sky ~in Autumn~封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Starry☆Sky ~in Autumn~</h3><p>honeybee</p><div class=\"card-heat muted\">2009-09-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2023/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/43/49043.jpg\" alt=\"Starry☆Sky ~in Autumn~封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Starry☆Sky ~in Autumn~</h3><p>honeybee</p><div class=\"card-heat muted\">2009-09-25</div></a></article>"
         },
         {
           "name": "Starry☆Sky ~in Winter~",
@@ -10391,7 +10466,7 @@
             "School·Love！2～恋爱的百汇风～"
           ],
           "released": "2007-03-02",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1659/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/83/12383.jpg\" alt=\"すくぅ～るらぶっ！2～恋するパフェちっく～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>すくぅ～るらぶっ！2～恋するパフェちっく～</h3><p>ディサベル</p><div class=\"card-heat muted\">2007-03-02</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1659/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/42/153342.jpg\" data-cover-full=\"https://t.vndb.org/cv/42/153342.jpg\" alt=\"すくぅ～るらぶっ！2～恋するパフェちっく～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>すくぅ～るらぶっ！2～恋するパフェちっく～</h3><p>ディサベル</p><div class=\"card-heat muted\">2007-03-02</div></a></article>"
         },
         {
           "name": "朱鷺のことば",
@@ -10677,7 +10752,7 @@
             "yukimel"
           ],
           "released": "2015-03-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15064/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/67/95567.jpg\" alt=\"雪恋交融封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>雪恋交融</h3><p>Frontwing</p><div class=\"card-heat muted\">2015-03-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15064/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/67/95567.jpg\" alt=\"雪恋交融封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>雪恋交融</h3><p>フロントウイング</p><div class=\"card-heat muted\">2015-03-27</div></a></article>"
         },
         {
           "name": "ここから夏のイノセンス！",
@@ -10739,7 +10814,7 @@
             "Loca-Love: My Cute Roommate"
           ],
           "released": "2018-10-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v23067/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/05/76005.jpg\" data-cover-full=\"https://t.vndb.org/cv/05/76005.jpg\" alt=\"恋爱定位Location Love同居×后辈封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>恋爱定位Location Love同居×后辈</h3><p>Frontwing</p><div class=\"card-heat muted\">2018-10-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v23067/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/05/76005.jpg\" data-cover-full=\"https://t.vndb.org/cv/05/76005.jpg\" alt=\"恋爱定位Location Love同居×后辈封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>恋爱定位Location Love同居×后辈</h3><p>フロントウイング</p><div class=\"card-heat muted\">2018-10-26</div></a></article>"
         },
         {
           "name": "D.C.4 ～ダ・カーポ4～",
@@ -10767,7 +10842,7 @@
             "恋爱定位 电车×同级生"
           ],
           "released": "2019-08-30",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v25690/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/115492.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/115492.jpg\" alt=\"ろけらぶ 電車×同級生封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ろけらぶ 電車×同級生</h3><p>Frontwing</p><div class=\"card-heat muted\">2019-08-30</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v25690/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/115492.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/115492.jpg\" alt=\"ろけらぶ 電車×同級生封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ろけらぶ 電車×同級生</h3><p>フロントウイング</p><div class=\"card-heat muted\">2019-08-30</div></a></article>"
         },
         {
           "name": "アイキス",
@@ -10791,7 +10866,7 @@
             "恋爱定位 神社×先輩"
           ],
           "released": "2020-09-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26376/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ろけらぶ 神社×先輩</span></div><h3>ろけらぶ 神社×先輩</h3><p>Frontwing</p><div class=\"card-heat muted\">2020-09-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26376/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ろけらぶ 神社×先輩</span></div><h3>ろけらぶ 神社×先輩</h3><p>フロントウイング</p><div class=\"card-heat muted\">2020-09-25</div></a></article>"
         },
         {
           "name": "不可视之药与坎坷的命运",
@@ -11465,7 +11540,7 @@
             "流行之神 警视厅怪异事件档案"
           ],
           "released": "2004-08-05",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2063/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>流行り神 警視庁怪異事件ファイル</span></div><h3>流行り神 警視庁怪異事件ファイル</h3><p>株式会社日本一ソフトウェア / オーツー</p><div class=\"card-heat muted\">2004-08-05</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2063/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>流行り神 警視庁怪異事件ファイル</span></div><h3>流行り神 警視庁怪異事件ファイル</h3><p>株式会社日本一ソフトウェア</p><div class=\"card-heat muted\">2004-08-05</div></a></article>"
         },
         {
           "name": "月光のカルネヴァーレ",
@@ -11835,7 +11910,7 @@
             "Saya's Song"
           ],
           "released": "2003-12-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v97/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/40/104940.jpg\" data-cover-full=\"https://t.vndb.org/cv/40/104940.jpg\" alt=\"沙耶之歌封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>沙耶之歌</h3><p>ニトロプラス / あそべる！ ＢＤゲーム</p><div class=\"card-heat muted\">2003-12-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v97/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/40/104940.jpg\" data-cover-full=\"https://t.vndb.org/cv/40/104940.jpg\" alt=\"沙耶之歌封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>沙耶之歌</h3><p>ニトロプラス</p><div class=\"card-heat muted\">2003-12-26</div></a></article>"
         },
         {
           "name": "斩魔大圣Demonbane",
@@ -11850,7 +11925,7 @@
             "Zanma Taisei Demonbane"
           ],
           "released": "2003-04-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v231/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>斩魔大圣Demonbane</span></div><h3>斩魔大圣Demonbane</h3><p>ニトロプラス</p><div class=\"card-heat muted\">2003-04-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v231/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/93369.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/93369.jpg\" alt=\"斩魔大圣Demonbane封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>斩魔大圣Demonbane</h3><p>ニトロプラス</p><div class=\"card-heat muted\">2003-04-25</div></a></article>"
         },
         {
           "name": "機神飛翔デモンベイン",
@@ -12102,7 +12177,7 @@
             "妳是主人我是僕"
           ],
           "released": "2007-05-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v581/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/39/20639.jpg\" alt=\"君が主で執事が俺で封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君が主で執事が俺で</h3><p>みなとそふと</p><div class=\"card-heat muted\">2007-05-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v581/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/08/113108.jpg\" data-cover-full=\"https://t.vndb.org/cv/08/113108.jpg\" alt=\"君が主で執事が俺で封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君が主で執事が俺で</h3><p>みなとそふと</p><div class=\"card-heat muted\">2007-05-25</div></a></article>"
         },
         {
           "name": "姉、ちゃんとしようよっ！",
@@ -12609,7 +12684,7 @@
             "啪奇File"
           ],
           "released": "2002-09-06",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15334/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/84/20684.jpg\" alt=\"ぱちFile封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ぱちFile</h3><p>創美研究所</p><div class=\"card-heat muted\">2002-09-06</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15334/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>ぱちFile</span></div><h3>ぱちFile</h3><p>創美研究所</p><div class=\"card-heat muted\">2002-09-06</div></a></article>"
         },
         {
           "name": "真剣で私に恋しなさい！！SPARK",
@@ -12765,7 +12840,7 @@
             "ゴア・スクリーーミング・ショウ"
           ],
           "released": "2006-01-20",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v933/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/73/78073.jpg\" data-cover-full=\"https://t.vndb.org/cv/73/78073.jpg\" alt=\"戈尔尖叫秀封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>戈尔尖叫秀</h3><p>Black Cyc</p><div class=\"card-heat muted\">2006-01-20</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v933/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/87/75687.jpg\" data-cover-full=\"https://t.vndb.org/cv/87/75687.jpg\" alt=\"戈尔尖叫秀封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>戈尔尖叫秀</h3><p>Black Cyc</p><div class=\"card-heat muted\">2006-01-20</div></a></article>"
         },
         {
           "name": "恋する式（おとめ）～SHIKIGAMI 2008～",
@@ -13230,7 +13305,7 @@
             "战国天使"
           ],
           "released": "2011-07-29",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6713/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/119439.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/119439.jpg\" alt=\"戦国天使ジブリール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>戦国天使ジブリール</h3><p>Frontwing</p><div class=\"card-heat muted\">2011-07-29</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6713/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/119439.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/119439.jpg\" alt=\"戦国天使ジブリール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>戦国天使ジブリール</h3><p>フロントウイング</p><div class=\"card-heat muted\">2011-07-29</div></a></article>"
         },
         {
           "name": "はじめてどうし2～HAPPY バカップル～",
@@ -13430,7 +13505,7 @@
             "清纯少女"
           ],
           "released": "2012-09-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10238/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/31/26231.jpg\" alt=\"ピュアガール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ピュアガール</h3><p>Frontwing</p><div class=\"card-heat muted\">2012-09-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10238/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/31/26231.jpg\" alt=\"ピュアガール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ピュアガール</h3><p>フロントウイング</p><div class=\"card-heat muted\">2012-09-28</div></a></article>"
         },
         {
           "name": "淫蟲猟域",
@@ -13856,7 +13931,8 @@
             "サドブラ",
             "SDB",
             "狂之血",
-            "狂嗜之血"
+            "狂嗜之血",
+            "狂之血/狂虐之血/施虐狂之血"
           ],
           "released": "2019-12-20",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26721/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>SaDistic BlooD 狂嗜之血</span></div><h3>SaDistic BlooD 狂嗜之血</h3><p>Black Cyc</p><div class=\"card-heat muted\">2019-12-20</div></a></article>"
@@ -14297,7 +14373,7 @@
             "ATRI -My Dear Moments"
           ],
           "released": "2020-06-18",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v27448/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/76012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/76012.jpg\" alt=\"亚托莉 -我挚爱的时光-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>亚托莉 -我挚爱的时光-</h3><p>枕 / Frontwing</p><div class=\"card-heat muted\">2020-06-18</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v27448/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/76012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/76012.jpg\" alt=\"亚托莉 -我挚爱的时光-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>亚托莉 -我挚爱的时光-</h3><p>枕 / フロントウイング</p><div class=\"card-heat muted\">2020-06-18</div></a></article>"
         },
         {
           "name": "近月少女的礼仪",
@@ -16050,10 +16126,11 @@
             "贄の匣庭",
             "Nie no Hakoniwa",
             "Nie No Hakoniwa - Dollhouse of Offerings",
+            "Nie No Hakoniwa - Кукольный домик подношений",
             "贄之匣庭"
           ],
           "released": "2024-02-15",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26344/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/97/77397.jpg\" data-cover-full=\"https://t.vndb.org/cv/97/77397.jpg\" alt=\"贽之匣庭封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>贽之匣庭</h3><p>Chatte Noire</p><div class=\"card-heat muted\">2024-02-15</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26344/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/98/77398.jpg\" data-cover-full=\"https://t.vndb.org/cv/98/77398.jpg\" alt=\"贽之匣庭封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>贽之匣庭</h3><p>Chatte Noire</p><div class=\"card-heat muted\">2024-02-15</div></a></article>"
         },
         {
           "name": "献给神明般的你",
@@ -16170,7 +16247,7 @@
             "延期ＮＧ"
           ],
           "released": "2021-11-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v31740/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/46/137746.jpg\" data-cover-full=\"https://t.vndb.org/cv/46/137746.jpg\" alt=\"我们是不能延期了封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>我们是不能延期了</h3><p>ソノラ</p><div class=\"card-heat muted\">2021-11-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v31740/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/19/114919.jpg\" data-cover-full=\"https://t.vndb.org/cv/19/114919.jpg\" alt=\"我们是不能延期了封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>我们是不能延期了</h3><p>ソノラ</p><div class=\"card-heat muted\">2021-11-26</div></a></article>"
         },
         {
           "name": "マガツバライ",
@@ -16341,7 +16418,7 @@
             "Hanakimi"
           ],
           "released": "2025-05-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v54048/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/23/104523.jpg\" data-cover-full=\"https://t.vndb.org/cv/23/104523.jpg\" alt=\"将花朵献与你-Kinsenka-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>将花朵献与你-Kinsenka-</h3><p>Frontwing</p><div class=\"card-heat muted\">2025-05-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v54048/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/23/104523.jpg\" data-cover-full=\"https://t.vndb.org/cv/23/104523.jpg\" alt=\"将花朵献与你-Kinsenka-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>将花朵献与你-Kinsenka-</h3><p>フロントウイング</p><div class=\"card-heat muted\">2025-05-27</div></a></article>"
         },
         {
           "name": "姫と艶欲のインペリウム",
@@ -16474,16 +16551,17 @@
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v34848/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/78992.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/78992.jpg\" alt=\"甜蜜夏日封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>甜蜜夏日</h3><p>あざらしそふと</p><div class=\"card-heat muted\">2022-08-26</div></a></article>"
         },
         {
-          "name": "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
+          "name": "TORAWASE ～被囚禁的伪妃梦寐以求的幸福～",
           "aliases": [
             "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
+            "TORAWASE ～被囚禁的伪妃梦寐以求的幸福～",
             "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
             "TO-RA-WA-SE ~Toraware no Anata ga Yumemiru Shiawase~",
             "TORAWASE: The Girl in the Mirror",
             "TORAWASE ～被囚禁的偽妃夢寐以求的幸福～"
           ],
           "released": "2023-08-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v43468/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/130236.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/130236.jpg\" alt=\"TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～</h3><p>だーくワン！</p><div class=\"card-heat muted\">2023-08-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v43468/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/130236.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/130236.jpg\" alt=\"TORAWASE ～被囚禁的伪妃梦寐以求的幸福～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>TORAWASE ～被囚禁的伪妃梦寐以求的幸福～</h3><p>だーくワン！</p><div class=\"card-heat muted\">2023-08-25</div></a></article>"
         },
         {
           "name": "初恋マスターアップ",
@@ -16576,7 +16654,7 @@
             "巴德尔之心"
           ],
           "released": "2016-08-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18783/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/02/123602.jpg\" data-cover-full=\"https://t.vndb.org/cv/02/123602.jpg\" alt=\"BALDR HEART封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>BALDR HEART</h3><p>Team Baldrhead</p><div class=\"card-heat muted\">2016-08-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18783/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/04/123604.jpg\" data-cover-full=\"https://t.vndb.org/cv/04/123604.jpg\" alt=\"BALDR HEART封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>BALDR HEART</h3><p>Team Baldrhead</p><div class=\"card-heat muted\">2016-08-26</div></a></article>"
         },
         {
           "name": "牵绊闪耀的恋之伊吕波",
@@ -16773,7 +16851,8 @@
             "ディメンション凸ラバース！！",
             "Dimension Totsu Lovers!!",
             "とつラバ",
-            "totsuraba"
+            "totsuraba",
+            "Dimension Contortion Lover!!"
           ],
           "released": "2026-04-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v60663/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/38/146538.jpg\" data-cover-full=\"https://t.vndb.org/cv/38/146538.jpg\" alt=\"越界恋人!!封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>越界恋人!!</h3><p>CRYSTALiA</p><div class=\"card-heat muted\">2026-04-24</div></a></article>"
@@ -17490,7 +17569,7 @@
             "你与绽放的心之花"
           ],
           "released": "2026-08-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52780/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/28/135228.jpg\" data-cover-full=\"https://t.vndb.org/cv/28/135228.jpg\" alt=\"COCORO封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>COCORO</h3><p>Frontwing</p><div class=\"card-heat muted\">2026-08-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52780/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/28/135228.jpg\" data-cover-full=\"https://t.vndb.org/cv/28/135228.jpg\" alt=\"COCORO封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>COCORO</h3><p>フロントウイング</p><div class=\"card-heat muted\">2026-08-27</div></a></article>"
         },
         {
           "name": "夏之雨",
@@ -17533,7 +17612,7 @@
             "KonoSora FD"
           ],
           "released": "2013-01-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10979/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/79739.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/79739.jpg\" alt=\"在这苍穹展翅 -飞行日志-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>在这苍穹展翅 -飞行日志-</h3><p>PULLTOP</p><div class=\"card-heat muted\">2013-01-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10979/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/08/76408.jpg\" data-cover-full=\"https://t.vndb.org/cv/08/76408.jpg\" alt=\"在这苍穹展翅 -飞行日志-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>在这苍穹展翅 -飞行日志-</h3><p>PULLTOP</p><div class=\"card-heat muted\">2013-01-25</div></a></article>"
         },
         {
           "name": "この大空に、翼をひろげて snow presents",
@@ -17601,7 +17680,7 @@
             "灰色 -CHRONOS REBELLION-"
           ],
           "released": "2023-04-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32101/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/76034.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/76034.jpg\" alt=\"グリザイア クロノスリベリオン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>グリザイア クロノスリベリオン</h3><p>Frontwing</p><div class=\"card-heat muted\">2023-04-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32101/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/76034.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/76034.jpg\" alt=\"グリザイア クロノスリベリオン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>グリザイア クロノスリベリオン</h3><p>フロントウイング</p><div class=\"card-heat muted\">2023-04-28</div></a></article>"
         },
         {
           "name": "在这苍穹展翅 GIFT EDITION",
@@ -17623,7 +17702,7 @@
             "긴카"
           ],
           "released": "2023-10-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v38430/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/15/91415.jpg\" data-cover-full=\"https://t.vndb.org/cv/15/91415.jpg\" alt=\"GINKA封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>GINKA</h3><p>Frontwing</p><div class=\"card-heat muted\">2023-10-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v38430/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/15/91415.jpg\" data-cover-full=\"https://t.vndb.org/cv/15/91415.jpg\" alt=\"GINKA封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>GINKA</h3><p>フロントウイング</p><div class=\"card-heat muted\">2023-10-26</div></a></article>"
         },
         {
           "name": "ToHeart2",
@@ -17764,7 +17843,7 @@
             "星歌～Starlight Serenade～"
           ],
           "released": "2009-12-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2938/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/12/25912.jpg\" alt=\"ほしうた～Starlight Serenade～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ほしうた～Starlight Serenade～</h3><p>Frontwing</p><div class=\"card-heat muted\">2009-12-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2938/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/12/25912.jpg\" alt=\"ほしうた～Starlight Serenade～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ほしうた～Starlight Serenade～</h3><p>フロントウイング</p><div class=\"card-heat muted\">2009-12-25</div></a></article>"
         },
         {
           "name": "魔界天使ジブリール4",
@@ -17777,7 +17856,7 @@
             "魔界天使吉普莉露 4"
           ],
           "released": "2010-04-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3307/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール4</span></div><h3>魔界天使ジブリール4</h3><p>Frontwing</p><div class=\"card-heat muted\">2010-04-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3307/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール4</span></div><h3>魔界天使ジブリール4</h3><p>フロントウイング</p><div class=\"card-heat muted\">2010-04-23</div></a></article>"
         },
         {
           "name": "コートの中の天使達",
@@ -17825,7 +17904,7 @@
             "灰色的果实"
           ],
           "released": "2011-02-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5154/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/55/90355.jpg\" data-cover-full=\"https://t.vndb.org/cv/55/90355.jpg\" alt=\"灰色的果实 -LE FRUIT DE LA GRISAIA-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的果实 -LE FRUIT DE LA GRISAIA-</h3><p>Frontwing</p><div class=\"card-heat muted\">2011-02-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5154/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/55/90355.jpg\" data-cover-full=\"https://t.vndb.org/cv/55/90355.jpg\" alt=\"灰色的果实 -LE FRUIT DE LA GRISAIA-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的果实 -LE FRUIT DE LA GRISAIA-</h3><p>フロントウイング</p><div class=\"card-heat muted\">2011-02-25</div></a></article>"
         },
         {
           "name": "ティンクル☆くるせいだーす -Passion Star Stream-",
@@ -17892,7 +17971,7 @@
             "그리자이아의 미궁"
           ],
           "released": "2012-02-24",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7723/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/56/90356.jpg\" data-cover-full=\"https://t.vndb.org/cv/56/90356.jpg\" alt=\"灰色的迷宫封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的迷宫</h3><p>Frontwing</p><div class=\"card-heat muted\">2012-02-24</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7723/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/56/90356.jpg\" data-cover-full=\"https://t.vndb.org/cv/56/90356.jpg\" alt=\"灰色的迷宫封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的迷宫</h3><p>フロントウイング</p><div class=\"card-heat muted\">2012-02-24</div></a></article>"
         },
         {
           "name": "灰色的乐园",
@@ -17905,7 +17984,7 @@
             "L'Éden De La Grisaia"
           ],
           "released": "2013-05-24",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7724/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/79012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/79012.jpg\" alt=\"灰色的乐园封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的乐园</h3><p>Frontwing</p><div class=\"card-heat muted\">2013-05-24</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7724/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/79012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/79012.jpg\" alt=\"灰色的乐园封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的乐园</h3><p>フロントウイング</p><div class=\"card-heat muted\">2013-05-24</div></a></article>"
         },
         {
           "name": "赤い水晶の瞳",
@@ -17976,7 +18055,7 @@
             "偶像魔法少女小满 前篇"
           ],
           "released": "2014-08-15",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14973/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/75926.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/75926.jpg\" alt=\"偶像魔法少女小满☆满封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>偶像魔法少女小满☆满</h3><p>Frontwing</p><div class=\"card-heat muted\">2014-08-15</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14973/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/75926.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/75926.jpg\" alt=\"偶像魔法少女小满☆满封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>偶像魔法少女小满☆满</h3><p>フロントウイング</p><div class=\"card-heat muted\">2014-08-15</div></a></article>"
         },
         {
           "name": "果つることなき未来ヨリ",
@@ -17991,7 +18070,7 @@
             "自无尽的未来"
           ],
           "released": "2015-11-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15080/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>果つることなき未来ヨリ</span></div><h3>果つることなき未来ヨリ</h3><p>Frontwing</p><div class=\"card-heat muted\">2015-11-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15080/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>果つることなき未来ヨリ</span></div><h3>果つることなき未来ヨリ</h3><p>フロントウイング</p><div class=\"card-heat muted\">2015-11-27</div></a></article>"
         },
         {
           "name": "ぺろぺろ☆てぃーちゃー ～ダメダメお兄ちゃんとコスプレえっち？～",
@@ -18014,7 +18093,7 @@
             "The Leisure of Grisaia"
           ],
           "released": "2015-10-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18830/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/75934.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/75934.jpg\" alt=\"灰色的有闲封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的有闲</h3><p>Frontwing</p><div class=\"card-heat muted\">2015-10-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18830/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/75934.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/75934.jpg\" alt=\"灰色的有闲封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的有闲</h3><p>フロントウイング</p><div class=\"card-heat muted\">2015-10-23</div></a></article>"
         },
         {
           "name": "灰色的残光",
@@ -18026,7 +18105,7 @@
             "The Afterglow of Grisaia"
           ],
           "released": "2015-12-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18831/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/75936.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/75936.jpg\" alt=\"灰色的残光封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的残光</h3><p>Frontwing</p><div class=\"card-heat muted\">2015-12-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18831/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/35/75935.jpg\" data-cover-full=\"https://t.vndb.org/cv/35/75935.jpg\" alt=\"灰色的残光封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的残光</h3><p>フロントウイング</p><div class=\"card-heat muted\">2015-12-25</div></a></article>"
         },
         {
           "name": "灰色的旋律",
@@ -18038,7 +18117,7 @@
             "The Melody of Grisaia"
           ],
           "released": "2016-03-04",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v19072/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/38/75938.jpg\" data-cover-full=\"https://t.vndb.org/cv/38/75938.jpg\" alt=\"灰色的旋律封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的旋律</h3><p>Frontwing</p><div class=\"card-heat muted\">2016-03-04</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v19072/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/37/75937.jpg\" data-cover-full=\"https://t.vndb.org/cv/37/75937.jpg\" alt=\"灰色的旋律封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色的旋律</h3><p>フロントウイング</p><div class=\"card-heat muted\">2016-03-04</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第1卷",
@@ -18053,7 +18132,7 @@
             "PT1"
           ],
           "released": "2017-04-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v20194/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/91/75991.jpg\" data-cover-full=\"https://t.vndb.org/cv/91/75991.jpg\" alt=\"灰色幻影扳机第1卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第1卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2017-04-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v20194/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/91/75991.jpg\" data-cover-full=\"https://t.vndb.org/cv/91/75991.jpg\" alt=\"灰色幻影扳机第1卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第1卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2017-04-28</div></a></article>"
         },
         {
           "name": "ずっといっしょ",
@@ -18080,7 +18159,7 @@
             "桃色衣橱"
           ],
           "released": "2018-04-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v21458/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/78/99578.jpg\" data-cover-full=\"https://t.vndb.org/cv/78/99578.jpg\" alt=\"ももいろクローゼット封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ももいろクローゼット</h3><p>Frontwing</p><div class=\"card-heat muted\">2018-04-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v21458/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/78/99578.jpg\" data-cover-full=\"https://t.vndb.org/cv/78/99578.jpg\" alt=\"ももいろクローゼット封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ももいろクローゼット</h3><p>フロントウイング</p><div class=\"card-heat muted\">2018-04-27</div></a></article>"
         },
         {
           "name": "かすたむおんなのこ ぷるぷるぷ～る",
@@ -18108,7 +18187,7 @@
             "PT2"
           ],
           "released": "2017-04-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22790/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/88/75988.jpg\" data-cover-full=\"https://t.vndb.org/cv/88/75988.jpg\" alt=\"灰色幻影扳机第2卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第2卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2017-04-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22790/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/88/75988.jpg\" data-cover-full=\"https://t.vndb.org/cv/88/75988.jpg\" alt=\"灰色幻影扳机第2卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第2卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2017-04-28</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第3卷",
@@ -18120,7 +18199,7 @@
             "PT3"
           ],
           "released": "2017-07-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22791/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/93/75993.jpg\" data-cover-full=\"https://t.vndb.org/cv/93/75993.jpg\" alt=\"灰色幻影扳机第3卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第3卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2017-07-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22791/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/93/75993.jpg\" data-cover-full=\"https://t.vndb.org/cv/93/75993.jpg\" alt=\"灰色幻影扳机第3卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第3卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2017-07-28</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第4卷",
@@ -18133,7 +18212,7 @@
             "PT4"
           ],
           "released": "2018-01-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22792/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/75996.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/75996.jpg\" alt=\"灰色幻影扳机第4卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第4卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2018-01-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v22792/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/75996.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/75996.jpg\" alt=\"灰色幻影扳机第4卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第4卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2018-01-26</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第5卷",
@@ -18146,7 +18225,7 @@
             "PT5"
           ],
           "released": "2018-07-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v23190/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/76001.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/76001.jpg\" alt=\"灰色幻影扳机第5卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第5卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2018-07-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v23190/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/76001.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/76001.jpg\" alt=\"灰色幻影扳机第5卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第5卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2018-07-27</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第6卷",
@@ -18158,7 +18237,7 @@
             "PT6"
           ],
           "released": "2019-04-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v24938/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/11/76011.jpg\" data-cover-full=\"https://t.vndb.org/cv/11/76011.jpg\" alt=\"灰色幻影扳机第6卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第6卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2019-04-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v24938/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/11/76011.jpg\" data-cover-full=\"https://t.vndb.org/cv/11/76011.jpg\" alt=\"灰色幻影扳机第6卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第6卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2019-04-26</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第5.5卷",
@@ -18170,7 +18249,7 @@
             "PT5.5"
           ],
           "released": "2019-04-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v25280/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/09/76009.jpg\" data-cover-full=\"https://t.vndb.org/cv/09/76009.jpg\" alt=\"灰色幻影扳机第5.5卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第5.5卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2019-04-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v25280/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/09/76009.jpg\" data-cover-full=\"https://t.vndb.org/cv/09/76009.jpg\" alt=\"灰色幻影扳机第5.5卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第5.5卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2019-04-26</div></a></article>"
         },
         {
           "name": "ずっといっしょ CD-ROM COLLECTION -うきうき智香ちゃん-",
@@ -18193,7 +18272,7 @@
             "PT7"
           ],
           "released": "2020-07-22",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28151/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/15/76015.jpg\" data-cover-full=\"https://t.vndb.org/cv/15/76015.jpg\" alt=\"灰色幻影扳机第7卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第7卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2020-07-22</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28151/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/15/76015.jpg\" data-cover-full=\"https://t.vndb.org/cv/15/76015.jpg\" alt=\"灰色幻影扳机第7卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第7卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2020-07-22</div></a></article>"
         },
         {
           "name": "ずっといっしょ CD-ROM COLLECTION -すきすき美樹ちゃん-",
@@ -18216,7 +18295,7 @@
             "寒蝉鸣泣之时 雀"
           ],
           "released": "2009-11-12",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32082/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/29/118729.jpg\" data-cover-full=\"https://t.vndb.org/cv/29/118729.jpg\" alt=\"ひぐらしの哭く頃に 雀封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ひぐらしの哭く頃に 雀</h3><p>株式会社AQインタラクティブ / 株式会社シティコネクション</p><div class=\"card-heat muted\">2009-11-12</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32082/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/89/154189.jpg\" data-cover-full=\"https://t.vndb.org/cv/89/154189.jpg\" alt=\"ひぐらしの哭く頃に 雀封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ひぐらしの哭く頃に 雀</h3><p>株式会社AQインタラクティブ / 株式会社シティコネクション</p><div class=\"card-heat muted\">2009-11-12</div></a></article>"
         },
         {
           "name": "灰色幻影扳机第8卷",
@@ -18228,7 +18307,7 @@
             "PT8"
           ],
           "released": "2022-02-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32919/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/25/76025.jpg\" data-cover-full=\"https://t.vndb.org/cv/25/76025.jpg\" alt=\"灰色幻影扳机第8卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第8卷</h3><p>Frontwing</p><div class=\"card-heat muted\">2022-02-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32919/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/25/76025.jpg\" data-cover-full=\"https://t.vndb.org/cv/25/76025.jpg\" alt=\"灰色幻影扳机第8卷封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>灰色幻影扳机第8卷</h3><p>フロントウイング</p><div class=\"card-heat muted\">2022-02-25</div></a></article>"
         },
         {
           "name": "少女☆歌劇 レヴュースタァライト 舞台奏像劇 遥かなるエルドラド",
@@ -18243,7 +18322,7 @@
             "少女☆歌劇 レヴュースタァライト　舞台奏像劇　遥かなるエルドラド"
           ],
           "released": "2024-08-07",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v41815/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/82/83882.jpg\" data-cover-full=\"https://t.vndb.org/cv/82/83882.jpg\" alt=\"少女☆歌劇 レヴュースタァライト 舞台奏像劇 遥かなるエルドラド封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>少女☆歌劇 レヴュースタァライト 舞台奏像劇 遥かなるエルドラド</h3><p>Frontwing</p><div class=\"card-heat muted\">2024-08-07</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v41815/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/82/83882.jpg\" data-cover-full=\"https://t.vndb.org/cv/82/83882.jpg\" alt=\"少女☆歌劇 レヴュースタァライト 舞台奏像劇 遥かなるエルドラド封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>少女☆歌劇 レヴュースタァライト 舞台奏像劇 遥かなるエルドラド</h3><p>フロントウイング</p><div class=\"card-heat muted\">2024-08-07</div></a></article>"
         },
         {
           "name": "Basilisk～ケチャップ大戦争！！お前の秘密は知っている～",
@@ -18264,7 +18343,7 @@
             "Grisaia no Shin Kajitsu –Shuuketsu no Hyakka–"
           ],
           "released": "2027",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68574/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/144012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/144012.jpg\" alt=\"グリザイアの新果実 –集結の百果–封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>グリザイアの新果実 –集結の百果–</h3><p>Frontwing</p><div class=\"card-heat muted\">2027</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v68574/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/12/144012.jpg\" data-cover-full=\"https://t.vndb.org/cv/12/144012.jpg\" alt=\"グリザイアの新果実 –集結の百果–封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>グリザイアの新果実 –集結の百果–</h3><p>フロントウイング</p><div class=\"card-heat muted\">2027</div></a></article>"
         },
         {
           "name": "妹調教日記√happy end & another",
@@ -18286,7 +18365,7 @@
             "纯真少女"
           ],
           "released": "2014-02-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13223/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/19/129919.jpg\" data-cover-full=\"https://t.vndb.org/cv/19/129919.jpg\" alt=\"イノセントガール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>イノセントガール</h3><p>Frontwing</p><div class=\"card-heat muted\">2014-02-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13223/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/19/129919.jpg\" data-cover-full=\"https://t.vndb.org/cv/19/129919.jpg\" alt=\"イノセントガール封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>イノセントガール</h3><p>フロントウイング</p><div class=\"card-heat muted\">2014-02-28</div></a></article>"
         },
         {
           "name": "日冕之华",
@@ -18300,7 +18379,7 @@
             "日冕之华 vol.1 来自银河的礼物"
           ],
           "released": "2016-07-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v19125/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/42/75942.jpg\" data-cover-full=\"https://t.vndb.org/cv/42/75942.jpg\" alt=\"日冕之华封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>日冕之华</h3><p>Frontwing</p><div class=\"card-heat muted\">2016-07-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v19125/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/42/75942.jpg\" data-cover-full=\"https://t.vndb.org/cv/42/75942.jpg\" alt=\"日冕之华封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>日冕之华</h3><p>フロントウイング</p><div class=\"card-heat muted\">2016-07-27</div></a></article>"
         },
         {
           "name": "流星 -a wish star-",
@@ -18336,7 +18415,7 @@
             "女巫的茶会"
           ],
           "released": "2002-09-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v173/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/97007.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/97007.jpg\" alt=\"魔女のお茶会封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魔女のお茶会</h3><p>Frontwing</p><div class=\"card-heat muted\">2002-09-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v173/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/97007.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/97007.jpg\" alt=\"魔女のお茶会封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魔女のお茶会</h3><p>フロントウイング</p><div class=\"card-heat muted\">2002-09-27</div></a></article>"
         },
         {
           "name": "きみはぐ",
@@ -18347,7 +18426,7 @@
             "君抱"
           ],
           "released": "2007-03-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v571/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/46/52546.jpg\" alt=\"きみはぐ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>きみはぐ</h3><p>Frontwing</p><div class=\"card-heat muted\">2007-03-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v571/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/08/152808.jpg\" data-cover-full=\"https://t.vndb.org/cv/08/152808.jpg\" alt=\"きみはぐ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>きみはぐ</h3><p>フロントウイング</p><div class=\"card-heat muted\">2007-03-23</div></a></article>"
         },
         {
           "name": "タイムリープ",
@@ -18358,7 +18437,7 @@
             "时间跳跃"
           ],
           "released": "2007-12-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v759/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/04/97904.jpg\" data-cover-full=\"https://t.vndb.org/cv/04/97904.jpg\" alt=\"タイムリープ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>タイムリープ</h3><p>Frontwing</p><div class=\"card-heat muted\">2007-12-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v759/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/04/97904.jpg\" data-cover-full=\"https://t.vndb.org/cv/04/97904.jpg\" alt=\"タイムリープ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>タイムリープ</h3><p>フロントウイング</p><div class=\"card-heat muted\">2007-12-27</div></a></article>"
         },
         {
           "name": "魔界天使ジブリール",
@@ -18372,7 +18451,7 @@
             "魔界天使吉普莉露"
           ],
           "released": "2004-04-23",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v760/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール</span></div><h3>魔界天使ジブリール</h3><p>Frontwing</p><div class=\"card-heat muted\">2004-04-23</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v760/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール</span></div><h3>魔界天使ジブリール</h3><p>フロントウイング</p><div class=\"card-heat muted\">2004-04-23</div></a></article>"
         },
         {
           "name": "魔界天使ジブリール－episode2－",
@@ -18385,7 +18464,7 @@
             "魔界天使吉普莉露 2"
           ],
           "released": "2005-04-22",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v761/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/119436.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/119436.jpg\" alt=\"魔界天使ジブリール－episode2－封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魔界天使ジブリール－episode2－</h3><p>Frontwing</p><div class=\"card-heat muted\">2005-04-22</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v761/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/119436.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/119436.jpg\" alt=\"魔界天使ジブリール－episode2－封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>魔界天使ジブリール－episode2－</h3><p>フロントウイング</p><div class=\"card-heat muted\">2005-04-22</div></a></article>"
         },
         {
           "name": "めがちゅ! -Megamisama Chuuihou-",
@@ -18398,7 +18477,7 @@
             "女神注意报"
           ],
           "released": "2006-09-29",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v762/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>めがちゅ! -Megamisama Chuuihou-</span></div><h3>めがちゅ! -Megamisama Chuuihou-</h3><p>Frontwing</p><div class=\"card-heat muted\">2006-09-29</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v762/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>めがちゅ! -Megamisama Chuuihou-</span></div><h3>めがちゅ! -Megamisama Chuuihou-</h3><p>フロントウイング</p><div class=\"card-heat muted\">2006-09-29</div></a></article>"
         },
         {
           "name": "魔界天使ジブリール－episode3－",
@@ -18412,7 +18491,7 @@
             "魔界天使吉普莉露 3"
           ],
           "released": "2008-06-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v763/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール－episode3－</span></div><h3>魔界天使ジブリール－episode3－</h3><p>Frontwing</p><div class=\"card-heat muted\">2008-06-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v763/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>魔界天使ジブリール－episode3－</span></div><h3>魔界天使ジブリール－episode3－</h3><p>フロントウイング</p><div class=\"card-heat muted\">2008-06-27</div></a></article>"
         },
         {
           "name": "ほしうた",
@@ -18423,7 +18502,7 @@
             "星歌"
           ],
           "released": "2008-12-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1002/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/09/147809.jpg\" data-cover-full=\"https://t.vndb.org/cv/09/147809.jpg\" alt=\"ほしうた封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ほしうた</h3><p>Frontwing</p><div class=\"card-heat muted\">2008-12-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1002/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/09/147809.jpg\" data-cover-full=\"https://t.vndb.org/cv/09/147809.jpg\" alt=\"ほしうた封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ほしうた</h3><p>フロントウイング</p><div class=\"card-heat muted\">2008-12-26</div></a></article>"
         },
         {
           "name": "そらうた",
@@ -18435,7 +18514,7 @@
             "空歌"
           ],
           "released": "2004-08-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1053/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/05/1305.jpg\" alt=\"そらうた封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>そらうた</h3><p>Frontwing</p><div class=\"card-heat muted\">2004-08-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1053/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/05/1305.jpg\" alt=\"そらうた封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>そらうた</h3><p>フロントウイング</p><div class=\"card-heat muted\">2004-08-27</div></a></article>"
         },
         {
           "name": "私立アキハバラ学園",
@@ -18448,7 +18527,7 @@
             "秋叶原私立学院"
           ],
           "released": "2003-08-29",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1102/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>私立アキハバラ学園</span></div><h3>私立アキハバラ学園</h3><p>Frontwing</p><div class=\"card-heat muted\">2003-08-29</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1102/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>私立アキハバラ学園</span></div><h3>私立アキハバラ学園</h3><p>フロントウイング</p><div class=\"card-heat muted\">2003-08-29</div></a></article>"
         },
         {
           "name": "ボーイミーツガール",
@@ -18460,7 +18539,7 @@
             "男孩遇见女孩"
           ],
           "released": "2006-02-24",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1489/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ボーイミーツガール</span></div><h3>ボーイミーツガール</h3><p>Frontwing</p><div class=\"card-heat muted\">2006-02-24</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1489/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ボーイミーツガール</span></div><h3>ボーイミーツガール</h3><p>フロントウイング</p><div class=\"card-heat muted\">2006-02-24</div></a></article>"
         },
         {
           "name": "カナリア ～この想いを歌に乗せて～",
@@ -18472,7 +18551,7 @@
             "金丝雀 ～将这份思绪乘上歌声～"
           ],
           "released": "2000-08-04",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1498/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/56/6856.jpg\" alt=\"カナリア ～この想いを歌に乗せて～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>カナリア ～この想いを歌に乗せて～</h3><p>Frontwing</p><div class=\"card-heat muted\">2000-08-04</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1498/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/56/6856.jpg\" alt=\"カナリア ～この想いを歌に乗せて～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>カナリア ～この想いを歌に乗せて～</h3><p>フロントウイング</p><div class=\"card-heat muted\">2000-08-04</div></a></article>"
         },
         {
           "name": "フーリガン",
@@ -18483,7 +18562,7 @@
             "流氓"
           ],
           "released": "2001-11-22",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1499/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/34/5034.jpg\" alt=\"フーリガン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>フーリガン</h3><p>Frontwing</p><div class=\"card-heat muted\">2001-11-22</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1499/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/34/5034.jpg\" alt=\"フーリガン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>フーリガン</h3><p>フロントウイング</p><div class=\"card-heat muted\">2001-11-22</div></a></article>"
         },
         {
           "name": "タイムリープぱらだいす",
@@ -18494,7 +18573,7 @@
             "时间跳跃天堂"
           ],
           "released": "2009-08-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1661/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/97907.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/97907.jpg\" alt=\"タイムリープぱらだいす封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>タイムリープぱらだいす</h3><p>Frontwing</p><div class=\"card-heat muted\">2009-08-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1661/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/97907.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/97907.jpg\" alt=\"タイムリープぱらだいす封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>タイムリープぱらだいす</h3><p>フロントウイング</p><div class=\"card-heat muted\">2009-08-28</div></a></article>"
         },
         {
           "name": "スイートレガシー",
@@ -18506,7 +18585,7 @@
             "甜蜜的传承 ~我和她之间的甜蜜情缘~"
           ],
           "released": "2002-04-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1830/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/144207.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/144207.jpg\" alt=\"スイートレガシー封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>スイートレガシー</h3><p>Frontwing</p><div class=\"card-heat muted\">2002-04-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1830/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/07/144207.jpg\" data-cover-full=\"https://t.vndb.org/cv/07/144207.jpg\" alt=\"スイートレガシー封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>スイートレガシー</h3><p>フロントウイング</p><div class=\"card-heat muted\">2002-04-26</div></a></article>"
         },
         {
           "name": "あきばこ～「私立アキハバラ学園」ファンディスク～",
@@ -18517,7 +18596,7 @@
             "秋叶箱～「秋叶原私立学院」粉丝光盘～"
           ],
           "released": "2003-12-19",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2546/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/03/97003.jpg\" data-cover-full=\"https://t.vndb.org/cv/03/97003.jpg\" alt=\"あきばこ～「私立アキハバラ学園」ファンディスク～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>あきばこ～「私立アキハバラ学園」ファンディスク～</h3><p>Frontwing</p><div class=\"card-heat muted\">2003-12-19</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2546/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/03/97003.jpg\" data-cover-full=\"https://t.vndb.org/cv/03/97003.jpg\" alt=\"あきばこ～「私立アキハバラ学園」ファンディスク～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>あきばこ～「私立アキハバラ学園」ファンディスク～</h3><p>フロントウイング</p><div class=\"card-heat muted\">2003-12-19</div></a></article>"
         },
         {
           "name": "ISLAND",
@@ -18527,7 +18606,7 @@
             "アイランド"
           ],
           "released": "2016-04-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18498/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/75939.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/75939.jpg\" alt=\"ISLAND封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ISLAND</h3><p>Frontwing</p><div class=\"card-heat muted\">2016-04-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18498/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/75939.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/75939.jpg\" alt=\"ISLAND封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ISLAND</h3><p>フロントウイング</p><div class=\"card-heat muted\">2016-04-28</div></a></article>"
         },
         {
           "name": "神曲战姬：零域和鸣",
@@ -18540,7 +18619,7 @@
             "神曲戰姬：零域和鳴"
           ],
           "released": "2026-07-22",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v61093/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/95/149995.jpg\" data-cover-full=\"https://t.vndb.org/cv/95/149995.jpg\" alt=\"神曲战姬：零域和鸣封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>神曲战姬：零域和鸣</h3><p>Frontwing</p><div class=\"card-heat muted\">2026-07-22</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v61093/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/95/149995.jpg\" data-cover-full=\"https://t.vndb.org/cv/95/149995.jpg\" alt=\"神曲战姬：零域和鸣封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>神曲战姬：零域和鸣</h3><p>フロントウイング</p><div class=\"card-heat muted\">2026-07-22</div></a></article>"
         },
         {
           "name": "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-",
@@ -18549,10 +18628,11 @@
             "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-",
             "Grisaia: Shuuketsu no Hyakka -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-",
             "Grisaia: The Hundred Fruits of Gathering",
+            "グリ百",
             "灰色 集结的百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-"
           ],
           "released": "2026",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v62700/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-</span></div><h3>グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-</h3><p>Frontwing</p><div class=\"card-heat muted\">2026</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v62700/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/152401.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/152401.jpg\" alt=\"グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-</h3><p>グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-</p><div class=\"card-heat muted\">2026</div></a></article>"
         },
         {
           "name": "服从我吧！最终抉择：路西法",
@@ -18563,8 +18643,8 @@
             "服從我！終擇晨星：路西法",
             "Obey Me! SC"
           ],
-          "released": "2026",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v63472/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/10/129010.jpg\" data-cover-full=\"https://t.vndb.org/cv/10/129010.jpg\" alt=\"服从我吧！最终抉择：路西法封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>服从我吧！最终抉择：路西法</h3><p>Frontwing</p><div class=\"card-heat muted\">2026</div></a></article>"
+          "released": "2026-11-16",
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v63472/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/10/129010.jpg\" data-cover-full=\"https://t.vndb.org/cv/10/129010.jpg\" alt=\"服从我吧！最终抉择：路西法封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>服从我吧！最终抉择：路西法</h3><p>フロントウイング</p><div class=\"card-heat muted\">2026-11-16</div></a></article>"
         },
         {
           "name": "女装山脉",
@@ -19535,7 +19615,7 @@
             "Summer Pockets～在夏日的耀眼之中～"
           ],
           "released": "2026-12-18",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v69324/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>Summer Pockets Sunnyside Stories</span></div><h3>Summer Pockets Sunnyside Stories</h3><p>Key</p><div class=\"card-heat muted\">2026-12-18</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v69324/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/155796.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/155796.jpg\" alt=\"Summer Pockets Sunnyside Stories封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Summer Pockets Sunnyside Stories</h3><p>Key</p><div class=\"card-heat muted\">2026-12-18</div></a></article>"
         },
         {
           "name": "ねがい",
@@ -20410,7 +20490,7 @@
             "飞翔于天空，第7种魔法。"
           ],
           "released": "2009-10-02",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1617/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/89/27989.jpg\" alt=\"空を飛ぶ、7つ目の魔法。封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>空を飛ぶ、7つ目の魔法。</h3><p>La&#39;cryma</p><div class=\"card-heat muted\">2009-10-02</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1617/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/70/155370.jpg\" data-cover-full=\"https://t.vndb.org/cv/70/155370.jpg\" alt=\"空を飛ぶ、7つ目の魔法。封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>空を飛ぶ、7つ目の魔法。</h3><p>La&#39;cryma</p><div class=\"card-heat muted\">2009-10-02</div></a></article>"
         },
         {
           "name": "Princess Party Camellia ～プリンセスパーティーカメリア～",
@@ -20468,7 +20548,7 @@
             "タイムピース アンサンブル"
           ],
           "released": "2013-12-27",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v12831/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/94769.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/94769.jpg\" alt=\"Timepiece Ensemble封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Timepiece Ensemble</h3><p>GLace</p><div class=\"card-heat muted\">2013-12-27</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v12831/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/94769.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/94769.jpg\" alt=\"Timepiece Ensemble封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Timepiece Ensemble</h3><p>GLacé</p><div class=\"card-heat muted\">2013-12-27</div></a></article>"
         },
         {
           "name": "恋式マニュアル",
@@ -20478,7 +20558,7 @@
             "Koishiki Manual"
           ],
           "released": "2014-02-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13718/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/74/94774.jpg\" data-cover-full=\"https://t.vndb.org/cv/74/94774.jpg\" alt=\"恋式マニュアル封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>恋式マニュアル</h3><p>GLace</p><div class=\"card-heat muted\">2014-02-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v13718/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/74/94774.jpg\" data-cover-full=\"https://t.vndb.org/cv/74/94774.jpg\" alt=\"恋式マニュアル封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>恋式マニュアル</h3><p>GLacé</p><div class=\"card-heat muted\">2014-02-28</div></a></article>"
         },
         {
           "name": "小女ラムネ",
@@ -20667,7 +20747,7 @@
             "闪耀明星偶像企划 Nagisa"
           ],
           "released": "2020-06-19",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28640/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/50/82250.jpg\" data-cover-full=\"https://t.vndb.org/cv/50/82250.jpg\" alt=\"爱的闪耀偶像企划 Nagisa封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>爱的闪耀偶像企划 Nagisa</h3><p>Sushi soft</p><div class=\"card-heat muted\">2020-06-19</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28640/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/46/82246.jpg\" data-cover-full=\"https://t.vndb.org/cv/46/82246.jpg\" alt=\"爱的闪耀偶像企划 Nagisa封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>爱的闪耀偶像企划 Nagisa</h3><p>Sushi soft</p><div class=\"card-heat muted\">2020-06-19</div></a></article>"
         },
         {
           "name": "爱的闪耀偶像企划 Reika",
@@ -20870,7 +20950,7 @@
             "RBL"
           ],
           "released": "2025-06-05",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v47771/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/115769.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/115769.jpg\" alt=\"红铃的恸哭封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>红铃的恸哭</h3><p>株式会社ボルテージ / 有限会社ウニコ / AmuLit</p><div class=\"card-heat muted\">2025-06-05</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v47771/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/69/115769.jpg\" data-cover-full=\"https://t.vndb.org/cv/69/115769.jpg\" alt=\"红铃的恸哭封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>红铃的恸哭</h3><p>AmuLit</p><div class=\"card-heat muted\">2025-06-05</div></a></article>"
         },
         {
           "name": "崩课后 .LIVE　-黄昏之镜-",
@@ -21044,7 +21124,7 @@
             "恋爱，我就借走咯",
             "恋愛、借りちゃいました",
             "Ren'ai, Karichaimashita",
-            "Koikari - Love For Hire",
+            "Renai Karichaimashita: Koikari - Love For Hire",
             "こいかり",
             "れんかり",
             "Renkari",
@@ -21188,12 +21268,13 @@
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v49227/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/45/73545.jpg\" data-cover-full=\"https://t.vndb.org/cv/45/73545.jpg\" alt=\"八卦恋爱 after festival封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>八卦恋爱 after festival</h3><p>ASa Project</p><div class=\"card-heat muted\">2024-03-29</div></a></article>"
         },
         {
-          "name": "与恋爱初次见面",
+          "name": "恋爱，初次见面",
           "aliases": [
             "恋愛、はじめまして",
-            "与恋爱初次见面",
+            "恋爱，初次见面",
             "恋愛、はじめまして",
             "Ren'ai, Hajimemashite",
+            "KoiHaji: Loser to Lover",
             "恋はじ",
             "Koihaji",
             "恋初",
@@ -21201,7 +21282,7 @@
             "恋爱、初邂逅"
           ],
           "released": "2025-02-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52702/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/31/99831.jpg\" data-cover-full=\"https://t.vndb.org/cv/31/99831.jpg\" alt=\"与恋爱初次见面封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>与恋爱初次见面</h3><p>ASa Project</p><div class=\"card-heat muted\">2025-02-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v52702/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/31/99831.jpg\" data-cover-full=\"https://t.vndb.org/cv/31/99831.jpg\" alt=\"恋爱，初次见面封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>恋爱，初次见面</h3><p>ASa Project</p><div class=\"card-heat muted\">2025-02-28</div></a></article>"
         },
         {
           "name": "月光のアドニス",
@@ -21718,7 +21799,7 @@
             "RE."
           ],
           "released": "2006-02-03",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2676/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/30/3230.jpg\" alt=\"Re:封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Re:</h3><p>フライングシャイン</p><div class=\"card-heat muted\">2006-02-03</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2676/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/27/155027.jpg\" data-cover-full=\"https://t.vndb.org/cv/27/155027.jpg\" alt=\"Re:封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Re:</h3><p>フライングシャイン</p><div class=\"card-heat muted\">2006-02-03</div></a></article>"
         },
         {
           "name": "マイくろ～オレガワタシデボクガアタシデ～",
@@ -22383,7 +22464,7 @@
             "Sakura no Sora to, Kimi no Koto -Sweet Petals For My Dear-"
           ],
           "released": "2011-05-20",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5500/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/20/98820.jpg\" data-cover-full=\"https://t.vndb.org/cv/20/98820.jpg\" alt=\"サクラの空と、君のコト -Sweet Petals For My Dear-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>サクラの空と、君のコト -Sweet Petals For My Dear-</h3><p>ひよこソフト</p><div class=\"card-heat muted\">2011-05-20</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5500/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/82/155382.jpg\" data-cover-full=\"https://t.vndb.org/cv/82/155382.jpg\" alt=\"サクラの空と、君のコト -Sweet Petals For My Dear-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>サクラの空と、君のコト -Sweet Petals For My Dear-</h3><p>ひよこソフト</p><div class=\"card-heat muted\">2011-05-20</div></a></article>"
         },
         {
           "name": "萌え萌え大戦争☆げんだいばーん",
@@ -24028,7 +24109,7 @@
             "To Heart PSE"
           ],
           "released": "1999-03-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v30616/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/87/89487.jpg\" data-cover-full=\"https://t.vndb.org/cv/87/89487.jpg\" alt=\"ToHeart封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ToHeart</h3><p>AQUAPLUS / 株式会社タムソフト / 株式会社スティング</p><div class=\"card-heat muted\">1999-03-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v30616/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/37/111637.jpg\" data-cover-full=\"https://t.vndb.org/cv/37/111637.jpg\" alt=\"ToHeart封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ToHeart</h3><p>AQUAPLUS / 株式会社タムソフト / 株式会社スティング</p><div class=\"card-heat muted\">1999-03-25</div></a></article>"
         },
         {
           "name": "義賊探偵ノスリ",
@@ -24453,7 +24534,7 @@
             "PENDULUM"
           ],
           "released": "2015-06-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15226/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>PENDULUM</span></div><h3>PENDULUM</h3><p>KAI</p><div class=\"card-heat muted\">2015-06-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v15226/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/16/151116.jpg\" data-cover-full=\"https://t.vndb.org/cv/16/151116.jpg\" alt=\"PENDULUM封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>PENDULUM</h3><p>KAI</p><div class=\"card-heat muted\">2015-06-26</div></a></article>"
         },
         {
           "name": "SKY & HEART LAST SURVIVAL",
@@ -24494,7 +24575,7 @@
             "受讚頌者 給逝者的搖籃曲"
           ],
           "released": "2002-04-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/65/77965.jpg\" data-cover-full=\"https://t.vndb.org/cv/65/77965.jpg\" alt=\"传颂之物封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>传颂之物</h3><p>Leaf / AQUAPLUS / 株式会社スティング</p><div class=\"card-heat muted\">2002-04-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/27/89127.jpg\" data-cover-full=\"https://t.vndb.org/cv/27/89127.jpg\" alt=\"传颂之物封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>传颂之物</h3><p>Leaf / AQUAPLUS / 株式会社スティング</p><div class=\"card-heat muted\">2002-04-26</div></a></article>"
         },
         {
           "name": "愛佳でいくの!!",
@@ -24660,7 +24741,7 @@
             "魔法☆古董"
           ],
           "released": "2000-04-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v186/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/64/100964.jpg\" data-cover-full=\"https://t.vndb.org/cv/64/100964.jpg\" alt=\"まじかる☆アンティーク封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>まじかる☆アンティーク</h3><p>Leaf</p><div class=\"card-heat muted\">2000-04-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v186/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>まじかる☆アンティーク</span></div><h3>まじかる☆アンティーク</h3><p>Leaf</p><div class=\"card-heat muted\">2000-04-28</div></a></article>"
         },
         {
           "name": "Routes",
@@ -24684,7 +24765,7 @@
             "Leaf Visual Novel Series Volume 1"
           ],
           "released": "1996-01-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v235/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>雫</span></div><h3>雫</h3><p>Leaf</p><div class=\"card-heat muted\">1996-01-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v235/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/32/91332.jpg\" data-cover-full=\"https://t.vndb.org/cv/32/91332.jpg\" alt=\"雫封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>雫</h3><p>Leaf</p><div class=\"card-heat muted\">1996-01-26</div></a></article>"
         },
         {
           "name": "誰彼~たそがれ~",
@@ -25363,7 +25444,7 @@
             "Doki Doki Edebiyat Kulübü!",
             "Doki Doki Літературний клуб!",
             "Câu lạc bộ Văn Học vui nhộn",
-            "心動動文學社！",
+            "心跳文學社！",
             "DDLC",
             "DDLCP",
             "DDLC+",
@@ -25415,7 +25496,7 @@
             "西历2236年"
           ],
           "released": "2015-04-06",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18814/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/42/79042.jpg\" data-cover-full=\"https://t.vndb.org/cv/42/79042.jpg\" alt=\"西暦2236年封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>西暦2236年</h3><p>クロロ</p><div class=\"card-heat muted\">2015-04-06</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18814/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/76792.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/76792.jpg\" alt=\"西暦2236年封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>西暦2236年</h3><p>クロロ</p><div class=\"card-heat muted\">2015-04-06</div></a></article>"
         },
         {
           "name": "西暦2236年の秘書",
@@ -26167,9 +26248,9 @@
           "aliases": [
             "カラカラ",
             "カラカラ",
-            "Karakara",
-            "Krkr",
             "KARAKARA",
+            "Krkr",
+            "Karakara",
             "KARAKARA R18版"
           ],
           "released": "2016-06-27",
@@ -26205,6 +26286,7 @@
           "aliases": [
             "カラカラ2",
             "カラカラ2",
+            "KARAKARA2",
             "Karakara 2",
             "KARAKARA2 R18版"
           ],
@@ -26244,13 +26326,14 @@
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v24208/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/45/83245.jpg\" data-cover-full=\"https://t.vndb.org/cv/45/83245.jpg\" alt=\"泡沫冬景封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>泡沫冬景</h3><p>Nekoday / Koraku</p><div class=\"card-heat muted\">2019-12-20</div></a></article>"
         },
         {
-          "name": "KARAKARA 3",
+          "name": "KARAKARA3",
           "aliases": [
-            "KARAKARA 3",
+            "KARAKARA3",
+            "KARAKARA3",
             "KARAKARA 3"
           ],
-          "released": "TBA",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v24371/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>KARAKARA 3</span></div><h3>KARAKARA 3</h3><p>calme</p><div class=\"card-heat muted\">TBA</div></a></article>"
+          "released": "2026-11-24",
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v24371/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/152726.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/152726.jpg\" alt=\"KARAKARA3封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>KARAKARA3</h3><p>calme</p><div class=\"card-heat muted\">2026-11-24</div></a></article>"
         },
         {
           "name": "ルリイロデイズ ~Heavenly Blue~",
@@ -26343,7 +26426,7 @@
             "小金井与金凤蝶"
           ],
           "released": "2026-11-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v63082/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/61/130261.jpg\" data-cover-full=\"https://t.vndb.org/cv/61/130261.jpg\" alt=\"小金井荘と金色の揚羽蝶封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>小金井荘と金色の揚羽蝶</h3><p>sprite</p><div class=\"card-heat muted\">2026-11-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v63082/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/61/130261.jpg\" data-cover-full=\"https://t.vndb.org/cv/61/130261.jpg\" alt=\"小金井荘と金色の揚羽蝶封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>小金井荘と金色の揚羽蝶</h3><p>sprite / flowers.studio</p><div class=\"card-heat muted\">2026-11-26</div></a></article>"
         },
         {
           "name": "娇蛮任性HIGHSPEC",
@@ -44921,7 +45004,7 @@
             "さくらねこ"
           ],
           "count": 4,
-          "html": "<a class=\"directory-person\" href=\"@@ROOT@@staff/s16130/\"><span class=\"directory-avatar\" aria-hidden=\"true\">さ</span><div><h3>さくらねこ</h3><p>4 部原画参与作品</p><small>与恋爱初次见面 / 国王恋爱</small></div><span class=\"person-arrow\" aria-hidden=\"true\">↗</span></a>"
+          "html": "<a class=\"directory-person\" href=\"@@ROOT@@staff/s16130/\"><span class=\"directory-avatar\" aria-hidden=\"true\">さ</span><div><h3>さくらねこ</h3><p>4 部原画参与作品</p><small>恋爱，初次见面 / 国王恋爱</small></div><span class=\"person-arrow\" aria-hidden=\"true\">↗</span></a>"
         },
         {
           "name": "新川 尚士",
@@ -45143,7 +45226,7 @@
             "NK"
           ],
           "count": 2,
-          "html": "<a class=\"directory-person\" href=\"@@ROOT@@staff/s19201/\"><span class=\"directory-avatar\" aria-hidden=\"true\">N</span><div><h3>NK</h3><p>2 部原画参与作品</p><small>一如她的撒娇方式。 / TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～</small></div><span class=\"person-arrow\" aria-hidden=\"true\">↗</span></a>"
+          "html": "<a class=\"directory-person\" href=\"@@ROOT@@staff/s19201/\"><span class=\"directory-avatar\" aria-hidden=\"true\">N</span><div><h3>NK</h3><p>2 部原画参与作品</p><small>TORAWASE ～被囚禁的伪妃梦寐以求的幸福～ / 一如她的撒娇方式。</small></div><span class=\"person-arrow\" aria-hidden=\"true\">↗</span></a>"
         },
         {
           "name": "胡桃-v-夹子",

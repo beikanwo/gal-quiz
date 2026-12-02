@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:23:20.563Z",
+  "updatedAt": "2026-12-02T03:48:42.822Z",
   "entries": [
     {
       "id": "v69315",
@@ -47,7 +47,8 @@
         "E x E",
         "E × E",
         "Empty Embryo",
-        "Empty x Embryo"
+        "Empty x Embryo",
+        "E×E"
       ],
       "image": "https://t.vndb.org/cv/30/111730.jpg",
       "subtitle": "ゆずソフト",
@@ -82,7 +83,9 @@
         "Bra-Ban!",
         "Braban!",
         "BRA-BAN! ~the bonds of melody~",
-        "ぶらばん!～The bonds of melody～"
+        "ぶらばん!～The bonds of melody～",
+        "管乐恋曲！~The bonds of melody~",
+        "ぶらばん! ~The bonds of melody"
       ],
       "image": "https://t.vndb.org/cv/60/88660.jpg",
       "subtitle": "ゆずソフト",
@@ -96,7 +99,8 @@
         "青空がっこのせんせい君。",
         "青空がっこのせんせい君。",
         "Aozora Gakko no Sensei-kun.",
-        "Aozora Gakko no Senseikun."
+        "Aozora Gakko no Senseikun.",
+        "青空学校的老师君。"
       ],
       "image": "https://t.vndb.org/cv/27/101527.jpg",
       "subtitle": "すたじおみりす",
@@ -140,7 +144,8 @@
       "aliases": [
         "天神乱漫 LUCKY or UNLUCKY!?",
         "天神乱漫 LUCKY or UNLUCKY!?",
-        "Tenshin Ranman Lucky or Unlucky!?"
+        "Tenshin Ranman Lucky or Unlucky!?",
+        "天神乱漫"
       ],
       "image": "https://t.vndb.org/cv/11/27811.jpg",
       "subtitle": "ゆずソフト",
@@ -168,9 +173,10 @@
       "aliases": [
         "はじめてのおてつだい",
         "はじめてのおてつだい",
-        "Hajimete no Otetsudai"
+        "Hajimete no Otetsudai",
+        "第一次帮忙"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/25/152625.jpg",
       "subtitle": "Studio Ring",
       "path": "works/v1618/"
     },
@@ -214,7 +220,8 @@
       "aliases": [
         "絶望 ～青い果実の散花～",
         "絶望 ～青い果実の散花～",
-        "Zetsubou ~Aoi Kajitsu no Sanka~"
+        "Zetsubou ~Aoi Kajitsu no Sanka~",
+        "绝望 ～青涩果实的散花～"
       ],
       "image": "https://t.vndb.org/cv/36/90836.jpg",
       "subtitle": "スタジオメビウス",
@@ -228,7 +235,8 @@
         "The God of Death",
         "The God of Death",
         "ザ ゴッド オブ デス",
-        "ゴッデス"
+        "ゴッデス",
+        "死亡之神"
       ],
       "image": null,
       "subtitle": "スタジオメビウス",
@@ -256,7 +264,8 @@
       "aliases": [
         "しょうよん！コドモ☆ちゃれんじ",
         "しょうよん！コドモ☆ちゃれんじ",
-        "Shouyon! Kodomo☆Challenge"
+        "Shouyon! Kodomo☆Challenge",
+        "摇啊摇！～萌娃大挑战☆～"
       ],
       "image": null,
       "subtitle": "チームエグゾーダス",
@@ -311,9 +320,10 @@
       "aliases": [
         "許嫁",
         "許嫁",
-        "Iinazuke"
+        "Iinazuke",
+        "许嫁"
       ],
-      "image": "https://t.vndb.org/cv/06/53006.jpg",
+      "image": "https://t.vndb.org/cv/26/155626.jpg",
       "subtitle": "ZERO",
       "path": "works/v11582/"
     },
@@ -425,7 +435,8 @@
         "暗黒SNOW",
         "暗黒SNOW",
         "Dark SNOW",
-        "ダークスノー"
+        "ダークスノー",
+        "暗黑SNOW"
       ],
       "image": "https://t.vndb.org/cv/01/153801.jpg",
       "subtitle": "スタジオメビウス",
@@ -464,7 +475,8 @@
         "LLLJ",
         "L3J",
         "ララジャム",
-        "Lala Jam"
+        "Lala Jam",
+        "逐光柠檬协奏曲 | 聚光灯下的青柠恋曲 | 橘光柠水随想曲"
       ],
       "image": "https://t.vndb.org/cv/06/109906.jpg",
       "subtitle": "ゆずソフト",
@@ -477,7 +489,8 @@
       "aliases": [
         "AYAKASHI アヤカシ",
         "AYAKASHI アヤカシ",
-        "Ayakashi"
+        "Ayakashi",
+        "AYAKASHI 妖"
       ],
       "image": null,
       "subtitle": "ApRicoT",
@@ -531,7 +544,8 @@
       "aliases": [
         "メタモルファンタジー",
         "メタモルファンタジー",
-        "Metamor Fantasy"
+        "Metamor Fantasy",
+        "变身幻想  + SP"
       ],
       "image": "https://t.vndb.org/cv/14/89714.jpg",
       "subtitle": "エスクード",
@@ -592,7 +606,8 @@
         "ひのまるっ",
         "ひのまるっ",
         "Hinomaru",
-        "Hinomaru-Instruction"
+        "Hinomaru-Instruction",
+        "日之丸"
       ],
       "image": "https://t.vndb.org/cv/96/127696.jpg",
       "subtitle": "WHEEL",
@@ -605,7 +620,8 @@
       "aliases": [
         "ジュエルスオーシャン",
         "ジュエルスオーシャン",
-        "Jewels Ocean"
+        "Jewels Ocean",
+        "宝石海洋"
       ],
       "image": "https://t.vndb.org/cv/43/89643.jpg",
       "subtitle": "エスクード",
@@ -618,7 +634,8 @@
       "aliases": [
         "太陽のプロミア",
         "太陽のプロミア",
-        "Taiyou no Promia"
+        "Taiyou no Promia",
+        "太阳的普罗米亚"
       ],
       "image": "https://t.vndb.org/cv/63/89263.jpg",
       "subtitle": "Seven Wonder",
@@ -631,7 +648,8 @@
       "aliases": [
         "桜花センゴク!～信長ちゃんの恋して野望!?～",
         "桜花センゴク!～信長ちゃんの恋して野望!?～",
-        "Ouka Sengoku! ~Nobunaga-chan no Koishite Yabou!?~"
+        "Ouka Sengoku! ~Nobunaga-chan no Koishite Yabou!?~",
+        "樱花战国!～信长酱恋爱野望!?～"
       ],
       "image": "https://t.vndb.org/cv/65/28665.jpg",
       "subtitle": "ApRicoT",
@@ -644,7 +662,8 @@
       "aliases": [
         "とびっきりRUIN",
         "とびっきりRUIN",
-        "Tobikkiri Ruin"
+        "Tobikkiri Ruin",
+        "格外RUIN"
       ],
       "image": "https://t.vndb.org/cv/12/6112.jpg",
       "subtitle": "エスクード",
@@ -670,7 +689,8 @@
       "aliases": [
         "なでしこドリップ",
         "なでしこドリップ",
-        "Nadeshiko Drip"
+        "Nadeshiko Drip",
+        "抚子滴落"
       ],
       "image": "https://t.vndb.org/cv/99/26499.jpg",
       "subtitle": "Apricot Plum",
@@ -684,7 +704,9 @@
         "流聖天使プリマヴェール",
         "流聖天使プリマヴェール",
         "Ryuusei Tenshi Primaveil",
-        "Shooting Holiness Prima Veil V"
+        "Shooting Holiness Prima Veil V",
+        "流聖天使プリマヴェール ～捕らわれの天使～ + 流聖天使プリマヴェールV",
+        "流圣天使普莉玛贝璐 ～被俘的天使～ + 流圣天使普莉玛贝璐V"
       ],
       "image": null,
       "subtitle": "エスクード",
@@ -697,7 +719,8 @@
       "aliases": [
         "ラブリー・ラブドール",
         "ラブリー・ラブドール",
-        "Lovely Lovedoll"
+        "Lovely Lovedoll",
+        "可爱·爱情人偶"
       ],
       "image": null,
       "subtitle": "エスクード",
@@ -710,7 +733,8 @@
       "aliases": [
         "太陽のプロミア　Flowering Days",
         "太陽のプロミア　Flowering Days",
-        "Taiyou no Promia Flowering Days"
+        "Taiyou no Promia Flowering Days",
+        "太阳的普罗米亚　Flowering Days"
       ],
       "image": "https://t.vndb.org/cv/84/127684.jpg",
       "subtitle": "Seven Wonder",
@@ -726,7 +750,8 @@
         "Ojou-sama wa Gokigen Naname",
         "大小姐心情很糟糕",
         "お嬢ナナ",
-        "Ojounana"
+        "Ojounana",
+        "大小姐心情很糟糕 + 七波After"
       ],
       "image": "https://t.vndb.org/cv/67/113867.jpg",
       "subtitle": "ensemble",
@@ -772,7 +797,10 @@
         "Koi Suru Kimochi no Kasanekata",
         "Koikata: How Our Love Grows",
         "恋爱心情的重叠方式",
-        "Koikata"
+        "Koikata",
+        "Koi Suru Kimochi no  Kasanekata",
+        "恋慕之心的交织方式",
+        "千層戀心"
       ],
       "image": "https://t.vndb.org/cv/72/113872.jpg",
       "subtitle": "ensemble",
@@ -820,7 +848,8 @@
         "玉响未来",
         "タマユラミライ",
         "Tamayura Mirai",
-        "玉響未來"
+        "玉響未來",
+        "玉响未来 | 玉響未來"
       ],
       "image": "https://t.vndb.org/cv/72/78272.jpg",
       "subtitle": "Azurite",
@@ -836,7 +865,8 @@
         "かけぬけ★青春スパーキング！",
         "Kakenuke★Seishun Sparking!",
         "Kakenuke★Forward to Our Sparking Youth!",
-        "綻放★青春全力向前衝！"
+        "綻放★青春全力向前衝！",
+        "闪耀★青春追逐记/绽放★青春全力向前冲！"
       ],
       "image": "https://t.vndb.org/cv/65/95965.jpg",
       "subtitle": "SAGA PLANETS",
@@ -851,7 +881,8 @@
         "ガラス姫と鏡の従者",
         "Glass Hime to Kagami no Juusha",
         "Princess of glass and Retinue of mirrors",
-        "玻璃公主与镜之从者"
+        "玻璃公主与镜之从者",
+        "玻璃姬与镜之从者"
       ],
       "image": "https://t.vndb.org/cv/89/101689.jpg",
       "subtitle": "戯画",
@@ -864,7 +895,8 @@
       "aliases": [
         "コイ×ミツ ～千葉静玖とサボテンの手紙～",
         "コイ×ミツ ～千葉静玖とサボテンの手紙～",
-        "Koi x Mitsu ~Senba Shizuku to Saboten no Tegami~"
+        "Koi x Mitsu ~Senba Shizuku to Saboten no Tegami~",
+        "甜恋×蜜语 ~千叶静玖与仙人掌的书信~"
       ],
       "image": "https://t.vndb.org/cv/31/104531.jpg",
       "subtitle": "とるてそふと",
@@ -877,7 +909,8 @@
       "aliases": [
         "コイ×ミツ ～絹織双鳩とお菓子の国の約束～",
         "コイ×ミツ ～絹織双鳩とお菓子の国の約束～",
-        "Koi x Mitsu ~Kinuori Futaba to Okashi no Kuni no Yakusoku~"
+        "Koi x Mitsu ~Kinuori Futaba to Okashi no Kuni no Yakusoku~",
+        "甜恋×蜜语 绢织双鸠与点心国的约定"
       ],
       "image": null,
       "subtitle": "とるてそふと",
@@ -891,7 +924,9 @@
         "アマエミ-longing for you-",
         "绘缘蜜恋-longing for you-",
         "アマエミ-longing for you-",
-        "Amaemi -longing for you-"
+        "Amaemi -longing for you-",
+        "アマエミ -longing for you",
+        "绘缘蜜恋"
       ],
       "image": "https://t.vndb.org/cv/20/106020.jpg",
       "subtitle": "あざらしそふと",
@@ -922,7 +957,8 @@
         "アンミツ",
         "ambimitsu",
         "엠비셔스 미션",
-        "안미츠"
+        "안미츠",
+        "雄星壮志-Ambitious Mission"
       ],
       "image": "https://t.vndb.org/cv/48/114848.jpg",
       "subtitle": "SAGA PLANETS",
@@ -977,7 +1013,8 @@
       "aliases": [
         "Magus Tale Infinity",
         "Magus Tale Infinity",
-        "マギウステイル インフィニティ"
+        "マギウステイル インフィニティ",
+        "MagusTale Infinity-世界树与恋爱魔法使  FANDISK"
       ],
       "image": "https://t.vndb.org/cv/32/89532.jpg",
       "subtitle": "ワールプール",
@@ -1007,7 +1044,8 @@
         "乙女恋心プリスター",
         "乙女恋心プリスター",
         "Otome Renshin Prister",
-        "ORP"
+        "ORP",
+        "少女恋心普莉斯塔"
       ],
       "image": null,
       "subtitle": "エスクード",
@@ -1021,7 +1059,9 @@
         "Pia♥キャロットへようこそ!!G.P.",
         "Pia♥キャロットへようこそ!!G.P.",
         "Pia♥Carrot e Youkoso!! G.P.",
-        "Pia Carrot e Youkoso!! Gakuen Princess"
+        "Pia Carrot e Youkoso!! Gakuen Princess",
+        "（十）快餐店之恋！！G.P.",
+        "歡迎來到咖啡屋！！G.P."
       ],
       "image": "https://t.vndb.org/cv/50/94450.jpg",
       "subtitle": "カクテル・ソフト",
@@ -1035,7 +1075,8 @@
         "77（セブンズ） ～And, two stars meet again～",
         "77～双星再会之时～",
         "77（セブンズ） ～And, two stars meet again～",
-        "77 (Sevens) ~And, two stars meet again~"
+        "77 (Sevens) ~And, two stars meet again~",
+        "77和 ~双星再会之时~"
       ],
       "image": "https://t.vndb.org/cv/06/89406.jpg",
       "subtitle": "ワールプール",
@@ -1061,7 +1102,8 @@
       "aliases": [
         "輝光翼戦記 天空のユミナFD -ForeverDreams-",
         "輝光翼戦記 天空のユミナFD -ForeverDreams-",
-        "Kikouyoku Senki Tenkuu no Yumina FD  -ForeverDreams-"
+        "Kikouyoku Senki Tenkuu no Yumina FD  -ForeverDreams-",
+        "辉光翼战记 天空的由弥那FD -ForeverDreams-"
       ],
       "image": "https://t.vndb.org/cv/40/27640.jpg",
       "subtitle": "ETERNAL",
@@ -1075,7 +1117,9 @@
         "Pia♥キャロットへようこそ!!4",
         "Pia♥キャロットへようこそ!!4",
         "Pia♥Carrot e Youkoso!! 4",
-        "Welcome to Pia Carrot 4"
+        "Welcome to Pia Carrot 4",
+        "（十二）快餐店之恋！！4",
+        "歡迎來到咖啡屋！！4"
       ],
       "image": "https://t.vndb.org/cv/32/94432.jpg",
       "subtitle": "カクテル・ソフト",
@@ -1101,7 +1145,8 @@
       "aliases": [
         "乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～",
         "乙女恋心プリスターFANDISC ～もっとHに恋せよ乙女!～",
-        "Otome Renshin Prister Fandisc ~Motto H ni Koi Seyo Otome!~"
+        "Otome Renshin Prister Fandisc ~Motto H ni Koi Seyo Otome!~",
+        "少女恋心普莉斯塔FANDISC ～更加H地恋爱吧少女!～"
       ],
       "image": null,
       "subtitle": "エスクード",
@@ -1130,7 +1175,8 @@
         "輝光翼戦記 銀の刻のコロナ",
         "輝光翼戦記 銀の刻のコロナ",
         "Kikouyoku Senki Gin no Toki no Corona",
-        "Corona the Dragon Maiden"
+        "Corona the Dragon Maiden",
+        "辉光翼战记 银之刻的克罗娜"
       ],
       "image": "https://t.vndb.org/cv/07/26107.jpg",
       "subtitle": "ETERNAL",
@@ -1143,7 +1189,8 @@
       "aliases": [
         "舞風のメルト -Where leads to feeling destination-",
         "舞風のメルト -Where leads to feeling destination-",
-        "Maikaze no Melt -Where Leads to Feeling Destination-"
+        "Maikaze no Melt -Where Leads to Feeling Destination-",
+        "舞风的物语 -Where leads to feeling destination-"
       ],
       "image": "https://t.vndb.org/cv/24/97524.jpg",
       "subtitle": "ワールプール",
@@ -1157,7 +1204,8 @@
         "竜翼のメロディア -Diva with the blessed dragonol-",
         "龙翼的咏叹调 -与圣龙之翼共舞的歌姬-",
         "竜翼のメロディア -Diva with the blessed dragonol-",
-        "Ryuuyoku no Melodia -Diva With the Blessed Dragonol-"
+        "Ryuuyoku no Melodia -Diva With the Blessed Dragonol-",
+        "龙翼的旋律"
       ],
       "image": "https://t.vndb.org/cv/26/97126.jpg",
       "subtitle": "ワールプール",
@@ -1188,7 +1236,8 @@
         "輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-",
         "輝光翼戦記 銀の刻のコロナ -Fortune Dragon’s-",
         "Kikouyoku Senki Gin no Toki no Corona -Fortune Dragon's-",
-        "銀の刻のコロナFD"
+        "銀の刻のコロナFD",
+        "辉光翼战记 银之刻的克罗娜 -Fortune Dragon’s-"
       ],
       "image": "https://t.vndb.org/cv/27/25527.jpg",
       "subtitle": "ETERNAL",
@@ -1203,7 +1252,8 @@
         "うそつき王子と悩めるお姫さま –Princess syndrome–",
         "Usotsuki Ouji to Nayameru Ohime-sama -Princess Syndrome-",
         "うそつき王子と悩めるお姫さま –プリンセスシンドローム–",
-        "usomeru"
+        "usomeru",
+        "说谎的王子和忧郁的公主—公主综合症—"
       ],
       "image": "https://t.vndb.org/cv/89/101789.jpg",
       "subtitle": "ワールプール",
@@ -1220,7 +1270,8 @@
         "Hapymaher -Fragmentation Dream-",
         "ハピメア FD",
         "Hapimea FD",
-        "幸福噩梦FD"
+        "幸福噩梦FD",
+        "幸福噩梦 FD"
       ],
       "image": "https://t.vndb.org/cv/66/89366.jpg",
       "subtitle": "パープルソフトウェア",
@@ -1235,7 +1286,8 @@
         "柯罗的怀表",
         "クロノクロック",
         "Chrono Clock",
-        "ChronoClock"
+        "ChronoClock",
+        "克洛的时钟/柯罗的怀表"
       ],
       "image": "https://t.vndb.org/cv/23/76523.jpg",
       "subtitle": "パープルソフトウェア",
@@ -1249,7 +1301,8 @@
         "ワールド・エレクション",
         "ワールド・エレクション",
         "World Election",
-        "ワルエレ"
+        "ワルエレ",
+        "世界选举"
       ],
       "image": "https://t.vndb.org/cv/26/91426.jpg",
       "subtitle": "ワールプール",
@@ -1325,7 +1378,8 @@
         "根暗なクラスメイトが俺の胃袋を掴んで放してくれない",
         "Nekura na Classmate ga Ore no Ibukuro o Tsukande Hanashite Kurenai",
         "根クラ",
-        "根暗なクラスメイトの胸を間違って揉んだら、いつの間にか胃袋を掴まれていました！"
+        "根暗なクラスメイトの胸を間違って揉んだら、いつの間にか胃袋を掴まれていました！",
+        "阴沉的同班同学抓住我的胃袋不放"
       ],
       "image": "https://t.vndb.org/cv/07/108507.jpg",
       "subtitle": "株式会社エンターグラム / Kinetic Novels",
@@ -1341,7 +1395,8 @@
         "FORTUNE×WORLD ~Bokura ga Game o Tsukuru Riyuu~",
         "ぼくゲ",
         "ボロゲ",
-        "Boroge"
+        "Boroge",
+        "幸福×世界~我们制作游戏的理由~"
       ],
       "image": "https://t.vndb.org/cv/46/137146.jpg",
       "subtitle": "GLOVETY",
@@ -1354,7 +1409,8 @@
       "aliases": [
         "Relirium -レリリウム- 遺跡と出逢いと冒険と",
         "Relirium -レリリウム- 遺跡と出逢いと冒険と",
-        "Relirium - Iseki to Deai to Bouken to"
+        "Relirium - Iseki to Deai to Bouken to",
+        "Relirium - 废墟 遭遇与冒险"
       ],
       "image": "https://t.vndb.org/cv/79/123979.jpg",
       "subtitle": "ワールプール",
@@ -1369,7 +1425,8 @@
         "カフェトリカルカフェ",
         "Cafe-Trical-Cafe",
         "Cafetori",
-        "カフェトリ"
+        "カフェトリ",
+        "特里卡尔咖啡馆"
       ],
       "image": "https://t.vndb.org/cv/73/137673.jpg",
       "subtitle": "まどそふと",
@@ -1382,7 +1439,8 @@
       "aliases": [
         "ぽっと -Rondo for Dears-",
         "ぽっと -Rondo for Dears-",
-        "Pot -Rondo for Dears-"
+        "Pot -Rondo for Dears-",
+        "小壶-Rondo for Dears-"
       ],
       "image": "https://t.vndb.org/cv/17/29117.jpg",
       "subtitle": "あんく",
@@ -1429,9 +1487,10 @@
         "bokuboku",
         "bokunatsu",
         "bokunatu",
-        "Me, and Our Summer"
+        "Me, and Our Summer",
+        "我与、我们的夏天"
       ],
-      "image": "https://t.vndb.org/cv/45/28545.jpg",
+      "image": "https://t.vndb.org/cv/10/98110.jpg",
       "subtitle": "light",
       "path": "works/v2574/"
     },
@@ -1444,7 +1503,8 @@
         "あまつみそらに！",
         "Amatsu Misora ni!",
         "あまみそ",
-        "Amamiso"
+        "Amamiso",
+        "在天津御空之中！"
       ],
       "image": "https://t.vndb.org/cv/15/112015.jpg",
       "subtitle": "クロシェット",
@@ -1502,7 +1562,9 @@
         "あえて無視するキミとの未来 ～Relay broadcast～",
         "硬要无视与你的未来 ~Relay broadcast~",
         "あえて無視するキミとの未来 ～Relay broadcast～",
-        "Aete Mushi Suru Kimi to no Mirai ~Relay Broadcast~"
+        "Aete Mushi Suru Kimi to no Mirai ~Relay Broadcast~",
+        "あえて無視するキミとの未来～Relay broadcast～",
+        "硬要无视与你的未来"
       ],
       "image": "https://t.vndb.org/cv/71/94771.jpg",
       "subtitle": "ALcot ハニカム",
@@ -1532,7 +1594,8 @@
         "Clover Day's",
         "幸運草的約定",
         "クローバーデイズ",
-        "CLD"
+        "CLD",
+        "幸运草的约定 | 四叶草的约定 | Clover Day's"
       ],
       "image": "https://t.vndb.org/cv/50/94750.jpg",
       "subtitle": "ALcot",
@@ -1561,9 +1624,12 @@
         "LOVEREC.",
         "LOVEREC.",
         "ラブレコ．",
-        "Rabureko"
+        "Rabureko",
+        "LOVE REC.",
+        "Love Rec.",
+        "心动映画集"
       ],
-      "image": "https://t.vndb.org/cv/77/93777.jpg",
+      "image": "https://t.vndb.org/cv/93/129893.jpg",
       "subtitle": "ALcot",
       "path": "works/v16906/"
     },
@@ -1638,7 +1704,8 @@
         "はじめてのおるすばん",
         "Hajimete no Orusuban",
         "HajiRusu",
-        "はじるす"
+        "はじるす",
+        "第一次看家"
       ],
       "image": "https://t.vndb.org/cv/82/129482.jpg",
       "subtitle": "ZERO",
@@ -1654,7 +1721,8 @@
         "Itaike na Kanojo",
         "itakano",
         "Ijimerarekko Monogatari ~Itaike na Kanojo~",
-        "いじめられっ子物語　～いたいけな彼女～"
+        "いじめられっ子物語　～いたいけな彼女～",
+        "我的娇弱女友"
       ],
       "image": null,
       "subtitle": "ZERO",
@@ -1667,7 +1735,8 @@
       "aliases": [
         "はじめてのおいしゃさん",
         "はじめてのおいしゃさん",
-        "Hajimete no Oisha-san"
+        "Hajimete no Oisha-san",
+        "第一次当医生"
       ],
       "image": "https://t.vndb.org/cv/81/129481.jpg",
       "subtitle": "ZERO",
@@ -1682,7 +1751,8 @@
         "ななみとこのみのおしえてA・B・C",
         "Nanami to Konomi no Oshiete ABC",
         "Please Teach Me ABC",
-        "ななみとこのみのおしえてえー・びー・しー"
+        "ななみとこのみのおしえてえー・びー・しー",
+        "奈奈美和好美的教教看A·B·C"
       ],
       "image": null,
       "subtitle": "Studio Ring",
@@ -1695,7 +1765,8 @@
       "aliases": [
         "おやつのじかん",
         "おやつのじかん",
-        "Oyatsu no Jikan"
+        "Oyatsu no Jikan",
+        "点心时间"
       ],
       "image": "https://t.vndb.org/cv/68/60768.jpg",
       "subtitle": "Studio Ring",
@@ -1708,7 +1779,8 @@
       "aliases": [
         "リリミエスタ",
         "リリミエスタ",
-        "Lili:Miesta"
+        "Lili:Miesta",
+        "莉莉米埃斯塔"
       ],
       "image": "https://t.vndb.org/cv/66/103566.jpg",
       "subtitle": "SMEE",
@@ -1722,7 +1794,8 @@
         "ツナバン♥らぶみくす",
         "ツナバン♥らぶみくす",
         "TsunaBan ♥ Love Mix",
-        "Tsunagaru Bangle ♥ Love Mix"
+        "Tsunagaru Bangle ♥ Love Mix",
+        "相连手环♥恋爱混合"
       ],
       "image": "https://t.vndb.org/cv/74/148474.jpg",
       "subtitle": "ういんどみる",
@@ -1818,7 +1891,7 @@
         "Muv-Luv photonflowers*: Extra Universe",
         "Muvluv Supplement"
       ],
-      "image": "https://t.vndb.org/cv/59/75659.jpg",
+      "image": "https://t.vndb.org/cv/39/90539.jpg",
       "subtitle": "アージュ",
       "path": "works/v404/"
     },
@@ -1925,13 +1998,13 @@
     {
       "id": "v4573",
       "type": "work",
-      "name": "オーバーフロー　ぷれじゃ～ボックス",
+      "name": "オーバーフロー ぷれじゃ～ボックス",
       "aliases": [
-        "オーバーフロー　ぷれじゃ～ボックス",
-        "オーバーフロー　ぷれじゃ～ボックス",
+        "オーバーフロー ぷれじゃ～ボックス",
+        "オーバーフロー ぷれじゃ～ボックス",
         "Overflow Pleasure Box",
-        "オーバーフロー　ぷれじゃ～ぼっくす",
-        "オーバーフロー　ぷれじゃーボックス"
+        "オーバーフロー ぷれじゃ～ぼっくす",
+        "オーバーフロー ぷれじゃーボックス"
       ],
       "image": "https://t.vndb.org/cv/01/104601.jpg",
       "subtitle": "オーバーフロー",
@@ -4069,7 +4142,7 @@
         "Lilac"
       ],
       "image": "https://t.vndb.org/cv/29/108229.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v48262/"
     },
     {
@@ -4087,7 +4160,7 @@
         "lilnatsu"
       ],
       "image": "https://t.vndb.org/cv/45/75145.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v49056/"
     },
     {
@@ -4099,7 +4172,7 @@
         "KANADE"
       ],
       "image": "https://t.vndb.org/cv/60/105460.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v52778/"
     },
     {
@@ -4141,7 +4214,7 @@
         "DDD"
       ],
       "image": "https://t.vndb.org/cv/49/143349.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v68402/"
     },
     {
@@ -4385,7 +4458,7 @@
         "鏖咒之屿",
         "鏖咒之嶼"
       ],
-      "image": "https://t.vndb.org/cv/32/73632.jpg",
+      "image": "https://t.vndb.org/cv/67/155067.jpg",
       "subtitle": "CLOCKUP",
       "path": "works/v48959/"
     },
@@ -5014,7 +5087,7 @@
         "エフ ア フェアリー テイル オブ ザ トゥー",
         "ef - the first tale."
       ],
-      "image": "https://t.vndb.org/cv/16/77716.jpg",
+      "image": "https://t.vndb.org/cv/62/91562.jpg",
       "subtitle": "minori",
       "path": "works/v88/"
     },
@@ -6291,7 +6364,7 @@
         "Happy Breeding Imasara Fandisc",
         "幸福饲育 ～姗姗来迟的番外篇～"
       ],
-      "image": "https://t.vndb.org/cv/34/1234.jpg",
+      "image": "https://t.vndb.org/cv/62/152062.jpg",
       "subtitle": "パープルソフトウェア",
       "path": "works/v982/"
     },
@@ -7129,9 +7202,11 @@
     {
       "id": "v60096",
       "type": "work",
-      "name": "メイド教育",
+      "name": "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
       "aliases": [
-        "メイド教育",
+        "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+        "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+        "Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-",
         "メイド教育",
         "Maid Kyouiku",
         "女仆教育",
@@ -7206,7 +7281,7 @@
         "任天堂侦探俱乐部2",
         "Famicom偵探俱樂部 站在身後的少女"
       ],
-      "image": "https://t.vndb.org/cv/45/87845.jpg",
+      "image": "https://t.vndb.org/cv/53/87653.jpg",
       "subtitle": "MAGES. / Nintendo R&D1",
       "path": "works/v295/"
     },
@@ -7404,7 +7479,7 @@
         "机械学报告",
         "機械學報告"
       ],
-      "image": "https://t.vndb.org/cv/53/75853.jpg",
+      "image": "https://t.vndb.org/cv/87/94587.jpg",
       "subtitle": "ニトロプラス / MAGES.",
       "path": "works/v5883/"
     },
@@ -8284,7 +8359,7 @@
         "想君：秋之回忆3",
         "想君：秋之回憶"
       ],
-      "image": "https://t.vndb.org/cv/34/120534.jpg",
+      "image": "https://t.vndb.org/cv/79/75879.jpg",
       "subtitle": "キッド / MAGES. / SDR Project",
       "path": "works/v1170/"
     },
@@ -8432,7 +8507,7 @@
         "6英寸我亲爱的"
       ],
       "image": "https://t.vndb.org/cv/52/88552.jpg",
-      "subtitle": "キッド / あいりゅ",
+      "subtitle": "キッド",
       "path": "works/v1833/"
     },
     {
@@ -8475,7 +8550,7 @@
         "皋月物语",
         "MMM"
       ],
-      "image": "https://t.vndb.org/cv/94/88194.jpg",
+      "image": "https://t.vndb.org/cv/07/104707.jpg",
       "subtitle": "キッド",
       "path": "works/v3696/"
     },
@@ -8490,7 +8565,7 @@
         "胜过KISS…"
       ],
       "image": "https://t.vndb.org/cv/44/96944.jpg",
-      "subtitle": "キッド / あいりゅ",
+      "subtitle": "キッド",
       "path": "works/v4200/"
     },
     {
@@ -9137,7 +9212,7 @@
         "神魔乐章咏叹调:九和弦",
         "神魔乐章咏叹调：九和弦"
       ],
-      "image": "https://t.vndb.org/cv/95/25295.jpg",
+      "image": "https://t.vndb.org/cv/56/155356.jpg",
       "subtitle": "La'cryma / MAGES.",
       "path": "works/v14019/"
     },
@@ -9518,7 +9593,7 @@
         "Shikai",
         "Seeker Eye"
       ],
-      "image": "https://t.vndb.org/cv/94/151394.jpg",
+      "image": "https://t.vndb.org/cv/95/151395.jpg",
       "subtitle": "MAGES.",
       "path": "works/v68106/"
     },
@@ -9535,7 +9610,7 @@
         "發明工坊 - 重现蓝海之都的光芒"
       ],
       "image": "https://t.vndb.org/cv/36/79436.jpg",
-      "subtitle": "工画堂スタジオ / くまさんちーむ",
+      "subtitle": "株式会社工画堂スタジオ / くまさんちーむ",
       "path": "works/v799/"
     },
     {
@@ -11358,7 +11433,7 @@
         "Summer Pockets(無印)",
         "SPRB"
       ],
-      "image": "https://t.vndb.org/cv/08/75908.jpg",
+      "image": "https://t.vndb.org/cv/30/85430.jpg",
       "subtitle": "Key",
       "path": "works/v20424/"
     },
@@ -12198,7 +12273,7 @@
         "Tamayura",
         "魂响〜玉响〜"
       ],
-      "image": "https://t.vndb.org/cv/31/149331.jpg",
+      "image": "https://t.vndb.org/cv/47/100247.jpg",
       "subtitle": "あかべぇそふとつぅ",
       "path": "works/v85/"
     },
@@ -12212,7 +12287,7 @@
         "アイオー",
         "Ｉ／Ｏ‐revisionⅡ‐"
       ],
-      "image": "https://t.vndb.org/cv/45/7745.jpg",
+      "image": "https://t.vndb.org/cv/72/154272.jpg",
       "subtitle": "有限会社レジスタ",
       "path": "works/v96/"
     },
@@ -12231,7 +12306,7 @@
         "ひまわり -Pebble in the Sky-"
       ],
       "image": "https://t.vndb.org/cv/73/98573.jpg",
-      "subtitle": "ぶらんくのーと / Frontwing",
+      "subtitle": "ぶらんくのーと / フロントウイング",
       "path": "works/v210/"
     },
     {
@@ -12338,7 +12413,7 @@
         "スタスカ, sutasuka,",
         "星座彼氏-秋季篇"
       ],
-      "image": "https://t.vndb.org/cv/61/44761.jpg",
+      "image": "https://t.vndb.org/cv/43/49043.jpg",
       "subtitle": "honeybee",
       "path": "works/v2023/"
     },
@@ -12953,7 +13028,7 @@
         "School Love! 2 ~Koi Suru Parfaittic~",
         "School·Love！2～恋爱的百汇风～"
       ],
-      "image": "https://t.vndb.org/cv/83/12383.jpg",
+      "image": "https://t.vndb.org/cv/42/153342.jpg",
       "subtitle": "ディサベル",
       "path": "works/v1659/"
     },
@@ -13309,7 +13384,7 @@
         "yukimel"
       ],
       "image": "https://t.vndb.org/cv/67/95567.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v15064/"
     },
     {
@@ -13386,7 +13461,7 @@
         "Loca-Love: My Cute Roommate"
       ],
       "image": "https://t.vndb.org/cv/05/76005.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v23067/"
     },
     {
@@ -13420,7 +13495,7 @@
         "恋爱定位 电车×同级生"
       ],
       "image": "https://t.vndb.org/cv/92/115492.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v25690/"
     },
     {
@@ -13450,7 +13525,7 @@
         "恋爱定位 神社×先輩"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v26376/"
     },
     {
@@ -14292,7 +14367,7 @@
         "流行之神 警视厅怪异事件档案"
       ],
       "image": null,
-      "subtitle": "株式会社日本一ソフトウェア / オーツー",
+      "subtitle": "株式会社日本一ソフトウェア",
       "path": "works/v2063/"
     },
     {
@@ -14746,7 +14821,7 @@
         "Saya's Song"
       ],
       "image": "https://t.vndb.org/cv/40/104940.jpg",
-      "subtitle": "ニトロプラス / あそべる！ ＢＤゲーム",
+      "subtitle": "ニトロプラス",
       "path": "works/v97/"
     },
     {
@@ -14763,7 +14838,7 @@
         "デモンベイン",
         "Zanma Taisei Demonbane"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/69/93369.jpg",
       "subtitle": "ニトロプラス",
       "path": "works/v231/"
     },
@@ -15075,7 +15150,7 @@
         "你是主人我是仆",
         "妳是主人我是僕"
       ],
-      "image": "https://t.vndb.org/cv/39/20639.jpg",
+      "image": "https://t.vndb.org/cv/08/113108.jpg",
       "subtitle": "みなとそふと",
       "path": "works/v581/"
     },
@@ -15702,7 +15777,7 @@
         "Pachi File",
         "啪奇File"
       ],
-      "image": "https://t.vndb.org/cv/84/20684.jpg",
+      "image": null,
       "subtitle": "創美研究所",
       "path": "works/v15334/"
     },
@@ -15897,7 +15972,7 @@
         "ゴアスク",
         "ゴア・スクリーーミング・ショウ"
       ],
-      "image": "https://t.vndb.org/cv/73/78073.jpg",
+      "image": "https://t.vndb.org/cv/87/75687.jpg",
       "subtitle": "Black Cyc",
       "path": "works/v933/"
     },
@@ -16483,7 +16558,7 @@
         "战国天使"
       ],
       "image": "https://t.vndb.org/cv/39/119439.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v6713/"
     },
     {
@@ -16734,7 +16809,7 @@
         "清纯少女"
       ],
       "image": "https://t.vndb.org/cv/31/26231.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v10238/"
     },
     {
@@ -17265,7 +17340,8 @@
         "サドブラ",
         "SDB",
         "狂之血",
-        "狂嗜之血"
+        "狂嗜之血",
+        "狂之血/狂虐之血/施虐狂之血"
       ],
       "image": null,
       "subtitle": "Black Cyc",
@@ -17811,7 +17887,7 @@
         "ATRI -My Dear Moments"
       ],
       "image": "https://t.vndb.org/cv/12/76012.jpg",
-      "subtitle": "枕 / Frontwing",
+      "subtitle": "枕 / フロントウイング",
       "path": "works/v27448/"
     },
     {
@@ -19978,9 +20054,10 @@
         "贄の匣庭",
         "Nie no Hakoniwa",
         "Nie No Hakoniwa - Dollhouse of Offerings",
+        "Nie No Hakoniwa - Кукольный домик подношений",
         "贄之匣庭"
       ],
-      "image": "https://t.vndb.org/cv/97/77397.jpg",
+      "image": "https://t.vndb.org/cv/98/77398.jpg",
       "subtitle": "Chatte Noire",
       "path": "works/v26344/"
     },
@@ -20124,7 +20201,7 @@
         "enking",
         "延期ＮＧ"
       ],
-      "image": "https://t.vndb.org/cv/46/137746.jpg",
+      "image": "https://t.vndb.org/cv/19/114919.jpg",
       "subtitle": "ソノラ",
       "path": "works/v31740/"
     },
@@ -20332,7 +20409,7 @@
         "Hanakimi"
       ],
       "image": "https://t.vndb.org/cv/23/104523.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v54048/"
     },
     {
@@ -20501,9 +20578,10 @@
     {
       "id": "v43468",
       "type": "work",
-      "name": "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
+      "name": "TORAWASE ～被囚禁的伪妃梦寐以求的幸福～",
       "aliases": [
         "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
+        "TORAWASE ～被囚禁的伪妃梦寐以求的幸福～",
         "TO･RA･WA･SE ～囚われの偽妃が夢みる初夜～",
         "TO-RA-WA-SE ~Toraware no Anata ga Yumemiru Shiawase~",
         "TORAWASE: The Girl in the Mirror",
@@ -20626,7 +20704,7 @@
         "バルドハート",
         "巴德尔之心"
       ],
-      "image": "https://t.vndb.org/cv/02/123602.jpg",
+      "image": "https://t.vndb.org/cv/04/123604.jpg",
       "subtitle": "Team Baldrhead",
       "path": "works/v18783/"
     },
@@ -20872,7 +20950,8 @@
         "ディメンション凸ラバース！！",
         "Dimension Totsu Lovers!!",
         "とつラバ",
-        "totsuraba"
+        "totsuraba",
+        "Dimension Contortion Lover!!"
       ],
       "image": "https://t.vndb.org/cv/38/146538.jpg",
       "subtitle": "CRYSTALiA",
@@ -21775,7 +21854,7 @@
         "你与绽放的心之花"
       ],
       "image": "https://t.vndb.org/cv/28/135228.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v52780/"
     },
     {
@@ -21826,7 +21905,7 @@
         "IMHFD",
         "KonoSora FD"
       ],
-      "image": "https://t.vndb.org/cv/39/79739.jpg",
+      "image": "https://t.vndb.org/cv/08/76408.jpg",
       "subtitle": "PULLTOP",
       "path": "works/v10979/"
     },
@@ -21910,7 +21989,7 @@
         "灰色 -CHRONOS REBELLION-"
       ],
       "image": "https://t.vndb.org/cv/34/76034.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v32101/"
     },
     {
@@ -21938,7 +22017,7 @@
         "긴카"
       ],
       "image": "https://t.vndb.org/cv/15/91415.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v38430/"
     },
     {
@@ -22115,7 +22194,7 @@
         "星歌～Starlight Serenade～"
       ],
       "image": "https://t.vndb.org/cv/12/25912.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v2938/"
     },
     {
@@ -22131,7 +22210,7 @@
         "魔界天使吉普莉露 4"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v3307/"
     },
     {
@@ -22188,7 +22267,7 @@
         "灰色的果实"
       ],
       "image": "https://t.vndb.org/cv/55/90355.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v5154/"
     },
     {
@@ -22270,7 +22349,7 @@
         "그리자이아의 미궁"
       ],
       "image": "https://t.vndb.org/cv/56/90356.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v7723/"
     },
     {
@@ -22286,7 +22365,7 @@
         "L'Éden De La Grisaia"
       ],
       "image": "https://t.vndb.org/cv/12/79012.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v7724/"
     },
     {
@@ -22375,7 +22454,7 @@
         "偶像魔法少女小满 前篇"
       ],
       "image": "https://t.vndb.org/cv/26/75926.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v14973/"
     },
     {
@@ -22393,7 +22472,7 @@
         "自无尽的未来"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v15080/"
     },
     {
@@ -22422,7 +22501,7 @@
         "The Leisure of Grisaia"
       ],
       "image": "https://t.vndb.org/cv/34/75934.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v18830/"
     },
     {
@@ -22436,8 +22515,8 @@
         "Grisaia no Zankou",
         "The Afterglow of Grisaia"
       ],
-      "image": "https://t.vndb.org/cv/36/75936.jpg",
-      "subtitle": "Frontwing",
+      "image": "https://t.vndb.org/cv/35/75935.jpg",
+      "subtitle": "フロントウイング",
       "path": "works/v18831/"
     },
     {
@@ -22451,8 +22530,8 @@
         "Grisaia no Senritsu",
         "The Melody of Grisaia"
       ],
-      "image": "https://t.vndb.org/cv/38/75938.jpg",
-      "subtitle": "Frontwing",
+      "image": "https://t.vndb.org/cv/37/75937.jpg",
+      "subtitle": "フロントウイング",
       "path": "works/v19072/"
     },
     {
@@ -22470,7 +22549,7 @@
         "PT1"
       ],
       "image": "https://t.vndb.org/cv/91/75991.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v20194/"
     },
     {
@@ -22503,7 +22582,7 @@
         "桃色衣橱"
       ],
       "image": "https://t.vndb.org/cv/78/99578.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v21458/"
     },
     {
@@ -22537,7 +22616,7 @@
         "PT2"
       ],
       "image": "https://t.vndb.org/cv/88/75988.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v22790/"
     },
     {
@@ -22552,7 +22631,7 @@
         "PT3"
       ],
       "image": "https://t.vndb.org/cv/93/75993.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v22791/"
     },
     {
@@ -22568,7 +22647,7 @@
         "PT4"
       ],
       "image": "https://t.vndb.org/cv/96/75996.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v22792/"
     },
     {
@@ -22584,7 +22663,7 @@
         "PT5"
       ],
       "image": "https://t.vndb.org/cv/01/76001.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v23190/"
     },
     {
@@ -22599,7 +22678,7 @@
         "PT6"
       ],
       "image": "https://t.vndb.org/cv/11/76011.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v24938/"
     },
     {
@@ -22614,7 +22693,7 @@
         "PT5.5"
       ],
       "image": "https://t.vndb.org/cv/09/76009.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v25280/"
     },
     {
@@ -22643,7 +22722,7 @@
         "PT7"
       ],
       "image": "https://t.vndb.org/cv/15/76015.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v28151/"
     },
     {
@@ -22671,7 +22750,7 @@
         "Higurashi no Naku Koro ni Jong",
         "寒蝉鸣泣之时 雀"
       ],
-      "image": "https://t.vndb.org/cv/29/118729.jpg",
+      "image": "https://t.vndb.org/cv/89/154189.jpg",
       "subtitle": "株式会社AQインタラクティブ / 株式会社シティコネクション",
       "path": "works/v32082/"
     },
@@ -22687,7 +22766,7 @@
         "PT8"
       ],
       "image": "https://t.vndb.org/cv/25/76025.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v32919/"
     },
     {
@@ -22705,7 +22784,7 @@
         "少女☆歌劇 レヴュースタァライト　舞台奏像劇　遥かなるエルドラド"
       ],
       "image": "https://t.vndb.org/cv/82/83882.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v41815/"
     },
     {
@@ -22732,7 +22811,7 @@
         "Grisaia no Shin Kajitsu –Shuuketsu no Hyakka–"
       ],
       "image": "https://t.vndb.org/cv/12/144012.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v68574/"
     },
     {
@@ -22760,7 +22839,7 @@
         "纯真少女"
       ],
       "image": "https://t.vndb.org/cv/19/129919.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v13223/"
     },
     {
@@ -22777,7 +22856,7 @@
         "日冕之华 vol.1 来自银河的礼物"
       ],
       "image": "https://t.vndb.org/cv/42/75942.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v19125/"
     },
     {
@@ -22822,7 +22901,7 @@
         "女巫的茶会"
       ],
       "image": "https://t.vndb.org/cv/07/97007.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v173/"
     },
     {
@@ -22835,8 +22914,8 @@
         "Kimihagu",
         "君抱"
       ],
-      "image": "https://t.vndb.org/cv/46/52546.jpg",
-      "subtitle": "Frontwing",
+      "image": "https://t.vndb.org/cv/08/152808.jpg",
+      "subtitle": "フロントウイング",
       "path": "works/v571/"
     },
     {
@@ -22850,7 +22929,7 @@
         "时间跳跃"
       ],
       "image": "https://t.vndb.org/cv/04/97904.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v759/"
     },
     {
@@ -22867,7 +22946,7 @@
         "魔界天使吉普莉露"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v760/"
     },
     {
@@ -22883,7 +22962,7 @@
         "魔界天使吉普莉露 2"
       ],
       "image": "https://t.vndb.org/cv/36/119436.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v761/"
     },
     {
@@ -22899,7 +22978,7 @@
         "女神注意报"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v762/"
     },
     {
@@ -22916,7 +22995,7 @@
         "魔界天使吉普莉露 3"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v763/"
     },
     {
@@ -22930,7 +23009,7 @@
         "星歌"
       ],
       "image": "https://t.vndb.org/cv/09/147809.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1002/"
     },
     {
@@ -22945,7 +23024,7 @@
         "空歌"
       ],
       "image": "https://t.vndb.org/cv/05/1305.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1053/"
     },
     {
@@ -22961,7 +23040,7 @@
         "秋叶原私立学院"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1102/"
     },
     {
@@ -22976,7 +23055,7 @@
         "男孩遇见女孩"
       ],
       "image": null,
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1489/"
     },
     {
@@ -22991,7 +23070,7 @@
         "金丝雀 ～将这份思绪乘上歌声～"
       ],
       "image": "https://t.vndb.org/cv/56/6856.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1498/"
     },
     {
@@ -23005,7 +23084,7 @@
         "流氓"
       ],
       "image": "https://t.vndb.org/cv/34/5034.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1499/"
     },
     {
@@ -23019,7 +23098,7 @@
         "时间跳跃天堂"
       ],
       "image": "https://t.vndb.org/cv/07/97907.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1661/"
     },
     {
@@ -23034,7 +23113,7 @@
         "甜蜜的传承 ~我和她之间的甜蜜情缘~"
       ],
       "image": "https://t.vndb.org/cv/07/144207.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v1830/"
     },
     {
@@ -23048,7 +23127,7 @@
         "秋叶箱～「秋叶原私立学院」粉丝光盘～"
       ],
       "image": "https://t.vndb.org/cv/03/97003.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v2546/"
     },
     {
@@ -23061,7 +23140,7 @@
         "アイランド"
       ],
       "image": "https://t.vndb.org/cv/39/75939.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v18498/"
     },
     {
@@ -23077,7 +23156,7 @@
         "神曲戰姬：零域和鳴"
       ],
       "image": "https://t.vndb.org/cv/95/149995.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v61093/"
     },
     {
@@ -23089,10 +23168,11 @@
         "グリザイア 集結の百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-",
         "Grisaia: Shuuketsu no Hyakka -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-",
         "Grisaia: The Hundred Fruits of Gathering",
+        "グリ百",
         "灰色 集结的百果 -LES RASSEMBLEMENT CENT FRUITS DE LA GRISAIA-"
       ],
-      "image": null,
-      "subtitle": "Frontwing",
+      "image": "https://t.vndb.org/cv/01/152401.jpg",
+      "subtitle": "",
       "path": "works/v62700/"
     },
     {
@@ -23107,7 +23187,7 @@
         "Obey Me! SC"
       ],
       "image": "https://t.vndb.org/cv/10/129010.jpg",
-      "subtitle": "Frontwing",
+      "subtitle": "フロントウイング",
       "path": "works/v63472/"
     },
     {
@@ -24323,7 +24403,7 @@
         "Summer Pockets SS",
         "Summer Pockets～在夏日的耀眼之中～"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/96/155796.jpg",
       "subtitle": "Key",
       "path": "works/v69324/"
     },
@@ -25402,7 +25482,7 @@
         "Sora o Tobu Nanatsume no Mahou",
         "飞翔于天空，第7种魔法。"
       ],
-      "image": "https://t.vndb.org/cv/89/27989.jpg",
+      "image": "https://t.vndb.org/cv/70/155370.jpg",
       "subtitle": "La'cryma",
       "path": "works/v1617/"
     },
@@ -25476,7 +25556,7 @@
         "タイムピース アンサンブル"
       ],
       "image": "https://t.vndb.org/cv/69/94769.jpg",
-      "subtitle": "GLace",
+      "subtitle": "GLacé",
       "path": "works/v12831/"
     },
     {
@@ -25489,7 +25569,7 @@
         "Koishiki Manual"
       ],
       "image": "https://t.vndb.org/cv/74/94774.jpg",
-      "subtitle": "GLace",
+      "subtitle": "GLacé",
       "path": "works/v13718/"
     },
     {
@@ -25722,7 +25802,7 @@
         "闪耀明星偶像计划-雪城渚",
         "闪耀明星偶像企划 Nagisa"
       ],
-      "image": "https://t.vndb.org/cv/50/82250.jpg",
+      "image": "https://t.vndb.org/cv/46/82246.jpg",
       "subtitle": "Sushi soft",
       "path": "works/v28640/"
     },
@@ -25974,7 +26054,7 @@
         "RBL"
       ],
       "image": "https://t.vndb.org/cv/69/115769.jpg",
-      "subtitle": "株式会社ボルテージ / 有限会社ウニコ / AmuLit",
+      "subtitle": "AmuLit",
       "path": "works/v47771/"
     },
     {
@@ -26190,7 +26270,7 @@
         "恋爱，我就借走咯",
         "恋愛、借りちゃいました",
         "Ren'ai, Karichaimashita",
-        "Koikari - Love For Hire",
+        "Renai Karichaimashita: Koikari - Love For Hire",
         "こいかり",
         "れんかり",
         "Renkari",
@@ -26367,12 +26447,13 @@
     {
       "id": "v52702",
       "type": "work",
-      "name": "与恋爱初次见面",
+      "name": "恋爱，初次见面",
       "aliases": [
         "恋愛、はじめまして",
-        "与恋爱初次见面",
+        "恋爱，初次见面",
         "恋愛、はじめまして",
         "Ren'ai, Hajimemashite",
+        "KoiHaji: Loser to Lover",
         "恋はじ",
         "Koihaji",
         "恋初",
@@ -27022,7 +27103,7 @@
         "Re Colon",
         "RE."
       ],
-      "image": "https://t.vndb.org/cv/30/3230.jpg",
+      "image": "https://t.vndb.org/cv/27/155027.jpg",
       "subtitle": "フライングシャイン",
       "path": "works/v2676/"
     },
@@ -27852,7 +27933,7 @@
         "サクラの空と、君のコト -Sweet Petals For My Dear-",
         "Sakura no Sora to, Kimi no Koto -Sweet Petals For My Dear-"
       ],
-      "image": "https://t.vndb.org/cv/20/98820.jpg",
+      "image": "https://t.vndb.org/cv/82/155382.jpg",
       "subtitle": "ひよこソフト",
       "path": "works/v5500/"
     },
@@ -29914,7 +29995,7 @@
         "トゥハート",
         "To Heart PSE"
       ],
-      "image": "https://t.vndb.org/cv/87/89487.jpg",
+      "image": "https://t.vndb.org/cv/37/111637.jpg",
       "subtitle": "AQUAPLUS / 株式会社タムソフト / 株式会社スティング",
       "path": "works/v30616/"
     },
@@ -30453,7 +30534,7 @@
         "PENDULUM",
         "PENDULUM"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/16/151116.jpg",
       "subtitle": "KAI",
       "path": "works/v15226/"
     },
@@ -30503,7 +30584,7 @@
         "传颂之物 致逝者的摇篮曲",
         "受讚頌者 給逝者的搖籃曲"
       ],
-      "image": "https://t.vndb.org/cv/65/77965.jpg",
+      "image": "https://t.vndb.org/cv/27/89127.jpg",
       "subtitle": "Leaf / AQUAPLUS / 株式会社スティング",
       "path": "works/v3/"
     },
@@ -30711,7 +30792,7 @@
         "Magical Antique",
         "魔法☆古董"
       ],
-      "image": "https://t.vndb.org/cv/64/100964.jpg",
+      "image": null,
       "subtitle": "Leaf",
       "path": "works/v186/"
     },
@@ -30741,7 +30822,7 @@
         "Drip",
         "Leaf Visual Novel Series Volume 1"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/32/91332.jpg",
       "subtitle": "Leaf",
       "path": "works/v235/"
     },
@@ -31595,7 +31676,7 @@
         "Doki Doki Edebiyat Kulübü!",
         "Doki Doki Літературний клуб!",
         "Câu lạc bộ Văn Học vui nhộn",
-        "心動動文學社！",
+        "心跳文學社！",
         "DDLC",
         "DDLCP",
         "DDLC+",
@@ -31655,7 +31736,7 @@
         "2236 A.D.",
         "西历2236年"
       ],
-      "image": "https://t.vndb.org/cv/42/79042.jpg",
+      "image": "https://t.vndb.org/cv/92/76792.jpg",
       "subtitle": "クロロ",
       "path": "works/v18814/"
     },
@@ -32588,9 +32669,9 @@
       "aliases": [
         "カラカラ",
         "カラカラ",
-        "Karakara",
-        "Krkr",
         "KARAKARA",
+        "Krkr",
+        "Karakara",
         "KARAKARA R18版"
       ],
       "image": "https://t.vndb.org/cv/69/76469.jpg",
@@ -32635,6 +32716,7 @@
       "aliases": [
         "カラカラ2",
         "カラカラ2",
+        "KARAKARA2",
         "Karakara 2",
         "KARAKARA2 R18版"
       ],
@@ -32683,12 +32765,13 @@
     {
       "id": "v24371",
       "type": "work",
-      "name": "KARAKARA 3",
+      "name": "KARAKARA3",
       "aliases": [
-        "KARAKARA 3",
+        "KARAKARA3",
+        "KARAKARA3",
         "KARAKARA 3"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/26/152726.jpg",
       "subtitle": "calme",
       "path": "works/v24371/"
     },
@@ -32806,7 +32889,7 @@
         "小金井与金凤蝶"
       ],
       "image": "https://t.vndb.org/cv/61/130261.jpg",
-      "subtitle": "sprite",
+      "subtitle": "sprite / flowers.studio",
       "path": "works/v63082/"
     },
     {
