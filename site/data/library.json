@@ -1490,7 +1490,9 @@
             "君望",
             "君のぞ",
             "The Eternity You Wish For",
-            "愿此刻永恒"
+            "愿此刻永恒",
+            "君が望む永遠 ~Latest Edition~ + 君が望む永遠 ~Enhanced Edition~",
+            "你所期望的永远 重置版 + 增强版"
           ],
           "released": "2001-08-03",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v94/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/77/89077.jpg\" data-cover-full=\"https://t.vndb.org/cv/77/89077.jpg\" alt=\"你所期望的永远封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>你所期望的永远</h3><p>アージュ / 株式会社aNCHOR</p><div class=\"card-heat muted\">2001-08-03</div></a></article>"
@@ -1502,7 +1504,8 @@
             "アカネマニアックス～流れ星伝説剛田～",
             "Akane Maniax ~Nagareboshi Densetsu Gouda~",
             "Akamani",
-            "君が望む永遠外伝 アカネマニアックス"
+            "君が望む永遠外伝 アカネマニアックス",
+            "茜狂热～流星传说刚田～"
           ],
           "released": "2001-07-21",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v161/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/90492.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/90492.jpg\" alt=\"アカネマニアックス～流れ星伝説剛田～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>アカネマニアックス～流れ星伝説剛田～</h3><p>アージュ</p><div class=\"card-heat muted\">2001-07-21</div></a></article>"
@@ -1513,7 +1516,8 @@
             "君が望む永遠 ～special FanDisk～",
             "君が望む永遠 ～special FanDisk～",
             "Kimi ga Nozomu Eien ~Special Fan Disc~",
-            "Kiminozo SFD"
+            "Kiminozo SFD",
+            "你所期望的永远 ～special FanDisk～"
           ],
           "released": "2004-06-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v358/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/94/90494.jpg\" data-cover-full=\"https://t.vndb.org/cv/94/90494.jpg\" alt=\"君が望む永遠 ～special FanDisk～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君が望む永遠 ～special FanDisk～</h3><p>アージュ / 株式会社aNCHOR</p><div class=\"card-heat muted\">2004-06-25</div></a></article>"
@@ -1525,7 +1529,9 @@
             "マブラヴ サプリメント",
             "Muv-Luv Supplement",
             "Muv-Luv photonflowers*: Extra Universe",
-            "Muvluv Supplement"
+            "Muvluv Supplement",
+            "マブラヴ photonflowers*",
+            "Muv-Luv：光子之花（本篇+FD：Muv-Luv supplement）"
           ],
           "released": "2004-12-17",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v404/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/39/90539.jpg\" data-cover-full=\"https://t.vndb.org/cv/39/90539.jpg\" alt=\"マブラヴ サプリメント封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ サプリメント</h3><p>アージュ</p><div class=\"card-heat muted\">2004-12-17</div></a></article>"
@@ -1540,7 +1546,8 @@
             "かがやく時空が消えぬ間に",
             "Kagayaku Toki ga Kienumani",
             "マブラヴオルタードフェイブル",
-            "Muv-Luv Final Extra"
+            "Muv-Luv Final Extra",
+            "ALTERED FABLE"
           ],
           "released": "2007-08-31",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v405/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/43/95643.jpg\" data-cover-full=\"https://t.vndb.org/cv/43/95643.jpg\" alt=\"マブラヴ ALTERED FABLE封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ ALTERED FABLE</h3><p>アージュ</p><div class=\"card-heat muted\">2007-08-31</div></a></article>"
@@ -1550,7 +1557,9 @@
           "aliases": [
             "アージュマニアックス ～伊隅四姉妹最期の日～",
             "アージュマニアックス ～伊隅四姉妹最期の日～",
-            "Age Maniax ~Isumi Yon Shimai Saigo no Hi~"
+            "Age Maniax ~Isumi Yon Shimai Saigo no Hi~",
+            "Age Maniacs ~伊隅四姐妹最后之日",
+            "Age Maniacs ~伊隅四姐妹最後之日~"
           ],
           "released": "2000-06-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v444/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/67/90467.jpg\" data-cover-full=\"https://t.vndb.org/cv/67/90467.jpg\" alt=\"アージュマニアックス ～伊隅四姉妹最期の日～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>アージュマニアックス ～伊隅四姉妹最期の日～</h3><p>アージュ</p><div class=\"card-heat muted\">2000-06-23</div></a></article>"
@@ -1583,7 +1592,8 @@
             "シェイプシフター",
             "シェイプシフター",
             "Shapeshifter",
-            "The Shape Shifter"
+            "The Shape Shifter",
+            "变形者"
           ],
           "released": "2010-01-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2884/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>シェイプシフター</span></div><h3>シェイプシフター</h3><p>φage</p><div class=\"card-heat muted\">2010-01-29</div></a></article>"
@@ -1604,7 +1614,8 @@
             "ら～じPonPon",
             "ら～じPonPon",
             "Large PonPon",
-            "らーじPONPON"
+            "らーじPONPON",
+            "大号PonPon"
           ],
           "released": "1999-11-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4572/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/80696.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/80696.jpg\" alt=\"ら～じPonPon封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ら～じPonPon</h3><p>オーバーフロー</p><div class=\"card-heat muted\">1999-11-26</div></a></article>"
@@ -1616,7 +1627,9 @@
             "オーバーフロー ぷれじゃ～ボックス",
             "Overflow Pleasure Box",
             "オーバーフロー ぷれじゃ～ぼっくす",
-            "オーバーフロー ぷれじゃーボックス"
+            "オーバーフロー ぷれじゃーボックス",
+            "オーバーフロー　ぷれじゃ～ボックス",
+            "Overflow　欢乐盒子"
           ],
           "released": "2001-04-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4573/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/01/104601.jpg\" data-cover-full=\"https://t.vndb.org/cv/01/104601.jpg\" alt=\"オーバーフロー ぷれじゃ～ボックス封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>オーバーフロー ぷれじゃ～ボックス</h3><p>オーバーフロー</p><div class=\"card-heat muted\">2001-04-27</div></a></article>"
@@ -1626,7 +1639,8 @@
           "aliases": [
             "大空寺危機一髪!",
             "大空寺危機一髪!",
-            "Daikuuji Kiki Ippatsu!"
+            "Daikuuji Kiki Ippatsu!",
+            "大空寺危机一发!"
           ],
           "released": "2003-06-21",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6913/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/71/90471.jpg\" data-cover-full=\"https://t.vndb.org/cv/71/90471.jpg\" alt=\"大空寺危機一髪!封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>大空寺危機一髪!</h3><p>アージュ</p><div class=\"card-heat muted\">2003-06-21</div></a></article>"
@@ -1637,7 +1651,8 @@
             "悠久のティアブレイド -Lost Chronicle-",
             "悠久的鋼刃列騎 -Lost Chronicle-",
             "悠久のティアブレイド -Lost Chronicle-",
-            "Yuukyuu no Tierblade -Lost Chronicle-"
+            "Yuukyuu no Tierblade -Lost Chronicle-",
+            "悠久的钢刃列骑 -Lost Chronicle-"
           ],
           "released": "2016-09-08",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v19012/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/99/82599.jpg\" data-cover-full=\"https://t.vndb.org/cv/99/82599.jpg\" alt=\"悠久的鋼刃列騎 -Lost Chronicle-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>悠久的鋼刃列騎 -Lost Chronicle-</h3><p>アイディアファクトリー株式会社 / オトメイト / デザインファクトリー株式会社</p><div class=\"card-heat muted\">2016-09-08</div></a></article>"
@@ -1648,7 +1663,11 @@
             "マブラヴ オルタネイティヴ クロニクルズ 贖罪",
             "マブラヴ オルタネイティヴ クロニクルズ 贖罪",
             "Muv-Luv Alternative Chronicles: Shokuzai",
-            "Muv-Luv Alternative Chronicles: Atonement"
+            "Muv-Luv Alternative Chronicles: Atonement",
+            "マブラヴ オルタネイティヴ クロニクルズ03",
+            "Muv-Luv Alternative Chronicles Vol.3",
+            "Muv-luv编年史03",
+            "Muv-luv編年史03"
           ],
           "released": "2006-03-20",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32785/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/28/90528.jpg\" data-cover-full=\"https://t.vndb.org/cv/28/90528.jpg\" alt=\"マブラヴ オルタネイティヴ クロニクルズ 贖罪封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ オルタネイティヴ クロニクルズ 贖罪</h3><p>アージュ</p><div class=\"card-heat muted\">2006-03-20</div></a></article>"
@@ -1694,7 +1713,8 @@
             "Gyousatsu♥Shinsengumi  Hitokiri Bishoujo Adventure",
             "行殺（はぁと）新選組",
             "行殺・新選組",
-            "Gyousatsu Heart Shinsengumi"
+            "Gyousatsu Heart Shinsengumi",
+            "行杀♥ 新选组　斩人美少女冒险～"
           ],
           "released": "2000-04-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5096/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/88/94888.jpg\" data-cover-full=\"https://t.vndb.org/cv/88/94888.jpg\" alt=\"行殺♥ 新選組　人斬り美少女あどべんちゃ～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>行殺♥ 新選組　人斬り美少女あどべんちゃ～</h3><p>Liar-soft</p><div class=\"card-heat muted\">2000-04-28</div></a></article>"
@@ -1716,7 +1736,8 @@
             "化石の歌",
             "Kaseki no Uta",
             "A Song of Fossils",
-            "KnU"
+            "KnU",
+            "化石之歌"
           ],
           "released": "2000-01-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v439/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/84/90484.jpg\" data-cover-full=\"https://t.vndb.org/cv/84/90484.jpg\" alt=\"化石の歌封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>化石の歌</h3><p>アージュ</p><div class=\"card-heat muted\">2000-01-28</div></a></article>"
@@ -1728,7 +1749,9 @@
             "君がいた季節",
             "Kimi ga Ita Kisetsu",
             "KimiIta",
-            "The Season You Were Here"
+            "The Season You Were Here",
+            "你的季节（重置版）",
+            "你的季節"
           ],
           "released": "2011-10-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v443/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/00/90400.jpg\" data-cover-full=\"https://t.vndb.org/cv/00/90400.jpg\" alt=\"君がいた季節封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君がいた季節</h3><p>アージュ</p><div class=\"card-heat muted\">2011-10-28</div></a></article>"
@@ -1738,7 +1761,8 @@
           "aliases": [
             "アノニマス",
             "アノニマス",
-            "Anonymous"
+            "Anonymous",
+            "匿名"
           ],
           "released": "2006-12-29",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v579/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>アノニマス</span></div><h3>アノニマス</h3><p>Mirage</p><div class=\"card-heat muted\">2006-12-29</div></a></article>"
@@ -1748,7 +1772,8 @@
           "aliases": [
             "螺旋回廊",
             "螺旋回廊",
-            "Rasen Kairou"
+            "Rasen Kairou",
+            "螺旋回廊1+2_復刻版"
           ],
           "released": "2000-01-14",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1070/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/16/153016.jpg\" data-cover-full=\"https://t.vndb.org/cv/16/153016.jpg\" alt=\"螺旋回廊封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>螺旋回廊</h3><p>アージュ</p><div class=\"card-heat muted\">2000-01-14</div></a></article>"
@@ -1777,7 +1802,8 @@
             "妹でいこう！",
             "Imouto de Ikou!",
             "Plenty of Pretty Sisters",
-            "Forbidden Love"
+            "Forbidden Love",
+            "禁忌之爱"
           ],
           "released": "2002-12-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1852/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/11/139011.jpg\" data-cover-full=\"https://t.vndb.org/cv/11/139011.jpg\" alt=\"妹でいこう！封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>妹でいこう！</h3><p>オーバーフロー</p><div class=\"card-heat muted\">2002-12-27</div></a></article>"
@@ -1820,7 +1846,8 @@
           "aliases": [
             "ハルコマニアックス",
             "ハルコマニアックス",
-            "Haruko Maniax"
+            "Haruko Maniax",
+            "晴子狂热"
           ],
           "released": "2010-09-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5895/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/32/90532.jpg\" data-cover-full=\"https://t.vndb.org/cv/32/90532.jpg\" alt=\"ハルコマニアックス封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ハルコマニアックス</h3><p>アージュ</p><div class=\"card-heat muted\">2010-09-28</div></a></article>"
@@ -1831,7 +1858,8 @@
             "マブラヴ オルタネイティヴ トータル・イクリプス",
             "マブラヴ オルタネイティヴ トータル・イクリプス",
             "Muv-Luv Alternative - Total Eclipse",
-            "Muv-Luv Alternative: Total Eclipse"
+            "Muv-Luv Alternative: Total Eclipse",
+            "Muv-Luv Alternative Total Eclipse"
           ],
           "released": "2013-05-16",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7052/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/29/90529.jpg\" data-cover-full=\"https://t.vndb.org/cv/29/90529.jpg\" alt=\"マブラヴ オルタネイティヴ トータル・イクリプス封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ オルタネイティヴ トータル・イクリプス</h3><p>アージュ / MAGES. / 株式会社aNCHOR</p><div class=\"card-heat muted\">2013-05-16</div></a></article>"
@@ -1841,7 +1869,8 @@
           "aliases": [
             "そこに海があって…",
             "そこに海があって…",
-            "Soko ni Umi ga Atte..."
+            "Soko ni Umi ga Atte...",
+            "那个地方有海"
           ],
           "released": "2003-12-19",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10335/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>そこに海があって…</span></div><h3>そこに海があって…</h3><p>有限会社シルバー</p><div class=\"card-heat muted\">2003-12-19</div></a></article>"
@@ -1852,7 +1881,8 @@
             "シュヴァルツェスマーケン",
             "シュヴァルツェスマーケン",
             "Schwarzesmarken",
-            "シュヴァケン"
+            "シュヴァケン",
+            "黑之宣告 血红的纹章 + 黑之宣告 殉教者们"
           ],
           "released": "2015-11-27",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14910/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/08/90508.jpg\" data-cover-full=\"https://t.vndb.org/cv/08/90508.jpg\" alt=\"シュヴァルツェスマーケン封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>シュヴァルツェスマーケン</h3><p>アージュ</p><div class=\"card-heat muted\">2015-11-27</div></a></article>"
@@ -1894,7 +1924,9 @@
             "君がいた季節 ～Primary～",
             "Kimi ga Ita Kisetsu ~Primary~",
             "KimiIta,",
-            "The Season You Were Here"
+            "The Season You Were Here",
+            "你的季节 ~Primary~（老版）",
+            "你的季節 ~Primary~"
           ],
           "released": "1999-07-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32759/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>君がいた季節 ～Primary～</span></div><h3>君がいた季節 ～Primary～</h3><p>アージュ</p><div class=\"card-heat muted\">1999-07-23</div></a></article>"
@@ -1906,7 +1938,10 @@
             "マブラヴ オルタネイティヴ クロニクルズ 継承",
             "Muv-Luv Alternative Chronicles: Keishou",
             "Muv-Luv Alternative Chronicles: Inheritance",
-            "Succession"
+            "Succession",
+            "マブラヴ オルタネイティヴ クロニクルズ02",
+            "Muv-Luv Alternative Chronicles Vol.2",
+            "Muv-luv编年史02"
           ],
           "released": "2006-05-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v32787/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/30/90530.jpg\" data-cover-full=\"https://t.vndb.org/cv/30/90530.jpg\" alt=\"マブラヴ オルタネイティヴ クロニクルズ 継承封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ オルタネイティヴ クロニクルズ 継承</h3><p>アージュ</p><div class=\"card-heat muted\">2006-05-30</div></a></article>"
@@ -1951,7 +1986,8 @@
           "aliases": [
             "女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～",
             "女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～",
-            "Joshin Eishi Cryska II ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+            "Joshin Eishi Cryska II ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+            "女臣卫士克利斯卡 II ～你真是最低劣的渣滓!～"
           ],
           "released": "2011-06-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v36743/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～</span></div><h3>女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～</h3><p>アージュ</p><div class=\"card-heat muted\">2011-06-24</div></a></article>"
@@ -1961,7 +1997,8 @@
           "aliases": [
             "女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～",
             "女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～",
-            "Joshin Eishi Cryska ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+            "Joshin Eishi Cryska ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+            "女臣卫士克利斯卡 ～你真是最低劣的渣滓!～"
           ],
           "released": "2010-07-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v36745/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～</span></div><h3>女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～</h3><p>アージュ</p><div class=\"card-heat muted\">2010-07-30</div></a></article>"
@@ -1971,7 +2008,8 @@
           "aliases": [
             "ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～",
             "ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～",
-            "Chiyoren Otakara Disk Vol.1 ~Warera Chiyoren no Tameni~"
+            "Chiyoren Otakara Disk Vol.1 ~Warera Chiyoren no Tameni~",
+            "千代连宝藏光盘 Vol.1 ～为了我等千代连～"
           ],
           "released": "2002-12-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v39292/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～</span></div><h3>ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～</h3><p>アージュ / ニトロプラス / オーバーフロー</p><div class=\"card-heat muted\">2002-12-28</div></a></article>"
@@ -1982,7 +2020,9 @@
             "マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ",
             "マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ",
             "Muv-Luv Alternative - Total Eclipse: Teito Moyu",
-            "The Imperial Capital Burns - Muv-Luv Alternative Total Eclipse"
+            "The Imperial Capital Burns - Muv-Luv Alternative Total Eclipse",
+            "Muv-Luv Alternative: Total Eclipse - Teito Moyu",
+            "Muv-Luv Alternative Total Eclipse：帝都燃烧"
           ],
           "released": "2014-09-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v47936/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ</span></div><h3>マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ</h3><p>アージュ / 株式会社aNCHOR</p><div class=\"card-heat muted\">2014-09-26</div></a></article>"
@@ -1992,7 +2032,8 @@
           "aliases": [
             "エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～",
             "エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～",
-            "Eden's Ritter Grenze Gaiden - Chapter 1 ~Injin no Nie no Seijou Tisalia Hen~"
+            "Eden's Ritter Grenze Gaiden - Chapter 1 ~Injin no Nie no Seijou Tisalia Hen~",
+            "伊甸骑士国境外传第1章 ～淫神祭品圣女蒂萨莉亚篇～"
           ],
           "released": "2026-09-18",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v67571/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～</span></div><h3>エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～</h3><p>Waffle</p><div class=\"card-heat muted\">2026-09-18</div></a></article>"
@@ -2006,7 +2047,8 @@
             "スクールデイズ",
             "SD",
             "日在校园",
-            "スクイズ"
+            "スクイズ",
+            "日在校園"
           ],
           "released": "2005-04-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v14/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/88/94788.jpg\" data-cover-full=\"https://t.vndb.org/cv/88/94788.jpg\" alt=\"School Days封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>School Days</h3><p>オーバーフロー</p><div class=\"card-heat muted\">2005-04-28</div></a></article>"
@@ -2020,7 +2062,8 @@
             "팬텀 오브 인페르노",
             "ファントム",
             "PoI",
-            "幻灵镇魂曲"
+            "幻灵镇魂曲",
+            "幻灵 -彷徨于无限地狱-"
           ],
           "released": "2000-02-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v45/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/74/85574.jpg\" data-cover-full=\"https://t.vndb.org/cv/74/85574.jpg\" alt=\"Phantom -PHANTOM OF INFERNO-封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Phantom -PHANTOM OF INFERNO-</h3><p>ニトロプラス</p><div class=\"card-heat muted\">2000-02-25</div></a></article>"
@@ -2044,7 +2087,8 @@
             "Hateshinaku Aoi, Kono Sora no Shita de...",
             "Hateao",
             "Aozora",
-            "在这一望无际的蔚蓝天空下"
+            "在这一望无际的蔚蓝天空下",
+            "在这无尽蔚蓝的天空下…"
           ],
           "released": "2000-06-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1107/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/09/38209.jpg\" alt=\"果てしなく青い、この空の下で…封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>果てしなく青い、この空の下で…</h3><p>TOPCAT</p><div class=\"card-heat muted\">2000-06-30</div></a></article>"
@@ -2081,7 +2125,8 @@
             "Muv-Luv Integrate",
             "Muv-Luv Integrate",
             "マブラヴ インテグレート",
-            "Muv-Luv Alternative 2"
+            "Muv-Luv Alternative 2",
+            "Muv-Luv INTEGRATE（假）"
           ],
           "released": "TBA",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v26768/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/33/40233.jpg\" alt=\"Muv-Luv Integrate封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Muv-Luv Integrate</h3><p>アージュ</p><div class=\"card-heat muted\">TBA</div></a></article>"
@@ -2110,7 +2155,10 @@
             "マブラヴ レゾネイティヴ",
             "マブラヴ レゾネイティヴ",
             "Muv-Luv Resonative",
-            "Muv-Luv Unlimited: The Day After Episode 04"
+            "Muv-Luv Unlimited: The Day After Episode 04",
+            "マブラヴ オルタネイティヴ クロニクルズ04",
+            "Muv-luv编年史04",
+            "Muv-Luv年度歷史04"
           ],
           "released": "TBA",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v30412/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/31/45831.jpg\" alt=\"マブラヴ レゾネイティヴ封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>マブラヴ レゾネイティヴ</h3><p>アージュ</p><div class=\"card-heat muted\">TBA</div></a></article>"
@@ -2130,7 +2178,8 @@
           "aliases": [
             "アユマユ オルタネイティヴ",
             "アユマユ オルタネイティヴ",
-            "Ayu Mayu Alternative"
+            "Ayu Mayu Alternative",
+            "亚由真由 Aternative"
           ],
           "released": "2008-06-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1362/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>アユマユ オルタネイティヴ</span></div><h3>アユマユ オルタネイティヴ</h3><p>アージュ</p><div class=\"card-heat muted\">2008-06-30</div></a></article>"
@@ -2140,7 +2189,8 @@
           "aliases": [
             "D ～その景色の向こう側～",
             "D ～その景色の向こう側～",
-            "D ~Sono Keshiki no Mukougawa~"
+            "D ~Sono Keshiki no Mukougawa~",
+            "D ～那片景色的另一边～"
           ],
           "released": "1999-12-17",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7623/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/20/89820.jpg\" data-cover-full=\"https://t.vndb.org/cv/20/89820.jpg\" alt=\"D ～その景色の向こう側～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>D ～その景色の向こう側～</h3><p>アージュ</p><div class=\"card-heat muted\">1999-12-17</div></a></article>"
@@ -2153,7 +2203,8 @@
             "Kimi ga Nozomu Muv-Luv",
             "Ore ga Hetare de Hetare ga Ore de",
             "Melvina Maniax",
-            "kimimuv"
+            "kimimuv",
+            "你所期望的真爱"
           ],
           "released": "2017-03-31",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v21343/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/00/90500.jpg\" data-cover-full=\"https://t.vndb.org/cv/00/90500.jpg\" alt=\"君が望む真愛封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君が望む真愛</h3><p>アージュ</p><div class=\"card-heat muted\">2017-03-31</div></a></article>"
@@ -2163,7 +2214,8 @@
           "aliases": [
             "女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～",
             "女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～",
-            "Joshin Eishi Cryska EX ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+            "Joshin Eishi Cryska EX ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+            "女臣卫士克利斯卡EX ～你真是最低劣的渣滓!～"
           ],
           "released": "2011-04-02",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v21816/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～</span></div><h3>女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～</h3><p>アージュ</p><div class=\"card-heat muted\">2011-04-02</div></a></article>"
@@ -2174,7 +2226,8 @@
             "君が望む永遠 another episode 悲しみは風のように",
             "君が望む永遠 another episode 悲しみは風のように",
             "Kimi ga Nozomu Eien Another Episode - Kanashimi wa Kaze no You ni",
-            "Kimi ga Nozomu Eien Another Episode - Sorrow, Like the Wind"
+            "Kimi ga Nozomu Eien Another Episode - Sorrow, Like the Wind",
+            "你所期望的永远 another episode 悲伤如风"
           ],
           "released": "2008-03-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28307/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/92/88892.jpg\" data-cover-full=\"https://t.vndb.org/cv/92/88892.jpg\" alt=\"君が望む永遠 another episode 悲しみは風のように封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>君が望む永遠 another episode 悲しみは風のように</h3><p>アージュ / 株式会社aNCHOR</p><div class=\"card-heat muted\">2008-03-28</div></a></article>"
@@ -2215,7 +2268,8 @@
             "鬼畜の門外の変",
             "鬼畜の門外の変",
             "Kichiku no Mongai no Hen",
-            "鬼畜の門"
+            "鬼畜の門",
+            "鬼畜的门外之变"
           ],
           "released": "2005-07-19",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v38073/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/05/59605.jpg\" alt=\"鬼畜の門外の変封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>鬼畜の門外の変</h3><p>アージュ</p><div class=\"card-heat muted\">2005-07-19</div></a></article>"
@@ -2358,7 +2412,8 @@
           "name": "Netghost",
           "aliases": [
             "Netghost",
-            "Netghost"
+            "Netghost",
+            "NETGHOST"
           ],
           "released": "2022-12-07",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v31089/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/22/74722.jpg\" data-cover-full=\"https://t.vndb.org/cv/22/74722.jpg\" alt=\"Netghost封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Netghost</h3><p>Dragonfire Studios</p><div class=\"card-heat muted\">2022-12-07</div></a></article>"
@@ -2434,7 +2489,8 @@
           "aliases": [
             "パシられ日和",
             "パシられ日和",
-            "Pashirare Biyori"
+            "Pashirare Biyori",
+            "被差使日和"
           ],
           "released": "2025-10-22",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v65743/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>パシられ日和</span></div><h3>パシられ日和</h3><p>埃</p><div class=\"card-heat muted\">2025-10-22</div></a></article>"
@@ -2456,7 +2512,8 @@
           "aliases": [
             "美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」",
             "美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」",
-            "Bikyaku Seido Kaichou Ai \"Ko, Kono Hentai! Watashi no Tights ni Nante Koto o...!\""
+            "Bikyaku Seido Kaichou Ai \"Ko, Kono Hentai! Watashi no Tights ni Nante Koto o...!\"",
+            "美脚性奴会长亚衣「这，这个变态！你对我的裤袜做了什么……！」"
           ],
           "released": "2008-10-31",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1981/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」</span></div><h3>美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」</h3><p>オーバードーズ</p><div class=\"card-heat muted\">2008-10-31</div></a></article>"
@@ -2466,7 +2523,8 @@
           "aliases": [
             "彼女が見舞いに来ない理由",
             "彼女が見舞いに来ない理由",
-            "Kanojo ga Mimai ni Konai Wake"
+            "Kanojo ga Mimai ni Konai Wake",
+            "女友不来探病的理由"
           ],
           "released": "2009-06-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2107/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>彼女が見舞いに来ない理由</span></div><h3>彼女が見舞いに来ない理由</h3><p>ルネ Team Bitters</p><div class=\"card-heat muted\">2009-06-26</div></a></article>"
@@ -2476,7 +2534,8 @@
           "aliases": [
             "操り孕ませDreamNote",
             "操り孕ませDreamNote",
-            "Ayatsuri Haramase Dream Note"
+            "Ayatsuri Haramase Dream Note",
+            "操纵受孕DreamNote"
           ],
           "released": "2007-02-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2273/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>操り孕ませDreamNote</span></div><h3>操り孕ませDreamNote</h3><p>アンダームーン</p><div class=\"card-heat muted\">2007-02-23</div></a></article>"
@@ -2487,7 +2546,10 @@
             "姦染 ～淫欲の連鎖～",
             "姦染 ～淫欲の連鎖～",
             "Kansen ~In'yoku no Rensa~",
-            "Infection ~Chain of Lust~"
+            "Infection ~Chain of Lust~",
+            "姦染～淫欲の連鎖～",
+            "奸染～淫欲的连锁～",
+            "姦染 ～淫欲的連鎖～"
           ],
           "released": "2006-04-21",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2655/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染 ～淫欲の連鎖～</span></div><h3>姦染 ～淫欲の連鎖～</h3><p>SPEED</p><div class=\"card-heat muted\">2006-04-21</div></a></article>"
@@ -2497,7 +2559,8 @@
           "aliases": [
             "Witch's Slave～ワタシの脚をお舐め～",
             "Witch's Slave～ワタシの脚をお舐め～",
-            "Witch's Slave ~Watashi no Ashi o Oname~"
+            "Witch's Slave ~Watashi no Ashi o Oname~",
+            "Witch's Slave～舔我的脚吧～"
           ],
           "released": "2007-12-14",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2691/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>Witch&#39;s Slave～ワタシの脚をお舐め～</span></div><h3>Witch&#39;s Slave～ワタシの脚をお舐め～</h3><p>NOA</p><div class=\"card-heat muted\">2007-12-14</div></a></article>"
@@ -2508,7 +2571,8 @@
             "姦染2 ～淫罪都市～",
             "姦染2 ～淫罪都市～",
             "Kansen 2 ~Inzai Toshi~",
-            "Infection 2"
+            "Infection 2",
+            "姦染2～淫罪都市～"
           ],
           "released": "2007-06-15",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2916/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染2 ～淫罪都市～</span></div><h3>姦染2 ～淫罪都市～</h3><p>SPEED</p><div class=\"card-heat muted\">2007-06-15</div></a></article>"
@@ -2518,7 +2582,8 @@
           "aliases": [
             "人妻スワッピング生活",
             "人妻スワッピング生活",
-            "Hitozuma Swapping Seikatsu"
+            "Hitozuma Swapping Seikatsu",
+            "人妻交换生活"
           ],
           "released": "2005-11-11",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2927/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>人妻スワッピング生活</span></div><h3>人妻スワッピング生活</h3><p>本気汁</p><div class=\"card-heat muted\">2005-11-11</div></a></article>"
@@ -2529,7 +2594,9 @@
             "姦染3 ～首都崩壊～",
             "姦染3 ～首都崩壊～",
             "Kansen 3 ~Shuto Houkai~",
-            "Infection 3"
+            "Infection 3",
+            "姦染3 ～首都崩坏～",
+            "姦染3～首都崩壊～"
           ],
           "released": "2008-11-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3230/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染3 ～首都崩壊～</span></div><h3>姦染3 ～首都崩壊～</h3><p>SPEED</p><div class=\"card-heat muted\">2008-11-28</div></a></article>"
@@ -2541,7 +2608,9 @@
             "悪の女幹部「この私にオシオキだと!? ふざけるなっ！」",
             "Aku no Onna Kanbu \"Kono Watashi ni Oshioki da to!? Fuzakeruna!\"",
             "Evil Woman Executive",
-            "Aku no Onna Kanbu FMN"
+            "Aku no Onna Kanbu FMN",
+            "恶之女干部",
+            "悪之女幹部"
           ],
           "released": "2010-03-26",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3602/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>悪の女幹部「この私にオシオキだと!? ふざけるなっ！」</span></div><h3>悪の女幹部「この私にオシオキだと!? ふざけるなっ！」</h3><p>ルネ</p><div class=\"card-heat muted\">2010-03-26</div></a></article>"
@@ -2552,7 +2621,8 @@
             "姦染4 ～The Day After～",
             "姦染4 ～The Day After～",
             "Kansen 4 ~The Day After~",
-            "Infection 4 ~The Day After~"
+            "Infection 4 ~The Day After~",
+            "奸染4 ～the day after～"
           ],
           "released": "2010-04-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v3851/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染4 ～The Day After～</span></div><h3>姦染4 ～The Day After～</h3><p>SPEED</p><div class=\"card-heat muted\">2010-04-30</div></a></article>"
@@ -2562,7 +2632,8 @@
           "aliases": [
             "オンリーワン2 ～召しませ 恵のすぃ～とエプロン～",
             "オンリーワン2 ～召しませ 恵のすぃ～とエプロン～",
-            "Only One 2 ~Meshimase Megumi no Sweet Apron~"
+            "Only One 2 ~Meshimase Megumi no Sweet Apron~",
+            "唯一2 ～请享用 惠的甜蜜围裙～"
           ],
           "released": "2005-01-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4115/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>オンリーワン2 ～召しませ 恵のすぃ～とエプロン～</span></div><h3>オンリーワン2 ～召しませ 恵のすぃ～とエプロン～</h3><p>Globe</p><div class=\"card-heat muted\">2005-01-28</div></a></article>"
@@ -2572,7 +2643,8 @@
           "aliases": [
             "無限輪姦",
             "無限輪姦",
-            "Mugen Rinkan"
+            "Mugen Rinkan",
+            "无限轮奸"
           ],
           "released": "2005-06-24",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4922/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>無限輪姦</span></div><h3>無限輪姦</h3><p>Black Globe</p><div class=\"card-heat muted\">2005-06-24</div></a></article>"
@@ -2602,7 +2674,8 @@
           "aliases": [
             "想ひ出坂",
             "想ひ出坂",
-            "Omoidezaka"
+            "Omoidezaka",
+            "回忆坡"
           ],
           "released": "1998-09-04",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5569/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/45/14245.jpg\" alt=\"想ひ出坂封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>想ひ出坂</h3><p>U･Me SOFT</p><div class=\"card-heat muted\">1998-09-04</div></a></article>"
@@ -2612,7 +2685,8 @@
           "aliases": [
             "守ってあげちゃう！",
             "守ってあげちゃう！",
-            "Mamotte Agechau!"
+            "Mamotte Agechau!",
+            "我会保护你！"
           ],
           "released": "2006-02-10",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6092/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>守ってあげちゃう！</span></div><h3>守ってあげちゃう！</h3><p>ポアシャラ</p><div class=\"card-heat muted\">2006-02-10</div></a></article>"
@@ -2622,7 +2696,8 @@
           "aliases": [
             "ももこちゃんfor Me",
             "ももこちゃんfor Me",
-            "Momoko-chan for Me"
+            "Momoko-chan for Me",
+            "桃子酱for Me"
           ],
           "released": "1995-12-01",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6206/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>ももこちゃんfor Me</span></div><h3>ももこちゃんfor Me</h3><p>U･Me SOFT</p><div class=\"card-heat muted\">1995-12-01</div></a></article>"
@@ -2632,7 +2707,8 @@
           "aliases": [
             "ももこちゃんfor Me R 外伝 ～指輪にこめた想い～",
             "ももこちゃんfor Me R 外伝 ～指輪にこめた想い～",
-            "Momoko-chan for Me R Gaiden ~Yubiwa ni Kometa Omoi~"
+            "Momoko-chan for Me R Gaiden ~Yubiwa ni Kometa Omoi~",
+            "桃子酱for Me R 外传 ～寄托于戒指的思念～"
           ],
           "released": "2002-08-23",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6208/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/67/7767.jpg\" alt=\"ももこちゃんfor Me R 外伝 ～指輪にこめた想い～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>ももこちゃんfor Me R 外伝 ～指輪にこめた想い～</h3><p>U･Me SOFT</p><div class=\"card-heat muted\">2002-08-23</div></a></article>"
@@ -2653,7 +2729,8 @@
             "それでも妻を愛してる",
             "それでも妻を愛してる",
             "Soredemo Tsuma o Ai Shiteru",
-            "Still, I Love You, My Wife"
+            "Still, I Love You, My Wife",
+            "即便如此我仍爱着妻子"
           ],
           "released": "2011-03-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6593/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/38/98838.jpg\" data-cover-full=\"https://t.vndb.org/cv/38/98838.jpg\" alt=\"それでも妻を愛してる封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>それでも妻を愛してる</h3><p>ルネ Team Bitters</p><div class=\"card-heat muted\">2011-03-25</div></a></article>"
@@ -2663,7 +2740,8 @@
           "aliases": [
             "オンリーワン～ひかりとはるかの大運動会～",
             "オンリーワン～ひかりとはるかの大運動会～",
-            "Only One ~Hikari to Haruka no Dai Undoukai~"
+            "Only One ~Hikari to Haruka no Dai Undoukai~",
+            "唯一～光与遥的大运动会～"
           ],
           "released": "2003-11-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6636/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>オンリーワン～ひかりとはるかの大運動会～</span></div><h3>オンリーワン～ひかりとはるかの大運動会～</h3><p>Globe</p><div class=\"card-heat muted\">2003-11-28</div></a></article>"
@@ -2673,7 +2751,8 @@
           "aliases": [
             "オンリーワン～美奈乃先生のプールサイドレッスン～",
             "オンリーワン～美奈乃先生のプールサイドレッスン～",
-            "Only One ~Minano Sensei no Poolside Lesson~"
+            "Only One ~Minano Sensei no Poolside Lesson~",
+            "唯一～美奈乃老师的泳池边课程～"
           ],
           "released": "2003-11-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6637/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>オンリーワン～美奈乃先生のプールサイドレッスン～</span></div><h3>オンリーワン～美奈乃先生のプールサイドレッスン～</h3><p>Globe</p><div class=\"card-heat muted\">2003-11-28</div></a></article>"
@@ -2683,7 +2762,8 @@
           "aliases": [
             "オンリーワン～さやか二人だけの弓道場～",
             "オンリーワン～さやか二人だけの弓道場～",
-            "Only One ~Sayaka Futari Dake no Kyuudoujou~"
+            "Only One ~Sayaka Futari Dake no Kyuudoujou~",
+            "唯一～纱耶香二人的弓道场～"
           ],
           "released": "2003-11-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6742/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>オンリーワン～さやか二人だけの弓道場～</span></div><h3>オンリーワン～さやか二人だけの弓道場～</h3><p>Globe</p><div class=\"card-heat muted\">2003-11-28</div></a></article>"
@@ -2705,7 +2785,8 @@
             "姦染5 ～The Daybreak～",
             "Kansen 5 ~The Daybreak~",
             "Infection 5 ~ The Daybreak ~",
-            "姦染5 ～The Day Break～"
+            "姦染5 ～The Day Break～",
+            "姦染5～The Daybreak～"
           ],
           "released": "2011-12-22",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v7804/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染5 ～The Daybreak～</span></div><h3>姦染5 ～The Daybreak～</h3><p>SPEED</p><div class=\"card-heat muted\">2011-12-22</div></a></article>"
@@ -2715,7 +2796,8 @@
           "aliases": [
             "オンリーワン2～美人カジノディーラー瞳～性のルーレット～",
             "オンリーワン2～美人カジノディーラー瞳～性のルーレット～",
-            "Only One 2 ~Bijin Casino Dealer Hitomi~Sei no Roulette~"
+            "Only One 2 ~Bijin Casino Dealer Hitomi~Sei no Roulette~",
+            "唯一2～美人赌场荷官瞳～性的轮盘～"
           ],
           "released": "2005-02-18",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v8073/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>オンリーワン2～美人カジノディーラー瞳～性のルーレット～</span></div><h3>オンリーワン2～美人カジノディーラー瞳～性のルーレット～</h3><p>Globe</p><div class=\"card-heat muted\">2005-02-18</div></a></article>"
@@ -2738,7 +2820,8 @@
           "aliases": [
             "オンリーワン2～なおみ　愛の祈りが届く時～",
             "オンリーワン2～なおみ　愛の祈りが届く時～",
-            "Only One 2 ~Naomi Ai no Inori ga Todoku Toki~"
+            "Only One 2 ~Naomi Ai no Inori ga Todoku Toki~",
+            "唯一2～尚美　爱的祈祷传达到之时～"
           ],
           "released": "2004-12-03",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10207/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/94/147194.jpg\" data-cover-full=\"https://t.vndb.org/cv/94/147194.jpg\" alt=\"オンリーワン2～なおみ　愛の祈りが届く時～封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>オンリーワン2～なおみ　愛の祈りが届く時～</h3><p>Globe</p><div class=\"card-heat muted\">2004-12-03</div></a></article>"
@@ -2750,7 +2833,8 @@
             "姦染 Ball Buster",
             "Kansen Ball Buster",
             "Infection Ball Buster",
-            "Kansen BB"
+            "Kansen BB",
+            "姦染 Ball Buster（老版+重置版）"
           ],
           "released": "2012-11-02",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v11123/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>姦染 Ball Buster</span></div><h3>姦染 Ball Buster</h3><p>SPEED</p><div class=\"card-heat muted\">2012-11-02</div></a></article>"
@@ -3708,7 +3792,7 @@
             "黑之歌姬"
           ],
           "released": "2005-10-28",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4287/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>黒の歌姫</span></div><h3>黒の歌姫</h3><p>CLOCKUP</p><div class=\"card-heat muted\">2005-10-28</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v4287/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/48/154048.jpg\" data-cover-full=\"https://t.vndb.org/cv/48/154048.jpg\" alt=\"黒の歌姫封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>黒の歌姫</h3><p>CLOCKUP</p><div class=\"card-heat muted\">2005-10-28</div></a></article>"
         },
         {
           "name": "くろふぁん1GHz",
@@ -26696,7 +26780,7 @@
           "aliases": [
             "血刻継承クレイドペイン―少女たちの終焉―",
             "血刻継承クレイドペイン―少女たちの終焉―",
-            "Kekkou Keishou Claypain -Shoujo-tachi no Shuuen-"
+            "Kekkou Keishou Clayed Pain -Shoujo-tachi no Shuuen-"
           ],
           "released": "2026-10-30",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v70323/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>血刻継承クレイドペイン―少女たちの終焉―</span></div><h3>血刻継承クレイドペイン―少女たちの終焉―</h3><p>CHAOS-R</p><div class=\"card-heat muted\">2026-10-30</div></a></article>"
@@ -26820,7 +26904,7 @@
           "aliases": [
             "清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―",
             "清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―",
-            "Seijun na Karada wa, Aitsu no Ude no Naka de Otoko o Shitteiku -Kanojo no Shiawasesou na Sugata o, Yubi o Kuwaete Miteirushika Nai Monogatari-"
+            "Seijun na Karada wa, Aitsu no Ude no Naka de Otoko o Shitteiku -Kanojo no Shiawasesou na Sugata o, Yubi o Kuwaete Miteiru shika Nai Monogatari-"
           ],
           "released": "2011-01-28",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v5688/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―</span></div><h3>清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―</h3><p>アトリエさくら</p><div class=\"card-heat muted\">2011-01-28</div></a></article>"
@@ -26901,9 +26985,10 @@
           "aliases": [
             "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……",
             "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……",
-            "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
+            "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
             "Lovely Wife_Fucked in front of me",
-            "心爱的妻子在眼前被别人的肉棒刺穿，得意洋洋地喘息着"
+            "心爱的妻子在眼前被别人的肉棒刺穿，得意洋洋地喘息着",
+            "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no..."
           ],
           "released": "2012-05-25",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v10210/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/74/82474.jpg\" data-cover-full=\"https://t.vndb.org/cv/74/82474.jpg\" alt=\"愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……</h3><p>アトリエさくら</p><div class=\"card-heat muted\">2012-05-25</div></a></article>"
@@ -27078,7 +27163,7 @@
           "aliases": [
             "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女",
             "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女",
-            "Netorare Osananajimi - Tanin Bou ga Sounyuuzumi Datta Saiai Kanojo",
+            "Netorare Osananajimi - Taninbou ga Sounyuuzumi Datta Saiai Kanojo",
             "被寝取的青梅竹马 已被他人肉棒插入过的最爱女友"
           ],
           "released": "2014-12-26",
@@ -27137,7 +27222,7 @@
             "黑发清纯酱物语 ―被不是男朋友的人干到高潮狂乱从而变得超爱色情的女高中生―"
           ],
           "released": "2016-03-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18921/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>黒髪清楚ちゃん物語 ―彼氏じゃない人でイキ狂ってえっち大好きになってしまう女子校生―</span></div><h3>黒髪清楚ちゃん物語 ―彼氏じゃない人でイキ狂ってえっち大好きになってしまう女子校生―</h3><p>アトリエさくら eXtra</p><div class=\"card-heat muted\">2016-03-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v18921/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>黒髪清楚ちゃん物語 ―彼氏じゃない人でイキ狂ってえっち大好きになってしまう女子校生―</span></div><h3>黒髪清楚ちゃん物語 ―彼氏じゃない人でイキ狂ってえっち大好きになってしまう女子校生―</h3><p>アトリエさくら / アトリエさくら eXtra</p><div class=\"card-heat muted\">2016-03-25</div></a></article>"
         },
         {
           "name": "スワッピングパーティー",
@@ -28296,6 +28381,7 @@
           "aliases": [
             "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～",
             "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～",
+            "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
             "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
             "被其他男人拥抱的恋人~"
           ],

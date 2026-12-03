@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:48:42.822Z",
+  "updatedAt": "2026-12-03T08:30:17.610Z",
   "entries": [
     {
       "id": "v69315",
@@ -1845,7 +1845,9 @@
         "君望",
         "君のぞ",
         "The Eternity You Wish For",
-        "愿此刻永恒"
+        "愿此刻永恒",
+        "君が望む永遠 ~Latest Edition~ + 君が望む永遠 ~Enhanced Edition~",
+        "你所期望的永远 重置版 + 增强版"
       ],
       "image": "https://t.vndb.org/cv/77/89077.jpg",
       "subtitle": "アージュ / 株式会社aNCHOR",
@@ -1860,7 +1862,8 @@
         "アカネマニアックス～流れ星伝説剛田～",
         "Akane Maniax ~Nagareboshi Densetsu Gouda~",
         "Akamani",
-        "君が望む永遠外伝 アカネマニアックス"
+        "君が望む永遠外伝 アカネマニアックス",
+        "茜狂热～流星传说刚田～"
       ],
       "image": "https://t.vndb.org/cv/92/90492.jpg",
       "subtitle": "アージュ",
@@ -1874,7 +1877,8 @@
         "君が望む永遠 ～special FanDisk～",
         "君が望む永遠 ～special FanDisk～",
         "Kimi ga Nozomu Eien ~Special Fan Disc~",
-        "Kiminozo SFD"
+        "Kiminozo SFD",
+        "你所期望的永远 ～special FanDisk～"
       ],
       "image": "https://t.vndb.org/cv/94/90494.jpg",
       "subtitle": "アージュ / 株式会社aNCHOR",
@@ -1889,7 +1893,9 @@
         "マブラヴ サプリメント",
         "Muv-Luv Supplement",
         "Muv-Luv photonflowers*: Extra Universe",
-        "Muvluv Supplement"
+        "Muvluv Supplement",
+        "マブラヴ photonflowers*",
+        "Muv-Luv：光子之花（本篇+FD：Muv-Luv supplement）"
       ],
       "image": "https://t.vndb.org/cv/39/90539.jpg",
       "subtitle": "アージュ",
@@ -1907,7 +1913,8 @@
         "かがやく時空が消えぬ間に",
         "Kagayaku Toki ga Kienumani",
         "マブラヴオルタードフェイブル",
-        "Muv-Luv Final Extra"
+        "Muv-Luv Final Extra",
+        "ALTERED FABLE"
       ],
       "image": "https://t.vndb.org/cv/43/95643.jpg",
       "subtitle": "アージュ",
@@ -1920,7 +1927,9 @@
       "aliases": [
         "アージュマニアックス ～伊隅四姉妹最期の日～",
         "アージュマニアックス ～伊隅四姉妹最期の日～",
-        "Age Maniax ~Isumi Yon Shimai Saigo no Hi~"
+        "Age Maniax ~Isumi Yon Shimai Saigo no Hi~",
+        "Age Maniacs ~伊隅四姐妹最后之日",
+        "Age Maniacs ~伊隅四姐妹最後之日~"
       ],
       "image": "https://t.vndb.org/cv/67/90467.jpg",
       "subtitle": "アージュ",
@@ -1962,7 +1971,8 @@
         "シェイプシフター",
         "シェイプシフター",
         "Shapeshifter",
-        "The Shape Shifter"
+        "The Shape Shifter",
+        "变形者"
       ],
       "image": null,
       "subtitle": "φage",
@@ -1989,7 +1999,8 @@
         "ら～じPonPon",
         "ら～じPonPon",
         "Large PonPon",
-        "らーじPONPON"
+        "らーじPONPON",
+        "大号PonPon"
       ],
       "image": "https://t.vndb.org/cv/96/80696.jpg",
       "subtitle": "オーバーフロー",
@@ -2004,7 +2015,9 @@
         "オーバーフロー ぷれじゃ～ボックス",
         "Overflow Pleasure Box",
         "オーバーフロー ぷれじゃ～ぼっくす",
-        "オーバーフロー ぷれじゃーボックス"
+        "オーバーフロー ぷれじゃーボックス",
+        "オーバーフロー　ぷれじゃ～ボックス",
+        "Overflow　欢乐盒子"
       ],
       "image": "https://t.vndb.org/cv/01/104601.jpg",
       "subtitle": "オーバーフロー",
@@ -2017,7 +2030,8 @@
       "aliases": [
         "大空寺危機一髪!",
         "大空寺危機一髪!",
-        "Daikuuji Kiki Ippatsu!"
+        "Daikuuji Kiki Ippatsu!",
+        "大空寺危机一发!"
       ],
       "image": "https://t.vndb.org/cv/71/90471.jpg",
       "subtitle": "アージュ",
@@ -2031,7 +2045,8 @@
         "悠久のティアブレイド -Lost Chronicle-",
         "悠久的鋼刃列騎 -Lost Chronicle-",
         "悠久のティアブレイド -Lost Chronicle-",
-        "Yuukyuu no Tierblade -Lost Chronicle-"
+        "Yuukyuu no Tierblade -Lost Chronicle-",
+        "悠久的钢刃列骑 -Lost Chronicle-"
       ],
       "image": "https://t.vndb.org/cv/99/82599.jpg",
       "subtitle": "アイディアファクトリー株式会社 / オトメイト / デザインファクトリー株式会社",
@@ -2045,7 +2060,11 @@
         "マブラヴ オルタネイティヴ クロニクルズ 贖罪",
         "マブラヴ オルタネイティヴ クロニクルズ 贖罪",
         "Muv-Luv Alternative Chronicles: Shokuzai",
-        "Muv-Luv Alternative Chronicles: Atonement"
+        "Muv-Luv Alternative Chronicles: Atonement",
+        "マブラヴ オルタネイティヴ クロニクルズ03",
+        "Muv-Luv Alternative Chronicles Vol.3",
+        "Muv-luv编年史03",
+        "Muv-luv編年史03"
       ],
       "image": "https://t.vndb.org/cv/28/90528.jpg",
       "subtitle": "アージュ",
@@ -2103,7 +2122,8 @@
         "Gyousatsu♥Shinsengumi  Hitokiri Bishoujo Adventure",
         "行殺（はぁと）新選組",
         "行殺・新選組",
-        "Gyousatsu Heart Shinsengumi"
+        "Gyousatsu Heart Shinsengumi",
+        "行杀♥ 新选组　斩人美少女冒险～"
       ],
       "image": "https://t.vndb.org/cv/88/94888.jpg",
       "subtitle": "Liar-soft",
@@ -2131,7 +2151,8 @@
         "化石の歌",
         "Kaseki no Uta",
         "A Song of Fossils",
-        "KnU"
+        "KnU",
+        "化石之歌"
       ],
       "image": "https://t.vndb.org/cv/84/90484.jpg",
       "subtitle": "アージュ",
@@ -2146,7 +2167,9 @@
         "君がいた季節",
         "Kimi ga Ita Kisetsu",
         "KimiIta",
-        "The Season You Were Here"
+        "The Season You Were Here",
+        "你的季节（重置版）",
+        "你的季節"
       ],
       "image": "https://t.vndb.org/cv/00/90400.jpg",
       "subtitle": "アージュ",
@@ -2159,7 +2182,8 @@
       "aliases": [
         "アノニマス",
         "アノニマス",
-        "Anonymous"
+        "Anonymous",
+        "匿名"
       ],
       "image": null,
       "subtitle": "Mirage",
@@ -2172,7 +2196,8 @@
       "aliases": [
         "螺旋回廊",
         "螺旋回廊",
-        "Rasen Kairou"
+        "Rasen Kairou",
+        "螺旋回廊1+2_復刻版"
       ],
       "image": "https://t.vndb.org/cv/16/153016.jpg",
       "subtitle": "アージュ",
@@ -2207,7 +2232,8 @@
         "妹でいこう！",
         "Imouto de Ikou!",
         "Plenty of Pretty Sisters",
-        "Forbidden Love"
+        "Forbidden Love",
+        "禁忌之爱"
       ],
       "image": "https://t.vndb.org/cv/11/139011.jpg",
       "subtitle": "オーバーフロー",
@@ -2262,7 +2288,8 @@
       "aliases": [
         "ハルコマニアックス",
         "ハルコマニアックス",
-        "Haruko Maniax"
+        "Haruko Maniax",
+        "晴子狂热"
       ],
       "image": "https://t.vndb.org/cv/32/90532.jpg",
       "subtitle": "アージュ",
@@ -2276,7 +2303,8 @@
         "マブラヴ オルタネイティヴ トータル・イクリプス",
         "マブラヴ オルタネイティヴ トータル・イクリプス",
         "Muv-Luv Alternative - Total Eclipse",
-        "Muv-Luv Alternative: Total Eclipse"
+        "Muv-Luv Alternative: Total Eclipse",
+        "Muv-Luv Alternative Total Eclipse"
       ],
       "image": "https://t.vndb.org/cv/29/90529.jpg",
       "subtitle": "アージュ / MAGES. / 株式会社aNCHOR",
@@ -2289,7 +2317,8 @@
       "aliases": [
         "そこに海があって…",
         "そこに海があって…",
-        "Soko ni Umi ga Atte..."
+        "Soko ni Umi ga Atte...",
+        "那个地方有海"
       ],
       "image": null,
       "subtitle": "有限会社シルバー",
@@ -2303,7 +2332,8 @@
         "シュヴァルツェスマーケン",
         "シュヴァルツェスマーケン",
         "Schwarzesmarken",
-        "シュヴァケン"
+        "シュヴァケン",
+        "黑之宣告 血红的纹章 + 黑之宣告 殉教者们"
       ],
       "image": "https://t.vndb.org/cv/08/90508.jpg",
       "subtitle": "アージュ",
@@ -2357,7 +2387,9 @@
         "君がいた季節 ～Primary～",
         "Kimi ga Ita Kisetsu ~Primary~",
         "KimiIta,",
-        "The Season You Were Here"
+        "The Season You Were Here",
+        "你的季节 ~Primary~（老版）",
+        "你的季節 ~Primary~"
       ],
       "image": null,
       "subtitle": "アージュ",
@@ -2372,7 +2404,10 @@
         "マブラヴ オルタネイティヴ クロニクルズ 継承",
         "Muv-Luv Alternative Chronicles: Keishou",
         "Muv-Luv Alternative Chronicles: Inheritance",
-        "Succession"
+        "Succession",
+        "マブラヴ オルタネイティヴ クロニクルズ02",
+        "Muv-Luv Alternative Chronicles Vol.2",
+        "Muv-luv编年史02"
       ],
       "image": "https://t.vndb.org/cv/30/90530.jpg",
       "subtitle": "アージュ",
@@ -2429,7 +2464,8 @@
       "aliases": [
         "女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～",
         "女臣衛士クリスカ II ～貴様は、本当に最低の屑だな!～",
-        "Joshin Eishi Cryska II ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+        "Joshin Eishi Cryska II ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+        "女臣卫士克利斯卡 II ～你真是最低劣的渣滓!～"
       ],
       "image": null,
       "subtitle": "アージュ",
@@ -2442,7 +2478,8 @@
       "aliases": [
         "女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～",
         "女臣衛士クリスカ ～貴様は、本当に最低の屑だな!～",
-        "Joshin Eishi Cryska ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+        "Joshin Eishi Cryska ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+        "女臣卫士克利斯卡 ～你真是最低劣的渣滓!～"
       ],
       "image": null,
       "subtitle": "アージュ",
@@ -2455,7 +2492,8 @@
       "aliases": [
         "ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～",
         "ちよれんお宝ディスク Vol.1 ～我等ちよれんの為に～",
-        "Chiyoren Otakara Disk Vol.1 ~Warera Chiyoren no Tameni~"
+        "Chiyoren Otakara Disk Vol.1 ~Warera Chiyoren no Tameni~",
+        "千代连宝藏光盘 Vol.1 ～为了我等千代连～"
       ],
       "image": null,
       "subtitle": "アージュ / ニトロプラス / オーバーフロー",
@@ -2469,7 +2507,9 @@
         "マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ",
         "マブラヴ オルタネイティヴ トータル・イクリプス 帝都燃ゆ",
         "Muv-Luv Alternative - Total Eclipse: Teito Moyu",
-        "The Imperial Capital Burns - Muv-Luv Alternative Total Eclipse"
+        "The Imperial Capital Burns - Muv-Luv Alternative Total Eclipse",
+        "Muv-Luv Alternative: Total Eclipse - Teito Moyu",
+        "Muv-Luv Alternative Total Eclipse：帝都燃烧"
       ],
       "image": null,
       "subtitle": "アージュ / 株式会社aNCHOR",
@@ -2482,7 +2522,8 @@
       "aliases": [
         "エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～",
         "エデンズリッターグレンツェ外伝1章 ～淫神の贄の聖女ティサーリア編～",
-        "Eden's Ritter Grenze Gaiden - Chapter 1 ~Injin no Nie no Seijou Tisalia Hen~"
+        "Eden's Ritter Grenze Gaiden - Chapter 1 ~Injin no Nie no Seijou Tisalia Hen~",
+        "伊甸骑士国境外传第1章 ～淫神祭品圣女蒂萨莉亚篇～"
       ],
       "image": null,
       "subtitle": "Waffle",
@@ -2499,7 +2540,8 @@
         "スクールデイズ",
         "SD",
         "日在校园",
-        "スクイズ"
+        "スクイズ",
+        "日在校園"
       ],
       "image": "https://t.vndb.org/cv/88/94788.jpg",
       "subtitle": "オーバーフロー",
@@ -2516,7 +2558,8 @@
         "팬텀 오브 인페르노",
         "ファントム",
         "PoI",
-        "幻灵镇魂曲"
+        "幻灵镇魂曲",
+        "幻灵 -彷徨于无限地狱-"
       ],
       "image": "https://t.vndb.org/cv/74/85574.jpg",
       "subtitle": "ニトロプラス",
@@ -2546,7 +2589,8 @@
         "Hateshinaku Aoi, Kono Sora no Shita de...",
         "Hateao",
         "Aozora",
-        "在这一望无际的蔚蓝天空下"
+        "在这一望无际的蔚蓝天空下",
+        "在这无尽蔚蓝的天空下…"
       ],
       "image": "https://t.vndb.org/cv/09/38209.jpg",
       "subtitle": "TOPCAT",
@@ -2592,7 +2636,8 @@
         "Muv-Luv Integrate",
         "Muv-Luv Integrate",
         "マブラヴ インテグレート",
-        "Muv-Luv Alternative 2"
+        "Muv-Luv Alternative 2",
+        "Muv-Luv INTEGRATE（假）"
       ],
       "image": "https://t.vndb.org/cv/33/40233.jpg",
       "subtitle": "アージュ",
@@ -2627,7 +2672,10 @@
         "マブラヴ レゾネイティヴ",
         "マブラヴ レゾネイティヴ",
         "Muv-Luv Resonative",
-        "Muv-Luv Unlimited: The Day After Episode 04"
+        "Muv-Luv Unlimited: The Day After Episode 04",
+        "マブラヴ オルタネイティヴ クロニクルズ04",
+        "Muv-luv编年史04",
+        "Muv-Luv年度歷史04"
       ],
       "image": "https://t.vndb.org/cv/31/45831.jpg",
       "subtitle": "アージュ",
@@ -2653,7 +2701,8 @@
       "aliases": [
         "アユマユ オルタネイティヴ",
         "アユマユ オルタネイティヴ",
-        "Ayu Mayu Alternative"
+        "Ayu Mayu Alternative",
+        "亚由真由 Aternative"
       ],
       "image": null,
       "subtitle": "アージュ",
@@ -2666,7 +2715,8 @@
       "aliases": [
         "D ～その景色の向こう側～",
         "D ～その景色の向こう側～",
-        "D ~Sono Keshiki no Mukougawa~"
+        "D ~Sono Keshiki no Mukougawa~",
+        "D ～那片景色的另一边～"
       ],
       "image": "https://t.vndb.org/cv/20/89820.jpg",
       "subtitle": "アージュ",
@@ -2682,7 +2732,8 @@
         "Kimi ga Nozomu Muv-Luv",
         "Ore ga Hetare de Hetare ga Ore de",
         "Melvina Maniax",
-        "kimimuv"
+        "kimimuv",
+        "你所期望的真爱"
       ],
       "image": "https://t.vndb.org/cv/00/90500.jpg",
       "subtitle": "アージュ",
@@ -2695,7 +2746,8 @@
       "aliases": [
         "女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～",
         "女臣衛士クリスカEX ～貴様は、本当に最低の屑だな!～",
-        "Joshin Eishi Cryska EX ~Kisama wa, Hontou ni Saitei no Kuzu da na!~"
+        "Joshin Eishi Cryska EX ~Kisama wa, Hontou ni Saitei no Kuzu da na!~",
+        "女臣卫士克利斯卡EX ～你真是最低劣的渣滓!～"
       ],
       "image": null,
       "subtitle": "アージュ",
@@ -2709,7 +2761,8 @@
         "君が望む永遠 another episode 悲しみは風のように",
         "君が望む永遠 another episode 悲しみは風のように",
         "Kimi ga Nozomu Eien Another Episode - Kanashimi wa Kaze no You ni",
-        "Kimi ga Nozomu Eien Another Episode - Sorrow, Like the Wind"
+        "Kimi ga Nozomu Eien Another Episode - Sorrow, Like the Wind",
+        "你所期望的永远 another episode 悲伤如风"
       ],
       "image": "https://t.vndb.org/cv/92/88892.jpg",
       "subtitle": "アージュ / 株式会社aNCHOR",
@@ -2762,7 +2815,8 @@
         "鬼畜の門外の変",
         "鬼畜の門外の変",
         "Kichiku no Mongai no Hen",
-        "鬼畜の門"
+        "鬼畜の門",
+        "鬼畜的门外之变"
       ],
       "image": "https://t.vndb.org/cv/05/59605.jpg",
       "subtitle": "アージュ",
@@ -2950,7 +3004,8 @@
       "name": "Netghost",
       "aliases": [
         "Netghost",
-        "Netghost"
+        "Netghost",
+        "NETGHOST"
       ],
       "image": "https://t.vndb.org/cv/22/74722.jpg",
       "subtitle": "Dragonfire Studios",
@@ -3050,7 +3105,8 @@
       "aliases": [
         "パシられ日和",
         "パシられ日和",
-        "Pashirare Biyori"
+        "Pashirare Biyori",
+        "被差使日和"
       ],
       "image": null,
       "subtitle": "埃",
@@ -3078,7 +3134,8 @@
       "aliases": [
         "美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」",
         "美脚性奴会長 亜衣 「こ、この変態！ 私のタイツになんてことを……！」",
-        "Bikyaku Seido Kaichou Ai \"Ko, Kono Hentai! Watashi no Tights ni Nante Koto o...!\""
+        "Bikyaku Seido Kaichou Ai \"Ko, Kono Hentai! Watashi no Tights ni Nante Koto o...!\"",
+        "美脚性奴会长亚衣「这，这个变态！你对我的裤袜做了什么……！」"
       ],
       "image": null,
       "subtitle": "オーバードーズ",
@@ -3091,7 +3148,8 @@
       "aliases": [
         "彼女が見舞いに来ない理由",
         "彼女が見舞いに来ない理由",
-        "Kanojo ga Mimai ni Konai Wake"
+        "Kanojo ga Mimai ni Konai Wake",
+        "女友不来探病的理由"
       ],
       "image": null,
       "subtitle": "ルネ Team Bitters",
@@ -3104,7 +3162,8 @@
       "aliases": [
         "操り孕ませDreamNote",
         "操り孕ませDreamNote",
-        "Ayatsuri Haramase Dream Note"
+        "Ayatsuri Haramase Dream Note",
+        "操纵受孕DreamNote"
       ],
       "image": null,
       "subtitle": "アンダームーン",
@@ -3118,7 +3177,10 @@
         "姦染 ～淫欲の連鎖～",
         "姦染 ～淫欲の連鎖～",
         "Kansen ~In'yoku no Rensa~",
-        "Infection ~Chain of Lust~"
+        "Infection ~Chain of Lust~",
+        "姦染～淫欲の連鎖～",
+        "奸染～淫欲的连锁～",
+        "姦染 ～淫欲的連鎖～"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -3131,7 +3193,8 @@
       "aliases": [
         "Witch's Slave～ワタシの脚をお舐め～",
         "Witch's Slave～ワタシの脚をお舐め～",
-        "Witch's Slave ~Watashi no Ashi o Oname~"
+        "Witch's Slave ~Watashi no Ashi o Oname~",
+        "Witch's Slave～舔我的脚吧～"
       ],
       "image": null,
       "subtitle": "NOA",
@@ -3145,7 +3208,8 @@
         "姦染2 ～淫罪都市～",
         "姦染2 ～淫罪都市～",
         "Kansen 2 ~Inzai Toshi~",
-        "Infection 2"
+        "Infection 2",
+        "姦染2～淫罪都市～"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -3158,7 +3222,8 @@
       "aliases": [
         "人妻スワッピング生活",
         "人妻スワッピング生活",
-        "Hitozuma Swapping Seikatsu"
+        "Hitozuma Swapping Seikatsu",
+        "人妻交换生活"
       ],
       "image": null,
       "subtitle": "本気汁",
@@ -3172,7 +3237,9 @@
         "姦染3 ～首都崩壊～",
         "姦染3 ～首都崩壊～",
         "Kansen 3 ~Shuto Houkai~",
-        "Infection 3"
+        "Infection 3",
+        "姦染3 ～首都崩坏～",
+        "姦染3～首都崩壊～"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -3187,7 +3254,9 @@
         "悪の女幹部「この私にオシオキだと!? ふざけるなっ！」",
         "Aku no Onna Kanbu \"Kono Watashi ni Oshioki da to!? Fuzakeruna!\"",
         "Evil Woman Executive",
-        "Aku no Onna Kanbu FMN"
+        "Aku no Onna Kanbu FMN",
+        "恶之女干部",
+        "悪之女幹部"
       ],
       "image": null,
       "subtitle": "ルネ",
@@ -3201,7 +3270,8 @@
         "姦染4 ～The Day After～",
         "姦染4 ～The Day After～",
         "Kansen 4 ~The Day After~",
-        "Infection 4 ~The Day After~"
+        "Infection 4 ~The Day After~",
+        "奸染4 ～the day after～"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -3214,7 +3284,8 @@
       "aliases": [
         "オンリーワン2 ～召しませ 恵のすぃ～とエプロン～",
         "オンリーワン2 ～召しませ 恵のすぃ～とエプロン～",
-        "Only One 2 ~Meshimase Megumi no Sweet Apron~"
+        "Only One 2 ~Meshimase Megumi no Sweet Apron~",
+        "唯一2 ～请享用 惠的甜蜜围裙～"
       ],
       "image": null,
       "subtitle": "Globe",
@@ -3227,7 +3298,8 @@
       "aliases": [
         "無限輪姦",
         "無限輪姦",
-        "Mugen Rinkan"
+        "Mugen Rinkan",
+        "无限轮奸"
       ],
       "image": null,
       "subtitle": "Black Globe",
@@ -3266,7 +3338,8 @@
       "aliases": [
         "想ひ出坂",
         "想ひ出坂",
-        "Omoidezaka"
+        "Omoidezaka",
+        "回忆坡"
       ],
       "image": "https://t.vndb.org/cv/45/14245.jpg",
       "subtitle": "U･Me SOFT",
@@ -3279,7 +3352,8 @@
       "aliases": [
         "守ってあげちゃう！",
         "守ってあげちゃう！",
-        "Mamotte Agechau!"
+        "Mamotte Agechau!",
+        "我会保护你！"
       ],
       "image": null,
       "subtitle": "ポアシャラ",
@@ -3292,7 +3366,8 @@
       "aliases": [
         "ももこちゃんfor Me",
         "ももこちゃんfor Me",
-        "Momoko-chan for Me"
+        "Momoko-chan for Me",
+        "桃子酱for Me"
       ],
       "image": null,
       "subtitle": "U･Me SOFT",
@@ -3305,7 +3380,8 @@
       "aliases": [
         "ももこちゃんfor Me R 外伝 ～指輪にこめた想い～",
         "ももこちゃんfor Me R 外伝 ～指輪にこめた想い～",
-        "Momoko-chan for Me R Gaiden ~Yubiwa ni Kometa Omoi~"
+        "Momoko-chan for Me R Gaiden ~Yubiwa ni Kometa Omoi~",
+        "桃子酱for Me R 外传 ～寄托于戒指的思念～"
       ],
       "image": "https://t.vndb.org/cv/67/7767.jpg",
       "subtitle": "U･Me SOFT",
@@ -3332,7 +3408,8 @@
         "それでも妻を愛してる",
         "それでも妻を愛してる",
         "Soredemo Tsuma o Ai Shiteru",
-        "Still, I Love You, My Wife"
+        "Still, I Love You, My Wife",
+        "即便如此我仍爱着妻子"
       ],
       "image": "https://t.vndb.org/cv/38/98838.jpg",
       "subtitle": "ルネ Team Bitters",
@@ -3345,7 +3422,8 @@
       "aliases": [
         "オンリーワン～ひかりとはるかの大運動会～",
         "オンリーワン～ひかりとはるかの大運動会～",
-        "Only One ~Hikari to Haruka no Dai Undoukai~"
+        "Only One ~Hikari to Haruka no Dai Undoukai~",
+        "唯一～光与遥的大运动会～"
       ],
       "image": null,
       "subtitle": "Globe",
@@ -3358,7 +3436,8 @@
       "aliases": [
         "オンリーワン～美奈乃先生のプールサイドレッスン～",
         "オンリーワン～美奈乃先生のプールサイドレッスン～",
-        "Only One ~Minano Sensei no Poolside Lesson~"
+        "Only One ~Minano Sensei no Poolside Lesson~",
+        "唯一～美奈乃老师的泳池边课程～"
       ],
       "image": null,
       "subtitle": "Globe",
@@ -3371,7 +3450,8 @@
       "aliases": [
         "オンリーワン～さやか二人だけの弓道場～",
         "オンリーワン～さやか二人だけの弓道場～",
-        "Only One ~Sayaka Futari Dake no Kyuudoujou~"
+        "Only One ~Sayaka Futari Dake no Kyuudoujou~",
+        "唯一～纱耶香二人的弓道场～"
       ],
       "image": null,
       "subtitle": "Globe",
@@ -3399,7 +3479,8 @@
         "姦染5 ～The Daybreak～",
         "Kansen 5 ~The Daybreak~",
         "Infection 5 ~ The Daybreak ~",
-        "姦染5 ～The Day Break～"
+        "姦染5 ～The Day Break～",
+        "姦染5～The Daybreak～"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -3412,7 +3493,8 @@
       "aliases": [
         "オンリーワン2～美人カジノディーラー瞳～性のルーレット～",
         "オンリーワン2～美人カジノディーラー瞳～性のルーレット～",
-        "Only One 2 ~Bijin Casino Dealer Hitomi~Sei no Roulette~"
+        "Only One 2 ~Bijin Casino Dealer Hitomi~Sei no Roulette~",
+        "唯一2～美人赌场荷官瞳～性的轮盘～"
       ],
       "image": null,
       "subtitle": "Globe",
@@ -3441,7 +3523,8 @@
       "aliases": [
         "オンリーワン2～なおみ　愛の祈りが届く時～",
         "オンリーワン2～なおみ　愛の祈りが届く時～",
-        "Only One 2 ~Naomi Ai no Inori ga Todoku Toki~"
+        "Only One 2 ~Naomi Ai no Inori ga Todoku Toki~",
+        "唯一2～尚美　爱的祈祷传达到之时～"
       ],
       "image": "https://t.vndb.org/cv/94/147194.jpg",
       "subtitle": "Globe",
@@ -3456,7 +3539,8 @@
         "姦染 Ball Buster",
         "Kansen Ball Buster",
         "Infection Ball Buster",
-        "Kansen BB"
+        "Kansen BB",
+        "姦染 Ball Buster（老版+重置版）"
       ],
       "image": null,
       "subtitle": "SPEED",
@@ -4665,7 +4749,7 @@
         "クロノウタヒメ",
         "黑之歌姬"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/48/154048.jpg",
       "subtitle": "CLOCKUP",
       "path": "works/v4287/"
     },
@@ -33222,7 +33306,7 @@
       "aliases": [
         "血刻継承クレイドペイン―少女たちの終焉―",
         "血刻継承クレイドペイン―少女たちの終焉―",
-        "Kekkou Keishou Claypain -Shoujo-tachi no Shuuen-"
+        "Kekkou Keishou Clayed Pain -Shoujo-tachi no Shuuen-"
       ],
       "image": null,
       "subtitle": "CHAOS-R",
@@ -33379,7 +33463,7 @@
       "aliases": [
         "清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―",
         "清純なカラダは、アイツの腕の中で男を知っていく ―彼女の幸せそうな姿を、指を咥えて見ているしかない物語―",
-        "Seijun na Karada wa, Aitsu no Ude no Naka de Otoko o Shitteiku -Kanojo no Shiawasesou na Sugata o, Yubi o Kuwaete Miteirushika Nai Monogatari-"
+        "Seijun na Karada wa, Aitsu no Ude no Naka de Otoko o Shitteiku -Kanojo no Shiawasesou na Sugata o, Yubi o Kuwaete Miteiru shika Nai Monogatari-"
       ],
       "image": null,
       "subtitle": "アトリエさくら",
@@ -33481,9 +33565,10 @@
       "aliases": [
         "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……",
         "愛する妻が目の前で他人棒に貫かれ、よがり喘いでいく。 ゴメンなさいあなた。でも、私気持ちいいの……",
-        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
+        "Ai Suru Tsuma ga Me no Mae de Taninbou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no...",
         "Lovely Wife_Fucked in front of me",
-        "心爱的妻子在眼前被别人的肉棒刺穿，得意洋洋地喘息着"
+        "心爱的妻子在眼前被别人的肉棒刺穿，得意洋洋地喘息着",
+        "Ai Suru Tsuma ga Me no Mae de Tanin Bou ni Tsuranukare, Yogari Aeide Iku. Gomennasai Anata. Demo, Watashi Kimochi Ii no..."
       ],
       "image": "https://t.vndb.org/cv/74/82474.jpg",
       "subtitle": "アトリエさくら",
@@ -33706,7 +33791,7 @@
       "aliases": [
         "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女",
         "寝取られ幼馴染み 他人棒が挿入済だった最愛彼女",
-        "Netorare Osananajimi - Tanin Bou ga Sounyuuzumi Datta Saiai Kanojo",
+        "Netorare Osananajimi - Taninbou ga Sounyuuzumi Datta Saiai Kanojo",
         "被寝取的青梅竹马 已被他人肉棒插入过的最爱女友"
       ],
       "image": null,
@@ -33780,7 +33865,7 @@
         "黑发清纯酱物语 ―被不是男朋友的人干到高潮狂乱从而变得超爱色情的女高中生―"
       ],
       "image": null,
-      "subtitle": "アトリエさくら eXtra",
+      "subtitle": "アトリエさくら / アトリエさくら eXtra",
       "path": "works/v18921/"
     },
     {
@@ -35248,6 +35333,7 @@
       "aliases": [
         "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～",
         "他の男に抱かれる恋人 ～他人棒に貫かれたその腰は快楽を求め大きく振っていく～",
+        "Hoka no Otoko ni Dakareru Koibito ~Taninbou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
         "Hoka no Otoko ni Dakareru Koibito ~Tanin Bou ni Tsuranukareta Sono Koshi wa Kairaku o Motome Ookiku Futteiku~",
         "被其他男人拥抱的恋人~"
       ],
