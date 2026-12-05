@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T08:41:58.611Z",
+  "updatedAt": "2026-12-05T21:09:38.017Z",
   "works": {
     "v69315": {
       "id": "v69315",
@@ -23207,11 +23207,11 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:26:48.055Z",
-          "nextAttemptAt": "2026-12-05T08:46:48.055Z",
-          "failures": 3,
+          "checkedAt": "2026-12-05T20:54:14.483Z",
+          "nextAttemptAt": "2026-12-05T21:34:14.483Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-03T23:42:16.454Z",
-          "reason": "http_404"
+          "reason": "request_failed"
         },
         "cover": {
           "status": "success",
@@ -23420,11 +23420,11 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:26:48.713Z",
-          "nextAttemptAt": "2026-12-05T08:46:48.713Z",
-          "failures": 3,
+          "checkedAt": "2026-12-05T20:55:34.488Z",
+          "nextAttemptAt": "2026-12-05T21:35:34.488Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-03T23:42:17.124Z",
-          "reason": "http_404"
+          "reason": "request_failed"
         },
         "cover": {
           "status": "success",
@@ -23662,11 +23662,11 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:26:49.403Z",
-          "nextAttemptAt": "2026-12-05T08:46:49.403Z",
-          "failures": 3,
+          "checkedAt": "2026-12-05T20:56:54.493Z",
+          "nextAttemptAt": "2026-12-05T21:36:54.493Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-03T23:42:17.792Z",
-          "reason": "http_404"
+          "reason": "request_failed"
         },
         "cover": {
           "status": "success",
@@ -28403,10 +28403,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:00.542Z",
-          "nextAttemptAt": "2026-12-05T09:07:00.542Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T20:58:14.499Z",
+          "nextAttemptAt": "2026-12-05T22:18:14.499Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "Bangumi（KUN 资料镜像）",
@@ -30807,10 +30807,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:05.496Z",
-          "nextAttemptAt": "2026-12-05T09:07:05.496Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T20:59:34.504Z",
+          "nextAttemptAt": "2026-12-05T22:19:34.504Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "Bangumi（KUN 资料镜像）",
@@ -32366,11 +32366,11 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:11.862Z",
-          "nextAttemptAt": "2026-12-05T08:47:11.862Z",
-          "failures": 3,
+          "checkedAt": "2026-12-05T21:00:54.509Z",
+          "nextAttemptAt": "2026-12-05T21:40:54.509Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-04T07:00:40.993Z",
-          "reason": "http_404"
+          "reason": "request_failed"
         },
         "cover": {
           "status": "unavailable",
@@ -39320,10 +39320,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:20.948Z",
-          "nextAttemptAt": "2026-12-05T09:07:20.948Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:02:14.512Z",
+          "nextAttemptAt": "2026-12-05T22:22:14.512Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -45266,10 +45266,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:28.458Z",
-          "nextAttemptAt": "2026-12-05T09:07:28.458Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:03:34.517Z",
+          "nextAttemptAt": "2026-12-05T22:23:34.517Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -45762,10 +45762,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:30.462Z",
-          "nextAttemptAt": "2026-12-05T09:07:30.462Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:04:54.522Z",
+          "nextAttemptAt": "2026-12-05T22:24:54.522Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -46398,10 +46398,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:33.023Z",
-          "nextAttemptAt": "2026-12-05T09:07:33.023Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:06:14.527Z",
+          "nextAttemptAt": "2026-12-05T22:26:14.527Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -46535,10 +46535,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:33.686Z",
-          "nextAttemptAt": "2026-12-05T09:07:33.686Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:07:34.865Z",
+          "nextAttemptAt": "2026-12-05T22:27:34.865Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -46703,10 +46703,10 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-05T08:27:34.353Z",
-          "nextAttemptAt": "2026-12-05T09:07:34.353Z",
-          "failures": 4,
-          "reason": "http_404"
+          "checkedAt": "2026-12-05T21:08:54.870Z",
+          "nextAttemptAt": "2026-12-05T22:28:54.870Z",
+          "failures": 5,
+          "reason": "request_failed"
         }
       },
       "descriptionSourceName": "KUN 社区",
@@ -123095,10 +123095,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:33.358Z",
-          "nextAttemptAt": "2026-12-03T14:39:33.358Z",
+          "checkedAt": "2026-12-05T20:51:52.401Z",
+          "nextAttemptAt": "2027-01-04T20:51:52.401Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:33.358Z",
+          "lastSuccessAt": "2026-12-05T20:51:52.401Z",
           "matched": true
         },
         "bangumi": {
@@ -123242,10 +123242,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:34.359Z",
-          "nextAttemptAt": "2026-12-03T14:39:34.359Z",
+          "checkedAt": "2026-12-05T20:51:52.622Z",
+          "nextAttemptAt": "2027-01-04T20:51:52.622Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:34.359Z",
+          "lastSuccessAt": "2026-12-05T20:51:52.622Z",
           "matched": true
         },
         "bangumi": {
@@ -123323,12 +123323,13 @@
         },
         "bangumi": {
           "score": 6.8,
-          "scale": 10,
           "votes": 888,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/19060",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:38:15.230Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/62",
+          "fetchedAt": "2026-12-05T20:51:53.281Z"
         },
         "erogamescape": {
           "score": 80,
@@ -123338,7 +123339,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=37015",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/62",
-          "fetchedAt": "2026-11-03T14:39:35.518Z"
+          "fetchedAt": "2026-12-05T20:51:53.281Z"
         }
       },
       "community": {
@@ -123361,9 +123362,9 @@
         "source": "https://vndb.org/v6618"
       },
       "originalDescription": "After repeated D-mail experiments, Okarin jumps to a world where 3% shift in world line was to be expected. And before he knew it, Kurisu as well as the rest of the members have been gathered and amidst preparations for a banquet. \n\nIn this world, a new gadget had been created but the group is facing some troubles. They can’t afford to pay the electricity bill due to running too many experiments. Let’s see what this new gadget can do for us… \n\nThe concept for this game is a love comedy with some sweet romance scenes and where 99% of the world is science but 1% is composed of … fantasies?!",
-      "description": "那或许——曾经存在过的，\r\n与实验室成员们的故事。\r\n\r\n《命运石之门》的粉丝们，还想继续体验更多精彩内容吗？\r\n为您诚意献上全新作品——《命运石之门 比翼连理的爱人》正式制作决定！\r\n\r\n这一次，《命运石之门》将以双倍妄想×爆笑喜剧的形式全新登场！\r\n\r\n由于反复进行\"D-mail\"实验，冈伦意外穿越到了分歧率3%的δ世界线。当他回过神来，发现实验室成员竟然从6人增加到了8人！在这个全新的世界里，冈伦将会展开怎样啼笑皆非的日常生活呢......\r\n\r\n或许曾经存在过的，与实验室成员们那段甜蜜温馨的恋爱物语。\r\n\r\n【故事梗概】\r\n\r\n冈部伦太郎——通称\"冈伦\"，是个至今仍未摆脱中二病的大学生。他自称\"疯狂科学家·凤凰院凶真\"，与\"未来道具研究所\"（简称Lab）的几名成员每天进行着各种古怪发明。\r\n\r\n某天，他们偶然发明出了能向过去发送电子邮件的装置，并将其命名为\"D-mail\"——\r\n\r\n某日，冈伦突然发现Lab成员们正忙碌地在室内来回走动。原来他们制作出了新发明，正准备举办庆功宴。\r\n\r\n但奇怪的是，自己明明不记得有参与新发明的制作...而且本该只有6人的Lab成员，不知为何变成了8人...看来是频繁的D-mail实验改写了过去。更糟的是，实验导致Lab电费暴涨陷入财政危机，他们正盘算着通过制作并贩卖新发明来摆脱困境...\r\n\r\nLab成员们的命运将会如何？等待着他们的《命运石之门【Steins;Gate】的选择》究竟是——",
+      "description": "在反复进行D-mail实验后，冈部伦太郎跳跃到了一个预计世界线变动率将达到3%的世界。不知不觉间，牧濑红莉栖以及其他成员都已聚集在一起，正忙于准备一场宴会。\n\n在这个世界里，一个新的装置被制造了出来，但众人面临着一些麻烦。由于进行了过多的实验，他们付不起电费。让我们看看这个新装置能为我们做些什么……\n\n这款游戏的概念是一部带有甜蜜恋爱场景的爱情喜剧，其中99%的世界是科学，而1%则是由……幻想构成的？！",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/19060",
+      "descriptionSource": "https://www.kungal.com/galgame/62",
       "staff": [
         {
           "id": "s7931",
@@ -123510,15 +123511,15 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:35.518Z",
-          "nextAttemptAt": "2026-12-03T14:39:35.518Z",
+          "checkedAt": "2026-12-05T20:51:53.281Z",
+          "nextAttemptAt": "2027-01-04T20:51:53.281Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:35.518Z",
+          "lastSuccessAt": "2026-12-05T20:51:53.281Z",
           "matched": true
         }
       },
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false,
+      "descriptionSourceName": "KUN 社区",
+      "descriptionMachine": true,
       "vndbNames": [
         "STEINS;GATE: Hiyoku Renri no Darling",
         "STEINS;GATE 比翼恋理のだーりん",
@@ -123598,7 +123599,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=15539",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5868",
-          "fetchedAt": "2026-11-03T14:39:36.424Z"
+          "fetchedAt": "2026-12-05T20:51:53.755Z"
         }
       },
       "community": {
@@ -123841,10 +123842,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:36.424Z",
-          "nextAttemptAt": "2026-12-03T14:39:36.424Z",
+          "checkedAt": "2026-12-05T20:51:53.755Z",
+          "nextAttemptAt": "2027-01-04T20:51:53.755Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:36.424Z",
+          "lastSuccessAt": "2026-12-05T20:51:53.755Z",
           "matched": true
         }
       },
@@ -123910,7 +123911,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16427",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/13678",
-          "fetchedAt": "2026-11-03T14:39:37.381Z"
+          "fetchedAt": "2026-12-05T20:51:54.138Z"
         }
       },
       "community": {
@@ -124063,10 +124064,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:37.381Z",
-          "nextAttemptAt": "2026-12-03T14:39:37.381Z",
+          "checkedAt": "2026-12-05T20:51:54.138Z",
+          "nextAttemptAt": "2027-01-04T20:51:54.138Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:37.381Z",
+          "lastSuccessAt": "2026-12-05T20:51:54.138Z",
           "matched": true
         }
       },
@@ -124127,12 +124128,13 @@
         },
         "bangumi": {
           "score": 6.5,
-          "scale": 10,
           "votes": 177,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/18800",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:06.909Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/13962",
+          "fetchedAt": "2026-12-05T20:51:54.709Z"
         }
       },
       "community": {
@@ -124155,9 +124157,9 @@
         "source": "https://vndb.org/v8202"
       },
       "originalDescription": "A fandisc included in the special Sweets edition of the PSP release, later included in the PS3 and PSVita version with added content.\n\nShin Inaho asks the protagonist to help him with an advert for Furyuuan. He'll have to go around several places with his love interests and take their pictures.",
-      "description": "PSP版 秋之回忆 打勾勾的记忆 初回限定特典UMD。追加了跟各女主角约会的剧情，需要在正篇里达成GE的女主角才可以邀请。",
+      "description": "作为PSP版特别Sweets版同捆的fandisc，后来追加了内容并收录于PS3和PSVita版本中。\n\n新稻穗(Shin Inaho)请主人公帮忙制作风流庵的广告。他将不得不和心仪的对象们一起走访几个地方，并为她们拍照。",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/18800",
+      "descriptionSource": "https://www.kungal.com/galgame/13962",
       "staff": [
         {
           "id": "s6155",
@@ -124226,10 +124228,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:38.376Z",
-          "nextAttemptAt": "2026-12-03T14:39:38.376Z",
+          "checkedAt": "2026-12-05T20:51:54.709Z",
+          "nextAttemptAt": "2027-01-04T20:51:54.709Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:38.376Z",
+          "lastSuccessAt": "2026-12-05T20:51:54.709Z",
           "matched": true
         },
         "bangumi": {
@@ -124261,8 +124263,8 @@
         "ゆびきりの記憶 ふたりの風流庵ぷらす",
         "秋之回忆7-勾指起誓的记忆"
       ],
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false
+      "descriptionSourceName": "KUN 社区",
+      "descriptionMachine": true
     },
     "v9071": {
       "id": "v9071",
@@ -124306,12 +124308,13 @@
         },
         "bangumi": {
           "score": 5.8,
-          "scale": 10,
           "votes": 125,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/24927",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:07.528Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/14641",
+          "fetchedAt": "2026-12-05T20:51:55.312Z"
         }
       },
       "community": {
@@ -124334,9 +124337,9 @@
         "source": "https://vndb.org/v9071"
       },
       "originalDescription": "One night, a guy suddenly shows up in Himeko’s room to tell her stories. However, these stories are not your average \"and they live happily ever after\" type. Mix of Western and Eastern stories where Himeko will get the chance to be the heroine of every story. Besides the normal ending, there’s also alternate routes and twists that Himeko can experience.\n\nThis game focuses more on the stories rather than the characters. With all the twists in the original story. This game overall has 7 routes, including the normal route in which player have to complete first for all the characters before going through their alternative endings. After all endings are finished, player can have a trip to all the locations of the stories with the Mr. Guide.",
-      "description": "由5pb发售的热门朗读类型CD作品《官能昔话》，即将以冒险游戏的形式推出游戏化版本了。玩家扮演女主角，跟著指引人进入《官能昔话》的画中世界。书中收录7篇故事，每篇故事中女主角的立场都不尽相同。根据在游戏故事中选择内容的不同，剧情也会发展至与原作不同的结局，体验不同的乐趣。",
+      "description": "某天夜里，一个男人突然出现在 Himeko 的房间里，要给她讲故事。然而，这些故事并不是那种常见的“从此幸福地生活在一起”的类型。东西方故事混合在一起，Himeko 将有机会成为每个故事的女主角。除了普通结局外，还有 Himeko 可以体验的分歧路线和曲折情节。\n\n这款游戏更侧重于故事本身，而非角色。并带有原故事中的所有曲折情节。本作总共有7条路线，包括普通路线，玩家必须先完成所有角色的普通路线，才能体验他们的分歧结局。在完成所有结局后，玩家可以和案内人(Guide)先生一起前往所有故事的地点进行旅行。",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/24927",
+      "descriptionSource": "https://www.kungal.com/galgame/14641",
       "staff": [
         {
           "id": "s11678",
@@ -124426,10 +124429,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:39.382Z",
-          "nextAttemptAt": "2026-12-03T14:39:39.382Z",
+          "checkedAt": "2026-12-05T20:51:55.312Z",
+          "nextAttemptAt": "2027-01-04T20:51:55.312Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:39.382Z",
+          "lastSuccessAt": "2026-12-05T20:51:55.312Z",
           "matched": true
         },
         "bangumi": {
@@ -124459,8 +124462,8 @@
         "Kannou Mukashi Banashi",
         "官能昔话"
       ],
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false
+      "descriptionSourceName": "KUN 社区",
+      "descriptionMachine": true
     },
     "v9887": {
       "id": "v9887",
@@ -124509,12 +124512,13 @@
         },
         "bangumi": {
           "score": 6.5,
-          "scale": 10,
           "votes": 184,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/20544",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:38:16.169Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/208",
+          "fetchedAt": "2026-12-05T20:51:55.803Z"
         },
         "erogamescape": {
           "score": 60,
@@ -124524,7 +124528,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=15958",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/208",
-          "fetchedAt": "2026-11-03T14:39:40.387Z"
+          "fetchedAt": "2026-12-05T20:51:55.803Z"
         }
       },
       "community": {
@@ -124547,9 +124551,9 @@
         "source": "https://vndb.org/v9887"
       },
       "originalDescription": "An extension of the True End of the original game. Unlike the modern visual novel format of the original game, this retro game perfectly mimics the style of graphical text adventure games from the 8-bit PC era (e.g. PC-88), with the player typing short commands to interact with and explore the game world. It features all backgrounds and characters drawn in a low-color pixelated style with emulated scanlines, chiptune music played through an emulated FM chip, and no voice acting. The premise of the game features Okabe receiving a D-Mail from himself in 2025 that states that he must save the future by reclaiming an IBN 5100 from a person under of the alias \"Neidhardt\".",
-      "description": "世界线1,048596，这是冈部伦太郎在经历了那个夏天的事后到达的斯坦因之门的世界线。那件惨剧，第三次世界大战都不会发生的未知的世界线。谁都无法预料明天会发生什么。\r\n\r\n　　但是突然间冈部感到了一阵头晕，没错，这是世界线在发生移动，究竟发生了什么？这时仿佛计算好了的一样冈部的手机收到了新的短信，有不好的预感。打开邮件一看，果不其然，这是从2025年的未来的冈部处发来的短信。\r\n\r\n　　原来，世界线偏移了0.000132%。原因是幻之PC“IBN5100”被疾风迅雷的名为ナイトハルト的人物拿走了，并将世界上的所有基础产业全部变成了“萌产业”，因此15年后的世界发生了全球性的恐慌，所有的国家和宗教都在“萌”的面前败下阵来。这已经是超越了暗黑世界，超越了第三次世界大战的悲剧，简直就是“混沌”。\r\n\r\n　　未来的冈部表示需要夺回IBN5100。那么，究竟实验室的成员们能否成功夺回幻之PC，将斯坦因之门世界线恢复原状呢……",
+      "description": "世界线1,048596，这是冈部伦太郎在经历了那个夏天的事后到达的斯坦因之门的世界线。那件惨剧，第三次世界大战都不会发生的未知的世界线。谁都无法预料明天会发生什么。\n\n但是突然间冈部感到了一阵头晕，没错，这是世界线在发生移动，究竟发生了什么？这时仿佛计算好了的一样冈部的手机收到了新的短信，有不好的预感。打开邮件一看，果不其然，这是从2025年的未来的冈部处发来的短信。\n\n原来，世界线偏移了0.000132%。原因是幻之PC“IBN5100”被疾风迅雷的名为奈特哈特的人物拿走了，并将世界上的所有基础产业全部变成了“萌产业”，因此15年后的世界发生了全球性的恐慌，所有的国家和宗教都在“萌”的面前败下阵来。这已经是超越了暗黑世界，超越了第三次世界大战的悲剧，简直就是“混沌”。\n\n未来的冈部表示需要夺回IBN5100。那么，究竟实验室的成员们能否成功夺回幻之PC，将斯坦因之门世界线恢复原状呢……",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/20544",
+      "descriptionSource": "https://www.kungal.com/galgame/208",
       "staff": [
         {
           "id": "s219",
@@ -124706,15 +124710,15 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:40.387Z",
-          "nextAttemptAt": "2026-12-03T14:39:40.387Z",
+          "checkedAt": "2026-12-05T20:51:55.803Z",
+          "nextAttemptAt": "2027-01-04T20:51:55.803Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:40.387Z",
+          "lastSuccessAt": "2026-12-05T20:51:55.803Z",
           "matched": true
         }
       },
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false,
+      "descriptionSourceName": "Bangumi（KUN 资料镜像）",
+      "descriptionMachine": true,
       "vndbNames": [
         "STEINS;GATE: Hen'i Kuukan no Octet",
         "STEINS;GATE 変移空間のオクテット",
@@ -124789,12 +124793,13 @@
         },
         "bangumi": {
           "score": 7.2,
-          "scale": 10,
           "votes": 621,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/63973",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:38:16.838Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/63",
+          "fetchedAt": "2026-12-05T20:51:56.328Z"
         },
         "erogamescape": {
           "score": 79,
@@ -124804,7 +124809,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17920",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/63",
-          "fetchedAt": "2026-11-03T14:39:41.638Z"
+          "fetchedAt": "2026-12-05T20:51:56.328Z"
         }
       },
       "community": {
@@ -125012,10 +125017,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:41.638Z",
-          "nextAttemptAt": "2026-12-03T14:39:41.638Z",
+          "checkedAt": "2026-12-05T20:51:56.328Z",
+          "nextAttemptAt": "2027-01-04T20:51:56.328Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:41.638Z",
+          "lastSuccessAt": "2026-12-05T20:51:56.328Z",
           "matched": true
         }
       },
@@ -125081,12 +125086,13 @@
         },
         "bangumi": {
           "score": 6.9,
-          "scale": 10,
           "votes": 70,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/53780",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:08.140Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/16477",
+          "fetchedAt": "2026-12-05T20:51:56.685Z"
         },
         "erogamescape": {
           "score": 66,
@@ -125096,7 +125102,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25015",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16477",
-          "fetchedAt": "2026-11-03T14:39:42.608Z"
+          "fetchedAt": "2026-12-05T20:51:56.685Z"
         }
       },
       "community": {
@@ -125247,10 +125253,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:42.608Z",
-          "nextAttemptAt": "2026-12-03T14:39:42.608Z",
+          "checkedAt": "2026-12-05T20:51:56.685Z",
+          "nextAttemptAt": "2027-01-04T20:51:56.685Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:42.608Z",
+          "lastSuccessAt": "2026-12-05T20:51:56.685Z",
           "matched": true
         },
         "bangumi": {
@@ -125317,12 +125323,13 @@
         },
         "bangumi": {
           "score": 4.8,
-          "scale": 10,
           "votes": 9,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/59245",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:08.747Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/16805",
+          "fetchedAt": "2026-12-05T20:51:57.262Z"
         },
         "erogamescape": {
           "score": 60,
@@ -125332,7 +125339,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19193",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16805",
-          "fetchedAt": "2026-11-03T14:39:43.737Z"
+          "fetchedAt": "2026-12-05T20:51:57.262Z"
         }
       },
       "community": {
@@ -125487,10 +125494,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:43.737Z",
-          "nextAttemptAt": "2026-12-03T14:39:43.737Z",
+          "checkedAt": "2026-12-05T20:51:57.262Z",
+          "nextAttemptAt": "2027-01-04T20:51:57.262Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:43.737Z",
+          "lastSuccessAt": "2026-12-05T20:51:57.262Z",
           "matched": true
         },
         "bangumi": {
@@ -125564,12 +125571,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "scale": 10,
           "votes": 19,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/68070",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:09.637Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/16886",
+          "fetchedAt": "2026-12-05T20:51:57.869Z"
         },
         "erogamescape": {
           "score": 68,
@@ -125579,7 +125587,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19052",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16886",
-          "fetchedAt": "2026-11-03T14:39:44.728Z"
+          "fetchedAt": "2026-12-05T20:51:57.869Z"
         }
       },
       "community": {
@@ -125754,10 +125762,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:44.728Z",
-          "nextAttemptAt": "2026-12-03T14:39:44.728Z",
+          "checkedAt": "2026-12-05T20:51:57.869Z",
+          "nextAttemptAt": "2027-01-04T20:51:57.869Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:44.728Z",
+          "lastSuccessAt": "2026-12-05T20:51:57.869Z",
           "matched": true
         },
         "bangumi": {
@@ -125833,12 +125841,13 @@
         },
         "bangumi": {
           "score": 6,
-          "scale": 10,
           "votes": 128,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/67205",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:38:17.498Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/622",
+          "fetchedAt": "2026-12-05T20:51:58.384Z"
         },
         "erogamescape": {
           "score": 65,
@@ -125848,7 +125857,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=27142",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/622",
-          "fetchedAt": "2026-11-03T14:39:46.231Z"
+          "fetchedAt": "2026-12-05T20:51:58.384Z"
         }
       },
       "community": {
@@ -125980,10 +125989,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:46.231Z",
-          "nextAttemptAt": "2026-12-03T14:39:46.231Z",
+          "checkedAt": "2026-12-05T20:51:58.384Z",
+          "nextAttemptAt": "2027-01-04T20:51:58.384Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:46.231Z",
+          "lastSuccessAt": "2026-12-05T20:51:58.384Z",
           "matched": true
         }
       },
@@ -126075,7 +126084,7 @@
           "url": "https://bgm.tv/subject/72042",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8536",
-          "fetchedAt": "2026-11-03T14:39:47.295Z"
+          "fetchedAt": "2026-12-05T20:51:58.907Z"
         },
         "erogamescape": {
           "score": 70,
@@ -126085,7 +126094,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20510",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8536",
-          "fetchedAt": "2026-11-03T14:39:47.295Z"
+          "fetchedAt": "2026-12-05T20:51:58.907Z"
         }
       },
       "community": {
@@ -126218,10 +126227,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:47.295Z",
-          "nextAttemptAt": "2026-12-03T14:39:47.295Z",
+          "checkedAt": "2026-12-05T20:51:58.907Z",
+          "nextAttemptAt": "2027-01-04T20:51:58.907Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:47.295Z",
+          "lastSuccessAt": "2026-12-05T20:51:58.907Z",
           "matched": true
         },
         "bangumi": {
@@ -126300,12 +126309,13 @@
         },
         "bangumi": {
           "score": 5.8,
-          "scale": 10,
           "votes": 5,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/92441",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:10.848Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/17344",
+          "fetchedAt": "2026-12-05T20:51:59.239Z"
         },
         "erogamescape": {
           "score": 59,
@@ -126315,7 +126325,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=21946",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/17344",
-          "fetchedAt": "2026-11-03T14:39:48.271Z"
+          "fetchedAt": "2026-12-05T20:51:59.239Z"
         }
       },
       "community": {
@@ -126418,10 +126428,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:48.271Z",
-          "nextAttemptAt": "2026-12-03T14:39:48.271Z",
+          "checkedAt": "2026-12-05T20:51:59.239Z",
+          "nextAttemptAt": "2027-01-04T20:51:59.239Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:48.271Z",
+          "lastSuccessAt": "2026-12-05T20:51:59.239Z",
           "matched": true
         },
         "bangumi": {
@@ -126480,12 +126490,13 @@
       "ratings": {
         "bangumi": {
           "score": 5.5,
-          "scale": 10,
           "votes": 8,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/96382",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:11.459Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/17390",
+          "fetchedAt": "2026-12-05T20:51:59.768Z"
         },
         "erogamescape": {
           "score": 66,
@@ -126495,7 +126506,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29323",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/17390",
-          "fetchedAt": "2026-11-03T14:39:49.372Z"
+          "fetchedAt": "2026-12-05T20:51:59.768Z"
         }
       },
       "community": {
@@ -126594,10 +126605,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:49.372Z",
-          "nextAttemptAt": "2026-12-03T14:39:49.372Z",
+          "checkedAt": "2026-12-05T20:51:59.768Z",
+          "nextAttemptAt": "2027-01-04T20:51:59.768Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:49.372Z",
+          "lastSuccessAt": "2026-12-05T20:51:59.768Z",
           "matched": true
         },
         "bangumi": {
@@ -126664,12 +126675,13 @@
         },
         "bangumi": {
           "score": 3.9,
-          "scale": 10,
           "votes": 15,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/91174",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:12.066Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/17939",
+          "fetchedAt": "2026-12-05T20:52:00.455Z"
         },
         "erogamescape": {
           "score": 45,
@@ -126679,7 +126691,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19427",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/17939",
-          "fetchedAt": "2026-11-03T14:39:50.269Z"
+          "fetchedAt": "2026-12-05T20:52:00.455Z"
         }
       },
       "community": {
@@ -126773,10 +126785,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:50.269Z",
-          "nextAttemptAt": "2026-12-03T14:39:50.269Z",
+          "checkedAt": "2026-12-05T20:52:00.455Z",
+          "nextAttemptAt": "2027-01-04T20:52:00.455Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:50.269Z",
+          "lastSuccessAt": "2026-12-05T20:52:00.455Z",
           "matched": true
         },
         "bangumi": {
@@ -126848,12 +126860,13 @@
         },
         "bangumi": {
           "score": 7,
-          "scale": 10,
           "votes": 14,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/91989",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:12.581Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/5367",
+          "fetchedAt": "2026-12-05T20:52:00.935Z"
         },
         "erogamescape": {
           "score": 78,
@@ -126863,7 +126876,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20706",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5367",
-          "fetchedAt": "2026-11-03T14:39:51.457Z"
+          "fetchedAt": "2026-12-05T20:52:00.935Z"
         }
       },
       "community": {
@@ -127032,10 +127045,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:51.457Z",
-          "nextAttemptAt": "2026-12-03T14:39:51.457Z",
+          "checkedAt": "2026-12-05T20:52:00.935Z",
+          "nextAttemptAt": "2027-01-04T20:52:00.935Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:51.457Z",
+          "lastSuccessAt": "2026-12-05T20:52:00.935Z",
           "matched": true
         },
         "bangumi": {
@@ -127112,12 +127125,13 @@
         },
         "bangumi": {
           "score": 5.9,
-          "scale": 10,
           "votes": 24,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/87391",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:13.191Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/19420",
+          "fetchedAt": "2026-12-05T20:52:01.290Z"
         },
         "erogamescape": {
           "score": 83,
@@ -127127,7 +127141,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23081",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/19420",
-          "fetchedAt": "2026-11-03T14:39:52.309Z"
+          "fetchedAt": "2026-12-05T20:52:01.290Z"
         }
       },
       "community": {
@@ -127239,10 +127253,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:52.309Z",
-          "nextAttemptAt": "2026-12-03T14:39:52.309Z",
+          "checkedAt": "2026-12-05T20:52:01.290Z",
+          "nextAttemptAt": "2027-01-04T20:52:01.290Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:52.309Z",
+          "lastSuccessAt": "2026-12-05T20:52:01.290Z",
           "matched": true
         },
         "bangumi": {
@@ -127306,12 +127320,13 @@
       "ratings": {
         "bangumi": {
           "score": 6.3,
-          "scale": 10,
           "votes": 3,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/47096",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:13.804Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/19585",
+          "fetchedAt": "2026-12-05T20:52:01.772Z"
         }
       },
       "community": {
@@ -127387,10 +127402,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:53.301Z",
-          "nextAttemptAt": "2026-12-03T14:39:53.301Z",
+          "checkedAt": "2026-12-05T20:52:01.772Z",
+          "nextAttemptAt": "2027-01-04T20:52:01.772Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:53.301Z",
+          "lastSuccessAt": "2026-12-05T20:52:01.772Z",
           "matched": true
         },
         "bangumi": {
@@ -127454,12 +127469,13 @@
         },
         "bangumi": {
           "score": 5.7,
-          "scale": 10,
           "votes": 3,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/140208",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:14.414Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/20107",
+          "fetchedAt": "2026-12-05T20:52:02.456Z"
         },
         "erogamescape": {
           "score": 70,
@@ -127469,7 +127485,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=31186",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/20107",
-          "fetchedAt": "2026-11-03T14:39:54.290Z"
+          "fetchedAt": "2026-12-05T20:52:02.456Z"
         }
       },
       "community": {
@@ -127568,10 +127584,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:54.290Z",
-          "nextAttemptAt": "2026-12-03T14:39:54.290Z",
+          "checkedAt": "2026-12-05T20:52:02.456Z",
+          "nextAttemptAt": "2027-01-04T20:52:02.456Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:54.290Z",
+          "lastSuccessAt": "2026-12-05T20:52:02.456Z",
           "matched": true
         },
         "bangumi": {
@@ -127648,12 +127664,13 @@
         },
         "bangumi": {
           "score": 4.6,
-          "scale": 10,
           "votes": 41,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/113923",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:15.021Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/20224",
+          "fetchedAt": "2026-12-05T20:52:03.033Z"
         }
       },
       "community": {
@@ -127824,10 +127841,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:55.436Z",
-          "nextAttemptAt": "2026-12-03T14:39:55.436Z",
+          "checkedAt": "2026-12-05T20:52:03.033Z",
+          "nextAttemptAt": "2027-01-04T20:52:03.033Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:55.436Z",
+          "lastSuccessAt": "2026-12-05T20:52:03.033Z",
           "matched": true
         },
         "bangumi": {
@@ -127912,7 +127929,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25419",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1185",
-          "fetchedAt": "2026-11-03T14:39:56.447Z"
+          "fetchedAt": "2026-12-05T20:52:03.544Z"
         }
       },
       "community": {
@@ -128099,10 +128116,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:56.447Z",
-          "nextAttemptAt": "2026-12-03T14:39:56.447Z",
+          "checkedAt": "2026-12-05T20:52:03.544Z",
+          "nextAttemptAt": "2027-01-04T20:52:03.544Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:56.447Z",
+          "lastSuccessAt": "2026-12-05T20:52:03.544Z",
           "matched": true
         }
       },
@@ -128184,12 +128201,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "scale": 10,
           "votes": 125,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/136179",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:38:18.837Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/167",
+          "fetchedAt": "2026-12-05T20:52:03.851Z"
         },
         "erogamescape": {
           "score": 65,
@@ -128199,7 +128217,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23592",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/167",
-          "fetchedAt": "2026-11-03T14:39:57.450Z"
+          "fetchedAt": "2026-12-05T20:52:03.851Z"
         }
       },
       "community": {
@@ -128355,10 +128373,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:57.450Z",
-          "nextAttemptAt": "2026-12-03T14:39:57.450Z",
+          "checkedAt": "2026-12-05T20:52:03.851Z",
+          "nextAttemptAt": "2027-01-04T20:52:03.851Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:57.450Z",
+          "lastSuccessAt": "2026-12-05T20:52:03.851Z",
           "matched": true
         }
       },
@@ -128431,12 +128449,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "scale": 10,
           "votes": 16,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/149477",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:15.926Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/1102",
+          "fetchedAt": "2026-12-05T20:52:04.354Z"
         },
         "erogamescape": {
           "score": 65,
@@ -128446,7 +128465,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22822",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1102",
-          "fetchedAt": "2026-11-03T14:39:58.542Z"
+          "fetchedAt": "2026-12-05T20:52:04.354Z"
         }
       },
       "community": {
@@ -128577,10 +128596,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:58.542Z",
-          "nextAttemptAt": "2026-12-03T14:39:58.542Z",
+          "checkedAt": "2026-12-05T20:52:04.354Z",
+          "nextAttemptAt": "2027-01-04T20:52:04.354Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:58.542Z",
+          "lastSuccessAt": "2026-12-05T20:52:04.354Z",
           "matched": true
         },
         "bangumi": {
@@ -128659,12 +128678,13 @@
         },
         "bangumi": {
           "score": 4.9,
-          "scale": 10,
           "votes": 15,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/129282",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:16.534Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/21513",
+          "fetchedAt": "2026-12-05T20:52:04.849Z"
         },
         "erogamescape": {
           "score": 63,
@@ -128674,7 +128694,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22197",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/21513",
-          "fetchedAt": "2026-11-03T14:39:59.464Z"
+          "fetchedAt": "2026-12-05T20:52:04.849Z"
         }
       },
       "community": {
@@ -128811,10 +128831,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:39:59.464Z",
-          "nextAttemptAt": "2026-12-03T14:39:59.464Z",
+          "checkedAt": "2026-12-05T20:52:04.849Z",
+          "nextAttemptAt": "2027-01-04T20:52:04.849Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:39:59.464Z",
+          "lastSuccessAt": "2026-12-05T20:52:04.849Z",
           "matched": true
         },
         "bangumi": {
@@ -128899,7 +128919,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23854",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/888",
-          "fetchedAt": "2026-11-03T14:40:00.450Z"
+          "fetchedAt": "2026-12-05T20:52:05.467Z"
         }
       },
       "community": {
@@ -129043,10 +129063,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:00.450Z",
-          "nextAttemptAt": "2026-12-03T14:40:00.450Z",
+          "checkedAt": "2026-12-05T20:52:05.467Z",
+          "nextAttemptAt": "2027-01-04T20:52:05.467Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:00.450Z",
+          "lastSuccessAt": "2026-12-05T20:52:05.467Z",
           "matched": true
         }
       },
@@ -129125,7 +129145,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24042",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/22044",
-          "fetchedAt": "2026-11-03T14:40:01.434Z"
+          "fetchedAt": "2026-12-05T20:52:05.847Z"
         }
       },
       "community": {
@@ -129282,10 +129302,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:01.434Z",
-          "nextAttemptAt": "2026-12-03T14:40:01.434Z",
+          "checkedAt": "2026-12-05T20:52:05.847Z",
+          "nextAttemptAt": "2027-01-04T20:52:05.847Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:01.434Z",
+          "lastSuccessAt": "2026-12-05T20:52:05.847Z",
           "matched": true
         }
       },
@@ -129354,7 +129374,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24218",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5599",
-          "fetchedAt": "2026-11-03T14:40:02.635Z"
+          "fetchedAt": "2026-12-05T20:52:06.452Z"
         }
       },
       "community": {
@@ -129499,10 +129519,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:02.635Z",
-          "nextAttemptAt": "2026-12-03T14:40:02.635Z",
+          "checkedAt": "2026-12-05T20:52:06.452Z",
+          "nextAttemptAt": "2027-01-04T20:52:06.452Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:02.635Z",
+          "lastSuccessAt": "2026-12-05T20:52:06.452Z",
           "matched": true
         }
       },
@@ -129574,7 +129594,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25397",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4120",
-          "fetchedAt": "2026-11-03T14:40:03.759Z"
+          "fetchedAt": "2026-12-05T20:52:06.965Z"
         }
       },
       "community": {
@@ -129705,10 +129725,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:03.759Z",
-          "nextAttemptAt": "2026-12-03T14:40:03.759Z",
+          "checkedAt": "2026-12-05T20:52:06.965Z",
+          "nextAttemptAt": "2027-01-04T20:52:06.965Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:03.759Z",
+          "lastSuccessAt": "2026-12-05T20:52:06.965Z",
           "matched": true
         }
       },
@@ -129782,12 +129802,13 @@
         },
         "bangumi": {
           "score": 5.4,
-          "scale": 10,
           "votes": 7,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/255333",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:17.140Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/24249",
+          "fetchedAt": "2026-12-05T20:52:07.602Z"
         },
         "erogamescape": {
           "score": 65,
@@ -129797,7 +129818,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=26224",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/24249",
-          "fetchedAt": "2026-11-03T14:40:04.652Z"
+          "fetchedAt": "2026-12-05T20:52:07.602Z"
         }
       },
       "community": {
@@ -129891,10 +129912,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:04.652Z",
-          "nextAttemptAt": "2026-12-03T14:40:04.652Z",
+          "checkedAt": "2026-12-05T20:52:07.602Z",
+          "nextAttemptAt": "2027-01-04T20:52:07.602Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:04.652Z",
+          "lastSuccessAt": "2026-12-05T20:52:07.602Z",
           "matched": true
         },
         "bangumi": {
@@ -129973,12 +129994,13 @@
         },
         "bangumi": {
           "score": 7.3,
-          "scale": 10,
           "votes": 6,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/309297",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:17.755Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/4180",
+          "fetchedAt": "2026-12-05T20:52:08.133Z"
         },
         "erogamescape": {
           "score": 69,
@@ -129988,7 +130010,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=32549",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4180",
-          "fetchedAt": "2026-11-03T14:40:05.618Z"
+          "fetchedAt": "2026-12-05T20:52:08.133Z"
         }
       },
       "community": {
@@ -130111,10 +130133,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:05.619Z",
-          "nextAttemptAt": "2026-12-03T14:40:05.619Z",
+          "checkedAt": "2026-12-05T20:52:08.133Z",
+          "nextAttemptAt": "2027-01-04T20:52:08.133Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:05.619Z",
+          "lastSuccessAt": "2026-12-05T20:52:08.133Z",
           "matched": true
         },
         "bangumi": {
@@ -130198,12 +130220,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "scale": 10,
           "votes": 21,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/331369",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:18.358Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/450",
+          "fetchedAt": "2026-12-05T20:52:08.620Z"
         },
         "erogamescape": {
           "score": 70,
@@ -130213,7 +130236,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=31013",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/450",
-          "fetchedAt": "2026-11-03T14:40:06.989Z"
+          "fetchedAt": "2026-12-05T20:52:08.620Z"
         }
       },
       "community": {
@@ -130381,10 +130404,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:06.989Z",
-          "nextAttemptAt": "2026-12-03T14:40:06.989Z",
+          "checkedAt": "2026-12-05T20:52:08.620Z",
+          "nextAttemptAt": "2027-01-04T20:52:08.620Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:06.989Z",
+          "lastSuccessAt": "2026-12-05T20:52:08.620Z",
           "matched": true
         },
         "bangumi": {
@@ -130474,12 +130497,13 @@
         },
         "bangumi": {
           "score": 5.4,
-          "scale": 10,
           "votes": 5,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/350233",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:18.966Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/29437",
+          "fetchedAt": "2026-12-05T20:52:09.101Z"
         }
       },
       "community": {
@@ -130598,10 +130622,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:08.093Z",
-          "nextAttemptAt": "2026-12-03T14:40:08.093Z",
+          "checkedAt": "2026-12-05T20:52:09.101Z",
+          "nextAttemptAt": "2027-01-04T20:52:09.101Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:08.093Z",
+          "lastSuccessAt": "2026-12-05T20:52:09.101Z",
           "matched": true
         },
         "bangumi": {
@@ -130682,12 +130706,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "scale": 10,
           "votes": 38,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/415153",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:19.588Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/623",
+          "fetchedAt": "2026-12-05T20:52:09.476Z"
         },
         "erogamescape": {
           "score": 76,
@@ -130697,7 +130722,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=34266",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/623",
-          "fetchedAt": "2026-11-03T14:40:08.438Z"
+          "fetchedAt": "2026-12-05T20:52:09.476Z"
         }
       },
       "community": {
@@ -130821,10 +130846,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:08.438Z",
-          "nextAttemptAt": "2026-12-03T14:40:08.438Z",
+          "checkedAt": "2026-12-05T20:52:09.477Z",
+          "nextAttemptAt": "2027-01-04T20:52:09.477Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:08.438Z",
+          "lastSuccessAt": "2026-12-05T20:52:09.477Z",
           "matched": true
         },
         "bangumi": {
@@ -130914,9 +130939,9 @@
         "source": "https://vndb.org/v46514"
       },
       "originalDescription": "\"Ayame Kirishima, Ayame Kirishima, please send them to the hospital.\"\n\nHoping to boost her subscriber numbers, streamer Nemu Takahashi convinces her high school classmates Haruka Nanami and Maria Hitsugi to test the urban legend “Ayame’s Mercy” live at an abandoned hospital.\n\nIt does not go as planned.\n\nThe three friends unwittingly trigger a curse placed on the hospital decades ago and are transported to another, darker realm, home to the vengeful spirit of Ayame Kirishima and countless other horrors. While their classmates back home search for them, Haruka, Maria, and Nemu’s only hope for survival is to evade the malicious spirits haunting Amare Est Vivere Hospital and dispel Ayame’s curse once and for all.",
-      "description": "名为「轮椅上的彩芽小姐」的咒语流传在街头巷尾。\r\n主人公·七海遥与主播·高梨寝夢、精通超自然的棺まりあ\r\n一起踏入了废弃医院，\r\n在直播的同时举行了「轮椅上的彩芽小姐」之咒语。\r\n随之而来的是，在直播中断的同时，遥等人也一并消失了。\r\n\r\n而观看直播的同班同学也随之来到医院，\r\n举行了与遥她们所实施的「轮椅上的彩芽小姐」相同的咒语，随后所有人都失去了意识。\r\n恢复意识后，已身陷于另一家跟原医院似是而非、遭到了诅咒的废弃医院。\r\n\r\n彷徨的非人之物四处游荡，令人毛骨悚然的疯狂与怨念笼罩在医院之上，\r\n她们能逃出去吗？\r\n而「轮椅上的彩芽小姐」的咒语的真相是——。",
+      "description": "名为「轮椅上的彩芽小姐」的咒语流传在街头巷尾。\n主人公·七海遥与主播·高梨寝梦、精通超自然的棺 玛丽亚(棺 まりあ)\n一起踏入了废弃医院，\n在直播的同时举行了「轮椅上的彩芽小姐」之咒语。\n随之而来的是，在直播中断的同时，遥等人也一并消失了。\n\n而观看直播的同班同学也随之来到医院，\n举行了与遥她们所实施的「轮椅上的彩芽小姐」相同的咒语，随后所有人都失去了意识。\n恢复意识后，已身陷于另一家跟原医院似是而非、遭到了诅咒的废弃医院。\n\n彷徨的非人之物四处游荡，令人毛骨悚然的疯狂与怨念笼罩在医院之上，\n她们能逃出去吗？\n而「轮椅上的彩芽小姐」的咒语的真相是——。",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/422111",
+      "descriptionSource": "https://www.kungal.com/galgame/43892",
       "staff": [
         {
           "id": "s2313",
@@ -130948,10 +130973,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:09.562Z",
-          "nextAttemptAt": "2026-12-03T14:40:09.562Z",
+          "checkedAt": "2026-12-05T20:52:10.037Z",
+          "nextAttemptAt": "2027-01-04T20:52:10.037Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:09.562Z",
+          "lastSuccessAt": "2026-12-05T20:52:10.037Z",
           "matched": true
         },
         "bangumi": {
@@ -130987,8 +131012,8 @@
         "尸体派对Ⅱ DD",
         "尸体派对2 黑暗扭曲"
       ],
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false
+      "descriptionSourceName": "Bangumi（KUN 资料镜像）",
+      "descriptionMachine": true
     },
     "v49686": {
       "id": "v49686",
@@ -131026,12 +131051,13 @@
         },
         "bangumi": {
           "score": 5.9,
-          "scale": 10,
           "votes": 20,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/482793",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:20.798Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/46651",
+          "fetchedAt": "2026-12-05T20:52:10.515Z"
         },
         "erogamescape": {
           "score": 75,
@@ -131041,7 +131067,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=36107",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/46651",
-          "fetchedAt": "2026-11-03T14:40:10.757Z"
+          "fetchedAt": "2026-12-05T20:52:10.515Z"
         }
       },
       "community": {
@@ -131163,10 +131189,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:10.757Z",
-          "nextAttemptAt": "2026-12-03T14:40:10.757Z",
+          "checkedAt": "2026-12-05T20:52:10.515Z",
+          "nextAttemptAt": "2027-01-04T20:52:10.515Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:10.757Z",
+          "lastSuccessAt": "2026-12-05T20:52:10.515Z",
           "matched": true
         },
         "bangumi": {
@@ -131265,10 +131291,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:12.133Z",
-          "nextAttemptAt": "2026-12-03T14:40:12.133Z",
+          "checkedAt": "2026-12-05T20:52:11.046Z",
+          "nextAttemptAt": "2027-01-04T20:52:11.046Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:12.133Z",
+          "lastSuccessAt": "2026-12-05T20:52:11.046Z",
           "matched": true
         }
       },
@@ -131337,12 +131363,13 @@
         },
         "bangumi": {
           "score": 5,
-          "scale": 10,
           "votes": 2,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/503480",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:21.412Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/48425",
+          "fetchedAt": "2026-12-05T20:52:11.640Z"
         }
       },
       "community": {
@@ -131491,10 +131518,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:13.038Z",
-          "nextAttemptAt": "2026-12-03T14:40:13.038Z",
+          "checkedAt": "2026-12-05T20:52:11.640Z",
+          "nextAttemptAt": "2027-01-04T20:52:11.640Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:13.038Z",
+          "lastSuccessAt": "2026-12-05T20:52:11.640Z",
           "matched": true
         },
         "bangumi": {
@@ -131564,12 +131591,13 @@
       "ratings": {
         "bangumi": {
           "score": 3.5,
-          "scale": 10,
           "votes": 2,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/637117",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:22.336Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/58933",
+          "fetchedAt": "2026-12-05T20:52:12.005Z"
         },
         "erogamescape": {
           "score": 70,
@@ -131579,7 +131607,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=40453",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/58933",
-          "fetchedAt": "2026-11-03T14:40:14.073Z"
+          "fetchedAt": "2026-12-05T20:52:12.005Z"
         }
       },
       "community": {
@@ -131715,10 +131743,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:14.073Z",
-          "nextAttemptAt": "2026-12-03T14:40:14.073Z",
+          "checkedAt": "2026-12-05T20:52:12.005Z",
+          "nextAttemptAt": "2027-01-04T20:52:12.005Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:14.073Z",
+          "lastSuccessAt": "2026-12-05T20:52:12.005Z",
           "matched": true
         },
         "bangumi": {
@@ -131787,7 +131815,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=38624",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/58934",
-          "fetchedAt": "2026-11-03T14:40:15.065Z"
+          "fetchedAt": "2026-12-05T20:52:12.853Z"
         }
       },
       "community": {
@@ -131886,10 +131914,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:15.065Z",
-          "nextAttemptAt": "2026-12-03T14:40:15.065Z",
+          "checkedAt": "2026-12-05T20:52:12.853Z",
+          "nextAttemptAt": "2027-01-04T20:52:12.853Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:15.065Z",
+          "lastSuccessAt": "2026-12-05T20:52:12.853Z",
           "matched": true
         },
         "bangumi": {
@@ -131949,6 +131977,10 @@
         "kungal": {
           "id": "229125",
           "url": "https://www.kungal.com/galgame/229125"
+        },
+        "bangumi": {
+          "id": 549223,
+          "url": "https://bgm.tv/subject/549223"
         }
       },
       "cover": {
@@ -131961,9 +131993,9 @@
         "source": "https://vndb.org/v68106"
       },
       "originalDescription": "",
-      "description": "",
-      "descriptionLanguage": "原文",
-      "descriptionSource": "https://vndb.org/v68106",
+      "description": "那个「怪谈」，\n有着不为人知的后续。\n\n某位超自然杂志编辑收到了一篇怪谈\n《红屋顶的房子》\n所记载的，看似不过是描绘了孩子们寻常试胆之行的普通故事。\n直到一名少女出现在那里。\n\n「我，是那则故事中登场的人物之一」\n\n从被认为是虚构的故事中溢出的「当事人」。\n而随着调查的深入，事件与恐怖接踵而至。\n怪谈究竟是真是假？\n当交错的多重视点合而为一之时，散播灾祸的怪谈之谜将被解开……！",
+      "descriptionLanguage": "中文",
+      "descriptionSource": "https://www.kungal.com/galgame/229125",
       "staff": [
         {
           "id": "s6155",
@@ -132004,10 +132036,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:15.889Z",
-          "nextAttemptAt": "2026-12-03T14:40:15.889Z",
+          "checkedAt": "2026-12-05T20:52:13.238Z",
+          "nextAttemptAt": "2027-01-04T20:52:13.238Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:15.889Z",
+          "lastSuccessAt": "2026-12-05T20:52:13.238Z",
           "matched": true
         }
       },
@@ -132028,7 +132060,9 @@
         "覗怪",
         "Shikai",
         "Seeker Eye"
-      ]
+      ],
+      "descriptionSourceName": "Bangumi（KUN 资料镜像）",
+      "descriptionMachine": true
     },
     "v799": {
       "id": "v799",
@@ -132076,12 +132110,13 @@
         },
         "bangumi": {
           "score": 7.3,
-          "scale": 10,
           "votes": 178,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/971",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:23.557Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/9745",
+          "fetchedAt": "2026-12-05T20:52:13.893Z"
         },
         "erogamescape": {
           "score": 74,
@@ -132091,7 +132126,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=5059",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9745",
-          "fetchedAt": "2026-11-03T14:40:17.221Z"
+          "fetchedAt": "2026-12-05T20:52:13.893Z"
         }
       },
       "community": {
@@ -132216,10 +132251,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:17.221Z",
-          "nextAttemptAt": "2026-12-03T14:40:17.221Z",
+          "checkedAt": "2026-12-05T20:52:13.893Z",
+          "nextAttemptAt": "2027-01-04T20:52:13.893Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:17.221Z",
+          "lastSuccessAt": "2026-12-05T20:52:13.893Z",
           "matched": true
         },
         "bangumi": {
@@ -132289,12 +132324,13 @@
       "ratings": {
         "bangumi": {
           "score": 7.6,
-          "scale": 10,
           "votes": 34,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/102425",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:24.164Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/11171",
+          "fetchedAt": "2026-12-05T20:52:14.243Z"
         },
         "erogamescape": {
           "score": 58,
@@ -132304,7 +132340,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=8378",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/11171",
-          "fetchedAt": "2026-11-03T14:40:18.072Z"
+          "fetchedAt": "2026-12-05T20:52:14.243Z"
         }
       },
       "community": {
@@ -132327,9 +132363,9 @@
         "source": "https://vndb.org/v3662"
       },
       "originalDescription": "This love simulation title features three female main characters: Marine, Aqua and Aoi. You select one of these girls and play as her through a seven month training period as you work to become the \"Star Maiden.\" During weekdays, you attend classes, building up your character's parameters. When the weekend comes around, you're off on the town, hunting for men. The game features lots of interactive conversation sequences as you choose to fall in love with a guy, make friends with a girl or work towards your stardom.",
-      "description": "本作背景设定在为大海所环绕的神秘之岛“亚罗兰迪雅”，是传说中神最初降临之地。如玩家要从居住在边境的开朗少女、漂流来到此地的冷漠少女以及来自异世界的正气少女之中选择一位，安排她与游戏中众多男性角色上课，学习气质、武术、魔法、魅力等课程。不一样的老师、不一样的能力都会触发不同的事件，导向不同的结局。\r\n《梦幻奇缘 2》和时下大多数恋爱游戏最大的不同点，在于游戏中提供了三位出身背景、个性完全不同的女主角，让玩家可以自由选择。由于个性的差异，与男主角之间的恋情互动自然会有不同，扮演不同的女主角可以看到男主角们不同的一面，也构成吸引玩家一玩再玩的动力。\r\n游戏故事背景架构在剑与魔法的世界，为了将女主角培养成传说中的“星之少女”，玩家必须安排女主角与游戏中的众男性角色上课学习，每位角色可以教授的课程不同，有剑术、魔法、气质、魅力等。与同一个角色上课久了，衍生出感情的机率必然会比其他人高，也更容易触发相关的事件。\r\n不过，世事无绝对，也许同一种课程上久了，女主角对课程产生的兴趣会远远超过授课老师……依据养成的结果与剧情的发展，3 位主角各有15个迥然不同的结局，要成为拯救世人的星之少女，还是与心爱的角色携手共度此生，答案就在玩家的心中。\r\n第2作的基本构架与第1作相似，一开始从三个女主角中选取一个进行游戏，然后在7个月之内（第1作是1年）安排主角每周的行程，提高主角的属性，从而向不同的结局迈进。在具体的某些细节上，第2作比第1作有了很大的改进。",
+      "description": "这款恋爱模拟游戏以三位女性主角为特色：玛琳·史都华特、水璃和日野平葵。你可以选择其中一位女孩，以她的视角度过七个月的训练期，努力成为“星之少女”。在工作日，你要去上课，提升角色的各项参数。到了周末，你就可以上街去寻找男人。游戏包含大量互动对话场景，你可以选择与男生坠入爱河，与女生交朋友，或是为了成为明星而努力。",
       "descriptionLanguage": "中文",
-      "descriptionSource": "https://bgm.tv/subject/102425",
+      "descriptionSource": "https://www.kungal.com/galgame/11171",
       "staff": [
         {
           "id": "s8838",
@@ -132392,10 +132428,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:18.072Z",
-          "nextAttemptAt": "2026-12-03T14:40:18.072Z",
+          "checkedAt": "2026-12-05T20:52:14.244Z",
+          "nextAttemptAt": "2027-01-04T20:52:14.244Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:18.072Z",
+          "lastSuccessAt": "2026-12-05T20:52:14.244Z",
           "matched": true
         },
         "bangumi": {
@@ -132430,8 +132466,8 @@
         "梦幻奇缘2",
         "梦奇2"
       ],
-      "descriptionSourceName": "Bangumi",
-      "descriptionMachine": false
+      "descriptionSourceName": "KUN 社区",
+      "descriptionMachine": true
     },
     "v18405": {
       "id": "v18405",
@@ -132466,7 +132502,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=12162",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/21200",
-          "fetchedAt": "2026-11-03T14:40:18.937Z"
+          "fetchedAt": "2026-12-05T20:52:14.725Z"
         }
       },
       "community": {
@@ -132534,10 +132570,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:18.937Z",
-          "nextAttemptAt": "2026-12-03T14:40:18.937Z",
+          "checkedAt": "2026-12-05T20:52:14.725Z",
+          "nextAttemptAt": "2027-01-04T20:52:14.725Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:18.937Z",
+          "lastSuccessAt": "2026-12-05T20:52:14.725Z",
           "matched": true
         }
       },
@@ -132705,13 +132741,13 @@
         },
         "bangumi": {
           "score": 6,
-          "votes": 357,
+          "votes": 358,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/225563",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/76",
-          "fetchedAt": "2026-11-02T07:47:32.112Z"
+          "fetchedAt": "2026-12-05T20:52:15.514Z"
         },
         "erogamescape": {
           "score": 68,
@@ -132721,7 +132757,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25852",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/76",
-          "fetchedAt": "2026-11-02T07:47:32.112Z"
+          "fetchedAt": "2026-12-05T20:52:15.514Z"
         }
       },
       "community": {
@@ -132761,10 +132797,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-02T03:15:28.304Z",
-          "nextAttemptAt": "2026-12-02T03:15:28.304Z",
+          "checkedAt": "2026-12-05T20:52:15.514Z",
+          "nextAttemptAt": "2027-01-04T20:52:15.514Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-02T03:15:28.304Z",
+          "lastSuccessAt": "2026-12-05T20:52:15.514Z",
           "matched": true
         },
         "bangumi": {
@@ -132856,13 +132892,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "votes": 235,
+          "votes": 236,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/7417",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3100",
-          "fetchedAt": "2026-11-03T14:40:20.242Z"
+          "fetchedAt": "2026-12-05T20:52:15.884Z"
         },
         "erogamescape": {
           "score": 78,
@@ -132872,7 +132908,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=6376",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3100",
-          "fetchedAt": "2026-11-03T14:40:20.242Z"
+          "fetchedAt": "2026-12-05T20:52:15.884Z"
         }
       },
       "community": {
@@ -133033,10 +133069,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:20.242Z",
-          "nextAttemptAt": "2026-12-03T14:40:20.242Z",
+          "checkedAt": "2026-12-05T20:52:15.884Z",
+          "nextAttemptAt": "2027-01-04T20:52:15.884Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:20.242Z",
+          "lastSuccessAt": "2026-12-05T20:52:15.884Z",
           "matched": true
         },
         "bangumi": {
@@ -133109,12 +133145,13 @@
         },
         "bangumi": {
           "score": 6.9,
-          "scale": 10,
           "votes": 66,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/1332",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:25.889Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/6516",
+          "fetchedAt": "2026-12-05T20:52:16.227Z"
         },
         "erogamescape": {
           "score": 65,
@@ -133124,7 +133161,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=8248",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6516",
-          "fetchedAt": "2026-11-03T14:40:21.101Z"
+          "fetchedAt": "2026-12-05T20:52:16.227Z"
         }
       },
       "community": {
@@ -133240,10 +133277,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:21.101Z",
-          "nextAttemptAt": "2026-12-03T14:40:21.101Z",
+          "checkedAt": "2026-12-05T20:52:16.227Z",
+          "nextAttemptAt": "2027-01-04T20:52:16.227Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:21.101Z",
+          "lastSuccessAt": "2026-12-05T20:52:16.227Z",
           "matched": true
         },
         "bangumi": {
@@ -133319,7 +133356,7 @@
           "url": "https://bgm.tv/subject/317976",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9678",
-          "fetchedAt": "2026-11-03T14:40:22.076Z"
+          "fetchedAt": "2026-12-05T20:52:16.721Z"
         },
         "erogamescape": {
           "score": 65,
@@ -133329,7 +133366,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7775",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9678",
-          "fetchedAt": "2026-11-03T14:40:22.076Z"
+          "fetchedAt": "2026-12-05T20:52:16.721Z"
         }
       },
       "community": {
@@ -133474,10 +133511,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:22.076Z",
-          "nextAttemptAt": "2026-12-03T14:40:22.076Z",
+          "checkedAt": "2026-12-05T20:52:16.721Z",
+          "nextAttemptAt": "2027-01-04T20:52:16.721Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:22.076Z",
+          "lastSuccessAt": "2026-12-05T20:52:16.721Z",
           "matched": true
         },
         "bangumi": {
@@ -133550,13 +133587,27 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=11025",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7737",
-          "fetchedAt": "2026-11-03T14:40:23.100Z"
+          "fetchedAt": "2026-12-05T20:52:17.351Z"
+        },
+        "bangumi": {
+          "score": 5,
+          "votes": 1,
+          "scale": 10,
+          "metric": "站点评分",
+          "url": "https://bgm.tv/subject/317983",
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/7737",
+          "fetchedAt": "2026-12-05T20:52:17.351Z"
         }
       },
       "community": {
         "kungal": {
           "id": "7737",
           "url": "https://www.kungal.com/galgame/7737"
+        },
+        "bangumi": {
+          "id": 317983,
+          "url": "https://bgm.tv/subject/317983"
         }
       },
       "cover": {
@@ -133569,7 +133620,7 @@
         "source": "https://vndb.org/v1031"
       },
       "originalDescription": "Yuji works for a talent agency. One day, he takes in charge of a new project called the \"Idol Revolution\". His mission is to train five rookie idols, Misaki, Sayaka, Kana, Momoka, and Ayano. Surrounded by five unique idols, he works hard every day. As he himself grows up as a project leader, the idols gradually fall in love with him....",
-      "description": "奈奈（なな）是你的青梅竹马，也是你的同班同学。\n有一天，你去她家玩了。\n奈奈的家人都出门了，只有你和奈奈两个人独处。\n这就是那1天的故事。\n\n“过家家”\n用整个家来玩过家家。\n你会选哪一个？\n\n“散步”\n两人一起出门去附近的公园。\n这是一款在Windows上运行的、带有少量分支的文字冒险游戏。",
+      "description": "奈奈（なな）是你的青梅竹马，也是你的同班同学。\n有一天，你去她家玩了。\n奈奈的家人都出门了，只有你和奈奈两个人独处。\n这就是那1天的故事。\n\n“过家家”\n用整个家来玩过家家。\n“吃饭”“洗澡”还有“睡觉”\n你会选哪一个？\n\n“玩医生游戏”\n你来当医生，请给奈奈做检查。\n听诊、触诊、舌诊(?)，还有打针。\n奈奈任你摆布。\n\n“散步”\n两人一起出门去附近的公园。\n欢蹦乱跳的奈奈竟然没有穿内裤。\n请尽情欣赏毫无防备的奈奈吧。\n\n这是一款在Windows上运行的、带有少量分支的文字冒险游戏。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/7737",
       "staff": [
@@ -133671,10 +133722,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:23.101Z",
-          "nextAttemptAt": "2026-12-03T14:40:23.101Z",
+          "checkedAt": "2026-12-05T20:52:17.351Z",
+          "nextAttemptAt": "2027-01-04T20:52:17.351Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:23.101Z",
+          "lastSuccessAt": "2026-12-05T20:52:17.351Z",
           "matched": true
         }
       },
@@ -133737,13 +133788,13 @@
         },
         "bangumi": {
           "score": 6.9,
-          "votes": 612,
+          "votes": 616,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/1499",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1758",
-          "fetchedAt": "2026-11-03T14:40:24.250Z"
+          "fetchedAt": "2026-12-05T20:52:17.914Z"
         },
         "erogamescape": {
           "score": 77,
@@ -133753,7 +133804,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=11196",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1758",
-          "fetchedAt": "2026-11-03T14:40:24.250Z"
+          "fetchedAt": "2026-12-05T20:52:17.914Z"
         }
       },
       "community": {
@@ -133906,10 +133957,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:24.250Z",
-          "nextAttemptAt": "2026-12-03T14:40:24.250Z",
+          "checkedAt": "2026-12-05T20:52:17.914Z",
+          "nextAttemptAt": "2027-01-04T20:52:17.914Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:24.250Z",
+          "lastSuccessAt": "2026-12-05T20:52:17.914Z",
           "matched": true
         },
         "bangumi": {
@@ -133981,7 +134032,7 @@
           "url": "https://bgm.tv/subject/317981",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8875",
-          "fetchedAt": "2026-11-03T14:40:25.163Z"
+          "fetchedAt": "2026-12-05T20:52:18.279Z"
         },
         "erogamescape": {
           "score": 65,
@@ -133991,7 +134042,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=9322",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8875",
-          "fetchedAt": "2026-11-03T14:40:25.163Z"
+          "fetchedAt": "2026-12-05T20:52:18.279Z"
         }
       },
       "community": {
@@ -134136,10 +134187,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:25.163Z",
-          "nextAttemptAt": "2026-12-03T14:40:25.163Z",
+          "checkedAt": "2026-12-05T20:52:18.279Z",
+          "nextAttemptAt": "2027-01-04T20:52:18.279Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:25.163Z",
+          "lastSuccessAt": "2026-12-05T20:52:18.279Z",
           "matched": true
         },
         "bangumi": {
@@ -134214,7 +134265,7 @@
           "url": "https://bgm.tv/subject/16348",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6263",
-          "fetchedAt": "2026-11-03T14:40:26.123Z"
+          "fetchedAt": "2026-12-05T20:52:18.775Z"
         },
         "erogamescape": {
           "score": 65,
@@ -134224,7 +134275,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=12729",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6263",
-          "fetchedAt": "2026-11-03T14:40:26.123Z"
+          "fetchedAt": "2026-12-05T20:52:18.775Z"
         }
       },
       "community": {
@@ -134363,10 +134414,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:26.123Z",
-          "nextAttemptAt": "2026-12-03T14:40:26.123Z",
+          "checkedAt": "2026-12-05T20:52:18.775Z",
+          "nextAttemptAt": "2027-01-04T20:52:18.775Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:26.123Z",
+          "lastSuccessAt": "2026-12-05T20:52:18.775Z",
           "matched": true
         },
         "bangumi": {
@@ -134442,13 +134493,13 @@
         },
         "bangumi": {
           "score": 7.4,
-          "votes": 384,
+          "votes": 385,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/7190",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4284",
-          "fetchedAt": "2026-11-03T14:40:27.245Z"
+          "fetchedAt": "2026-12-05T20:52:19.406Z"
         },
         "erogamescape": {
           "score": 80,
@@ -134458,7 +134509,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=13474",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4284",
-          "fetchedAt": "2026-11-03T14:40:27.245Z"
+          "fetchedAt": "2026-12-05T20:52:19.406Z"
         }
       },
       "community": {
@@ -134601,10 +134652,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:27.245Z",
-          "nextAttemptAt": "2026-12-03T14:40:27.245Z",
+          "checkedAt": "2026-12-05T20:52:19.406Z",
+          "nextAttemptAt": "2027-01-04T20:52:19.406Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:27.245Z",
+          "lastSuccessAt": "2026-12-05T20:52:19.406Z",
           "matched": true
         },
         "bangumi": {
@@ -134687,7 +134738,7 @@
           "url": "https://bgm.tv/subject/14386",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4465",
-          "fetchedAt": "2026-11-03T14:40:28.109Z"
+          "fetchedAt": "2026-12-05T20:52:19.778Z"
         },
         "erogamescape": {
           "score": 70,
@@ -134697,7 +134748,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=13673",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4465",
-          "fetchedAt": "2026-11-03T14:40:28.109Z"
+          "fetchedAt": "2026-12-05T20:52:19.778Z"
         }
       },
       "community": {
@@ -134793,10 +134844,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T14:40:28.109Z",
-          "nextAttemptAt": "2026-12-03T14:40:28.109Z",
+          "checkedAt": "2026-12-05T20:52:19.778Z",
+          "nextAttemptAt": "2027-01-04T20:52:19.778Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T14:40:28.109Z",
+          "lastSuccessAt": "2026-12-05T20:52:19.778Z",
           "matched": true
         },
         "bangumi": {
@@ -134866,14 +134917,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 6.5,
-          "votes": 4,
+          "score": 6.4,
+          "votes": 5,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/143843",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7596",
-          "fetchedAt": "2026-11-03T23:39:09.451Z"
+          "fetchedAt": "2026-12-05T20:52:20.410Z"
         },
         "erogamescape": {
           "score": 70,
@@ -134883,7 +134934,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=13383",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7596",
-          "fetchedAt": "2026-11-03T23:39:09.451Z"
+          "fetchedAt": "2026-12-05T20:52:20.410Z"
         }
       },
       "community": {
@@ -135016,10 +135067,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:09.452Z",
-          "nextAttemptAt": "2026-12-03T23:39:09.452Z",
+          "checkedAt": "2026-12-05T20:52:20.410Z",
+          "nextAttemptAt": "2027-01-04T20:52:20.410Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:09.452Z",
+          "lastSuccessAt": "2026-12-05T20:52:20.410Z",
           "matched": true
         },
         "bangumi": {
@@ -135096,7 +135147,7 @@
           "url": "https://bgm.tv/subject/14307",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4586",
-          "fetchedAt": "2026-11-03T23:39:10.464Z"
+          "fetchedAt": "2026-12-05T20:52:20.937Z"
         },
         "erogamescape": {
           "score": 70,
@@ -135106,7 +135157,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=13201",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4586",
-          "fetchedAt": "2026-11-03T23:39:10.464Z"
+          "fetchedAt": "2026-12-05T20:52:20.937Z"
         }
       },
       "community": {
@@ -135242,10 +135293,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:10.464Z",
-          "nextAttemptAt": "2026-12-03T23:39:10.464Z",
+          "checkedAt": "2026-12-05T20:52:20.937Z",
+          "nextAttemptAt": "2027-01-04T20:52:20.937Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:10.464Z",
+          "lastSuccessAt": "2026-12-05T20:52:20.937Z",
           "matched": true
         },
         "bangumi": {
@@ -135316,12 +135367,13 @@
         },
         "bangumi": {
           "score": 3.6,
-          "scale": 10,
           "votes": 54,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/20887",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:31.754Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/12223",
+          "fetchedAt": "2026-12-05T20:52:21.325Z"
         },
         "erogamescape": {
           "score": 38,
@@ -135331,7 +135383,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14556",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/12223",
-          "fetchedAt": "2026-11-03T23:39:11.323Z"
+          "fetchedAt": "2026-12-05T20:52:21.325Z"
         }
       },
       "community": {
@@ -135430,10 +135482,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:11.323Z",
-          "nextAttemptAt": "2026-12-03T23:39:11.323Z",
+          "checkedAt": "2026-12-05T20:52:21.325Z",
+          "nextAttemptAt": "2027-01-04T20:52:21.325Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:11.323Z",
+          "lastSuccessAt": "2026-12-05T20:52:21.325Z",
           "matched": true
         },
         "bangumi": {
@@ -135505,14 +135557,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 7,
-          "votes": 233,
+          "score": 6.9,
+          "votes": 234,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/12578",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1757",
-          "fetchedAt": "2026-11-03T23:39:12.679Z"
+          "fetchedAt": "2026-12-05T20:52:21.919Z"
         },
         "erogamescape": {
           "score": 76,
@@ -135522,7 +135574,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=14670",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1757",
-          "fetchedAt": "2026-11-03T23:39:12.679Z"
+          "fetchedAt": "2026-12-05T20:52:21.919Z"
         }
       },
       "community": {
@@ -135656,10 +135708,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:12.679Z",
-          "nextAttemptAt": "2026-12-03T23:39:12.679Z",
+          "checkedAt": "2026-12-05T20:52:21.919Z",
+          "nextAttemptAt": "2027-01-04T20:52:21.919Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:12.679Z",
+          "lastSuccessAt": "2026-12-05T20:52:21.919Z",
           "matched": true
         },
         "bangumi": {
@@ -135730,13 +135782,27 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=15517",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4587",
-          "fetchedAt": "2026-11-03T23:39:13.525Z"
+          "fetchedAt": "2026-12-05T20:52:22.284Z"
+        },
+        "bangumi": {
+          "score": 6.5,
+          "votes": 12,
+          "scale": 10,
+          "metric": "站点评分",
+          "url": "https://bgm.tv/subject/20766",
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/4587",
+          "fetchedAt": "2026-12-05T20:52:22.284Z"
         }
       },
       "community": {
         "kungal": {
           "id": "4587",
           "url": "https://www.kungal.com/galgame/4587"
+        },
+        "bangumi": {
+          "id": 20766,
+          "url": "https://bgm.tv/subject/20766"
         }
       },
       "cover": {
@@ -135844,10 +135910,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:13.525Z",
-          "nextAttemptAt": "2026-12-03T23:39:13.525Z",
+          "checkedAt": "2026-12-05T20:52:22.284Z",
+          "nextAttemptAt": "2027-01-04T20:52:22.284Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:13.525Z",
+          "lastSuccessAt": "2026-12-05T20:52:22.284Z",
           "matched": true
         }
       },
@@ -135914,7 +135980,7 @@
           "url": "https://bgm.tv/subject/24757",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2014",
-          "fetchedAt": "2026-11-03T23:39:14.544Z"
+          "fetchedAt": "2026-12-05T20:52:22.781Z"
         },
         "erogamescape": {
           "score": 60,
@@ -135924,7 +135990,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16175",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2014",
-          "fetchedAt": "2026-11-03T23:39:14.544Z"
+          "fetchedAt": "2026-12-05T20:52:22.781Z"
         }
       },
       "community": {
@@ -136036,10 +136102,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:14.544Z",
-          "nextAttemptAt": "2026-12-03T23:39:14.544Z",
+          "checkedAt": "2026-12-05T20:52:22.781Z",
+          "nextAttemptAt": "2027-01-04T20:52:22.781Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:14.544Z",
+          "lastSuccessAt": "2026-12-05T20:52:22.781Z",
           "matched": true
         },
         "bangumi": {
@@ -136127,7 +136193,7 @@
           "url": "https://bgm.tv/subject/27587",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5182",
-          "fetchedAt": "2026-11-03T23:39:15.703Z"
+          "fetchedAt": "2026-12-05T20:52:23.425Z"
         },
         "erogamescape": {
           "score": 61,
@@ -136137,7 +136203,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16176",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5182",
-          "fetchedAt": "2026-11-03T23:39:15.703Z"
+          "fetchedAt": "2026-12-05T20:52:23.425Z"
         }
       },
       "community": {
@@ -136266,10 +136332,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:15.703Z",
-          "nextAttemptAt": "2026-12-03T23:39:15.703Z",
+          "checkedAt": "2026-12-05T20:52:23.425Z",
+          "nextAttemptAt": "2027-01-04T20:52:23.425Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:15.703Z",
+          "lastSuccessAt": "2026-12-05T20:52:23.425Z",
           "matched": true
         },
         "bangumi": {
@@ -136348,13 +136414,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "votes": 1585,
+          "votes": 1604,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/41155",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3380",
-          "fetchedAt": "2026-11-03T23:39:16.760Z"
+          "fetchedAt": "2026-12-05T20:52:23.918Z"
         },
         "erogamescape": {
           "score": 77,
@@ -136364,7 +136430,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=16921",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3380",
-          "fetchedAt": "2026-11-03T23:39:16.760Z"
+          "fetchedAt": "2026-12-05T20:52:23.918Z"
         }
       },
       "community": {
@@ -136521,10 +136587,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:16.760Z",
-          "nextAttemptAt": "2026-12-03T23:39:16.760Z",
+          "checkedAt": "2026-12-05T20:52:23.918Z",
+          "nextAttemptAt": "2027-01-04T20:52:23.918Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:16.760Z",
+          "lastSuccessAt": "2026-12-05T20:52:23.918Z",
           "matched": true
         },
         "bangumi": {
@@ -136598,14 +136664,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 6.1,
-          "votes": 65,
+          "score": 6.2,
+          "votes": 69,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/43289",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2386",
-          "fetchedAt": "2026-11-03T23:39:17.605Z"
+          "fetchedAt": "2026-12-05T20:52:24.321Z"
         },
         "erogamescape": {
           "score": 70,
@@ -136615,7 +136681,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17305",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2386",
-          "fetchedAt": "2026-11-03T23:39:17.605Z"
+          "fetchedAt": "2026-12-05T20:52:24.321Z"
         }
       },
       "community": {
@@ -136746,10 +136812,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:17.605Z",
-          "nextAttemptAt": "2026-12-03T23:39:17.605Z",
+          "checkedAt": "2026-12-05T20:52:24.321Z",
+          "nextAttemptAt": "2027-01-04T20:52:24.321Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:17.605Z",
+          "lastSuccessAt": "2026-12-05T20:52:24.321Z",
           "matched": true
         },
         "bangumi": {
@@ -136825,13 +136891,13 @@
         },
         "bangumi": {
           "score": 7.8,
-          "votes": 1496,
+          "votes": 1509,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/49533",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3381",
-          "fetchedAt": "2026-11-03T23:39:18.765Z"
+          "fetchedAt": "2026-12-05T20:52:24.910Z"
         },
         "erogamescape": {
           "score": 83,
@@ -136841,7 +136907,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17573",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3381",
-          "fetchedAt": "2026-11-03T23:39:18.765Z"
+          "fetchedAt": "2026-12-05T20:52:24.910Z"
         }
       },
       "community": {
@@ -136864,7 +136930,7 @@
         "source": "https://vndb.org/v11093"
       },
       "originalDescription": "Michiru and Ushio continue to spend their days solving problems at Tenbinruri Academy as part of the special investigation office, otherwise known as ‘Tokusa’. One day, a foreign girl named Adelheid came to seek their help in looking for her grandmother’s memento. Along the way, will they find out more about the link between the day and night worlds?",
-      "description": "学园隐藏的秘密，黄昏时分交错的两个世界。\n……你们没有感到疑问吗？他们从哪里来，又要回到哪里去\n夜与昼的界线终有一天——会交汇吗。\n\n位于深山的全寄宿制学园“天秤瑠璃学园”。\n矗立着巨大时钟塔的那个地方，并非只是一座普通的学园——。\n主人公·满琉作为转校生来到这所学园后，背负起了“特殊事案调查分室”通称“特查”的职责。\n满琉与特查的同伴忧绪等人一起，度过着解决这所不可思议的学园中发生的各种麻烦的日常。\n\n就在这样的某一天，学园里出现了一位意料之外的访客。\n为了寻找祖母的纪念品，远从异国而来的少女·阿德尔海特。\n这位不好对付的客人，被推给了特查的众人。\n“是呢。就让我见识一下你们的本事吧”\n在围绕阿德尔海特寻找失物的日子里，此前理所当然流逝着的所有时间开始转动。\n那就是——学园隐藏的秘密，黄昏时分交错的两个世界。\n\n他们究竟是从哪里来的？又要回到哪里去？\n而夜与昼的界线终有一天——会交汇吗？\n面对全新的谜团与秘密，主人公们的奔波再次开始！",
+      "description": "学园怀抱着秘密，黄昏时分交错的两个世界。\n……你们就没有疑问吗？他们从何处而来，又归往何处而去\n夜与昼的界线终有一天——能够交汇吗。\n\n坐落于深山之中的全寄宿制学园「天秤瑠璃学园」。\n矗立着巨大钟塔的那个地方，并非只是一座普通的学园——。\n主人公·满琉作为转校生来到这所学园之后，背负起了「特殊案件调查分室」通称\"特查\"的职责。\n与特查的同伴忧绪等人一起，过着解决这所学园中发生的种种麻烦的日常。\n\n就在这样的某一天，学园来了一位意料之外的访客。\n为了寻找祖母的回忆之物，远从异国而来的少女·爱蒂尔海特(アーデルハイト)。\n这位不好应付的客人，被推到了特查众人身上。\n「是啊。就让我看看你们的本事吧」\n在围绕爱蒂尔海特寻找之物度过的日子里，此前理所当然流逝的一切时间开始转动。\n那便是——学园怀抱着秘密，黄昏时分交错的两个世界。\n\n他们究竟从何处而来？又归往何处而去？\n而夜与昼的界线终有一天——能够交汇吗。\n面对崭新的谜团与秘密，主人公们的奔走再次开始！",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/3381",
       "staff": [
@@ -136989,10 +137055,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:18.765Z",
-          "nextAttemptAt": "2026-12-03T23:39:18.765Z",
+          "checkedAt": "2026-12-05T20:52:24.910Z",
+          "nextAttemptAt": "2027-01-04T20:52:24.910Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:18.765Z",
+          "lastSuccessAt": "2026-12-05T20:52:24.910Z",
           "matched": true
         },
         "bangumi": {
@@ -137077,7 +137143,7 @@
           "url": "https://bgm.tv/subject/52815",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2241",
-          "fetchedAt": "2026-11-03T23:39:19.789Z"
+          "fetchedAt": "2026-12-05T20:52:25.427Z"
         },
         "erogamescape": {
           "score": 70,
@@ -137087,7 +137153,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17835",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2241",
-          "fetchedAt": "2026-11-03T23:39:19.789Z"
+          "fetchedAt": "2026-12-05T20:52:25.427Z"
         }
       },
       "community": {
@@ -137224,10 +137290,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:19.789Z",
-          "nextAttemptAt": "2026-12-03T23:39:19.789Z",
+          "checkedAt": "2026-12-05T20:52:25.427Z",
+          "nextAttemptAt": "2027-01-04T20:52:25.427Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:19.789Z",
+          "lastSuccessAt": "2026-12-05T20:52:25.427Z",
           "matched": true
         },
         "bangumi": {
@@ -137305,13 +137371,27 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=18794",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16963",
-          "fetchedAt": "2026-11-03T23:39:20.638Z"
+          "fetchedAt": "2026-12-05T20:52:25.918Z"
+        },
+        "bangumi": {
+          "score": 5.9,
+          "votes": 14,
+          "scale": 10,
+          "metric": "站点评分",
+          "url": "https://bgm.tv/subject/68128",
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/16963",
+          "fetchedAt": "2026-12-05T20:52:25.918Z"
         }
       },
       "community": {
         "kungal": {
           "id": "16963",
           "url": "https://www.kungal.com/galgame/16963"
+        },
+        "bangumi": {
+          "id": 68128,
+          "url": "https://bgm.tv/subject/68128"
         }
       },
       "cover": {
@@ -137417,10 +137497,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:20.638Z",
-          "nextAttemptAt": "2026-12-03T23:39:20.638Z",
+          "checkedAt": "2026-12-05T20:52:25.918Z",
+          "nextAttemptAt": "2027-01-04T20:52:25.918Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:20.638Z",
+          "lastSuccessAt": "2026-12-05T20:52:25.918Z",
           "matched": true
         }
       },
@@ -137482,7 +137562,7 @@
           "url": "https://bgm.tv/subject/70605",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16992",
-          "fetchedAt": "2026-11-03T23:39:21.790Z"
+          "fetchedAt": "2026-12-05T20:52:26.529Z"
         },
         "erogamescape": {
           "score": 55,
@@ -137492,7 +137572,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=18924",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/16992",
-          "fetchedAt": "2026-11-03T23:39:21.790Z"
+          "fetchedAt": "2026-12-05T20:52:26.529Z"
         }
       },
       "community": {
@@ -137625,10 +137705,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:21.790Z",
-          "nextAttemptAt": "2026-12-03T23:39:21.790Z",
+          "checkedAt": "2026-12-05T20:52:26.529Z",
+          "nextAttemptAt": "2027-01-04T20:52:26.529Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:21.790Z",
+          "lastSuccessAt": "2026-12-05T20:52:26.529Z",
           "matched": true
         },
         "bangumi": {
@@ -137696,14 +137776,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 6.5,
-          "votes": 39,
+          "score": 6.6,
+          "votes": 40,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/84626",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2465",
-          "fetchedAt": "2026-11-03T23:39:22.954Z"
+          "fetchedAt": "2026-12-05T20:52:27.041Z"
         },
         "erogamescape": {
           "score": 70,
@@ -137713,7 +137793,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=19583",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2465",
-          "fetchedAt": "2026-11-03T23:39:22.954Z"
+          "fetchedAt": "2026-12-05T20:52:27.041Z"
         }
       },
       "community": {
@@ -137861,10 +137941,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:22.954Z",
-          "nextAttemptAt": "2026-12-03T23:39:22.954Z",
+          "checkedAt": "2026-12-05T20:52:27.042Z",
+          "nextAttemptAt": "2027-01-04T20:52:27.042Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:22.954Z",
+          "lastSuccessAt": "2026-12-05T20:52:27.042Z",
           "matched": true
         },
         "bangumi": {
@@ -137947,7 +138027,7 @@
           "url": "https://bgm.tv/subject/100417",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1818",
-          "fetchedAt": "2026-11-03T23:39:23.984Z"
+          "fetchedAt": "2026-12-05T20:52:27.535Z"
         },
         "erogamescape": {
           "score": 65,
@@ -137957,7 +138037,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20348",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1818",
-          "fetchedAt": "2026-11-03T23:39:23.984Z"
+          "fetchedAt": "2026-12-05T20:52:27.535Z"
         }
       },
       "community": {
@@ -138093,10 +138173,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:23.984Z",
-          "nextAttemptAt": "2026-12-03T23:39:23.984Z",
+          "checkedAt": "2026-12-05T20:52:27.535Z",
+          "nextAttemptAt": "2027-01-04T20:52:27.535Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:23.984Z",
+          "lastSuccessAt": "2026-12-05T20:52:27.535Z",
           "matched": true
         },
         "bangumi": {
@@ -138173,7 +138253,7 @@
           "url": "https://bgm.tv/subject/106510",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1706",
-          "fetchedAt": "2026-11-03T23:39:24.976Z"
+          "fetchedAt": "2026-12-05T20:52:28.056Z"
         },
         "erogamescape": {
           "score": 65,
@@ -138183,7 +138263,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20487",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1706",
-          "fetchedAt": "2026-11-03T23:39:24.976Z"
+          "fetchedAt": "2026-12-05T20:52:28.056Z"
         }
       },
       "community": {
@@ -138310,10 +138390,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:24.976Z",
-          "nextAttemptAt": "2026-12-03T23:39:24.976Z",
+          "checkedAt": "2026-12-05T20:52:28.057Z",
+          "nextAttemptAt": "2027-01-04T20:52:28.057Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:24.976Z",
+          "lastSuccessAt": "2026-12-05T20:52:28.057Z",
           "matched": true
         },
         "bangumi": {
@@ -138393,7 +138473,7 @@
           "url": "https://bgm.tv/subject/109460",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2615",
-          "fetchedAt": "2026-11-03T23:39:26.216Z"
+          "fetchedAt": "2026-12-05T20:52:28.724Z"
         },
         "erogamescape": {
           "score": 62,
@@ -138403,7 +138483,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=20875",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2615",
-          "fetchedAt": "2026-11-03T23:39:26.216Z"
+          "fetchedAt": "2026-12-05T20:52:28.724Z"
         }
       },
       "community": {
@@ -138522,10 +138602,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:26.216Z",
-          "nextAttemptAt": "2026-12-03T23:39:26.216Z",
+          "checkedAt": "2026-12-05T20:52:28.724Z",
+          "nextAttemptAt": "2027-01-04T20:52:28.724Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:26.216Z",
+          "lastSuccessAt": "2026-12-05T20:52:28.724Z",
           "matched": true
         },
         "bangumi": {
@@ -138600,13 +138680,13 @@
         },
         "bangumi": {
           "score": 7.8,
-          "votes": 1528,
+          "votes": 1538,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/106118",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3382",
-          "fetchedAt": "2026-11-03T23:39:27.070Z"
+          "fetchedAt": "2026-12-05T20:52:29.176Z"
         },
         "erogamescape": {
           "score": 85,
@@ -138616,7 +138696,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=21228",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3382",
-          "fetchedAt": "2026-11-03T23:39:27.070Z"
+          "fetchedAt": "2026-12-05T20:52:29.176Z"
         }
       },
       "community": {
@@ -138758,10 +138838,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:27.070Z",
-          "nextAttemptAt": "2026-12-03T23:39:27.070Z",
+          "checkedAt": "2026-12-05T20:52:29.176Z",
+          "nextAttemptAt": "2027-01-04T20:52:29.176Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:27.070Z",
+          "lastSuccessAt": "2026-12-05T20:52:29.176Z",
           "matched": true
         },
         "bangumi": {
@@ -138844,7 +138924,7 @@
           "url": "https://bgm.tv/subject/145677",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/414",
-          "fetchedAt": "2026-11-03T23:39:28.072Z"
+          "fetchedAt": "2026-12-05T20:52:29.614Z"
         },
         "erogamescape": {
           "score": 70,
@@ -138854,7 +138934,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22560",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/414",
-          "fetchedAt": "2026-11-03T23:39:28.072Z"
+          "fetchedAt": "2026-12-05T20:52:29.614Z"
         }
       },
       "community": {
@@ -138969,10 +139049,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:28.072Z",
-          "nextAttemptAt": "2026-12-03T23:39:28.072Z",
+          "checkedAt": "2026-12-05T20:52:29.614Z",
+          "nextAttemptAt": "2027-01-04T20:52:29.614Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:28.072Z",
+          "lastSuccessAt": "2026-12-05T20:52:29.614Z",
           "matched": true
         },
         "bangumi": {
@@ -139045,13 +139125,13 @@
         },
         "bangumi": {
           "score": 5.6,
-          "votes": 121,
+          "votes": 123,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/146625",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1457",
-          "fetchedAt": "2026-11-02T07:57:29.664Z"
+          "fetchedAt": "2026-12-05T20:52:30.164Z"
         },
         "erogamescape": {
           "score": 60,
@@ -139061,7 +139141,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22559",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1457",
-          "fetchedAt": "2026-11-02T07:57:29.664Z"
+          "fetchedAt": "2026-12-05T20:52:30.164Z"
         }
       },
       "community": {
@@ -139245,10 +139325,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-02T03:15:29.190Z",
-          "nextAttemptAt": "2026-12-02T03:15:29.190Z",
+          "checkedAt": "2026-12-05T20:52:30.164Z",
+          "nextAttemptAt": "2027-01-04T20:52:30.164Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-02T03:15:29.190Z",
+          "lastSuccessAt": "2026-12-05T20:52:30.164Z",
           "matched": true
         },
         "bangumi": {
@@ -139333,13 +139413,13 @@
         },
         "bangumi": {
           "score": 6.6,
-          "votes": 288,
+          "votes": 293,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/155705",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/748",
-          "fetchedAt": "2026-11-03T23:39:29.217Z"
+          "fetchedAt": "2026-12-05T20:52:30.829Z"
         },
         "erogamescape": {
           "score": 72,
@@ -139349,7 +139429,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22847",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/748",
-          "fetchedAt": "2026-11-03T23:39:29.217Z"
+          "fetchedAt": "2026-12-05T20:52:30.829Z"
         }
       },
       "community": {
@@ -139468,10 +139548,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:29.217Z",
-          "nextAttemptAt": "2026-12-03T23:39:29.217Z",
+          "checkedAt": "2026-12-05T20:52:30.829Z",
+          "nextAttemptAt": "2027-01-04T20:52:30.829Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:29.217Z",
+          "lastSuccessAt": "2026-12-05T20:52:30.829Z",
           "matched": true
         },
         "bangumi": {
@@ -139555,7 +139635,7 @@
           "url": "https://bgm.tv/subject/165784",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2673",
-          "fetchedAt": "2026-11-03T23:39:30.225Z"
+          "fetchedAt": "2026-12-05T20:52:31.201Z"
         },
         "erogamescape": {
           "score": 70,
@@ -139565,7 +139645,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22953",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2673",
-          "fetchedAt": "2026-11-03T23:39:30.225Z"
+          "fetchedAt": "2026-12-05T20:52:31.201Z"
         }
       },
       "community": {
@@ -139695,10 +139775,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:30.225Z",
-          "nextAttemptAt": "2026-12-03T23:39:30.225Z",
+          "checkedAt": "2026-12-05T20:52:31.201Z",
+          "nextAttemptAt": "2027-01-04T20:52:31.201Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:30.225Z",
+          "lastSuccessAt": "2026-12-05T20:52:31.201Z",
           "matched": true
         },
         "bangumi": {
@@ -139776,13 +139856,13 @@
         },
         "bangumi": {
           "score": 6.1,
-          "votes": 265,
+          "votes": 266,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/145237",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2221",
-          "fetchedAt": "2026-11-03T23:39:31.318Z"
+          "fetchedAt": "2026-12-05T20:52:31.700Z"
         },
         "erogamescape": {
           "score": 70,
@@ -139792,7 +139872,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=22526",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2221",
-          "fetchedAt": "2026-11-03T23:39:31.318Z"
+          "fetchedAt": "2026-12-05T20:52:31.700Z"
         }
       },
       "community": {
@@ -139976,10 +140056,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:31.318Z",
-          "nextAttemptAt": "2026-12-03T23:39:31.318Z",
+          "checkedAt": "2026-12-05T20:52:31.700Z",
+          "nextAttemptAt": "2027-01-04T20:52:31.700Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:31.318Z",
+          "lastSuccessAt": "2026-12-05T20:52:31.700Z",
           "matched": true
         },
         "bangumi": {
@@ -140062,7 +140142,7 @@
           "url": "https://bgm.tv/subject/182379",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2312",
-          "fetchedAt": "2026-11-03T23:39:32.698Z"
+          "fetchedAt": "2026-12-05T20:52:32.197Z"
         },
         "erogamescape": {
           "score": 59,
@@ -140072,7 +140152,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23418",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2312",
-          "fetchedAt": "2026-11-03T23:39:32.698Z"
+          "fetchedAt": "2026-12-05T20:52:32.197Z"
         }
       },
       "community": {
@@ -140143,10 +140223,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:32.698Z",
-          "nextAttemptAt": "2026-12-03T23:39:32.698Z",
+          "checkedAt": "2026-12-05T20:52:32.197Z",
+          "nextAttemptAt": "2027-01-04T20:52:32.197Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:32.698Z",
+          "lastSuccessAt": "2026-12-05T20:52:32.197Z",
           "matched": true
         },
         "bangumi": {
@@ -140222,13 +140302,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "votes": 175,
+          "votes": 176,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/181512",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8465",
-          "fetchedAt": "2026-11-03T23:39:33.805Z"
+          "fetchedAt": "2026-12-05T20:52:32.823Z"
         },
         "erogamescape": {
           "score": 75,
@@ -140238,7 +140318,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23596",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/8465",
-          "fetchedAt": "2026-11-03T23:39:33.805Z"
+          "fetchedAt": "2026-12-05T20:52:32.823Z"
         }
       },
       "community": {
@@ -140316,10 +140396,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:33.805Z",
-          "nextAttemptAt": "2026-12-03T23:39:33.805Z",
+          "checkedAt": "2026-12-05T20:52:32.823Z",
+          "nextAttemptAt": "2027-01-04T20:52:32.823Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:33.805Z",
+          "lastSuccessAt": "2026-12-05T20:52:32.823Z",
           "matched": true
         },
         "bangumi": {
@@ -140398,14 +140478,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 5.8,
-          "votes": 46,
+          "score": 5.9,
+          "votes": 47,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/184386",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2226",
-          "fetchedAt": "2026-11-03T23:39:34.730Z"
+          "fetchedAt": "2026-12-05T20:52:33.329Z"
         },
         "erogamescape": {
           "score": 48,
@@ -140415,7 +140495,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=23814",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2226",
-          "fetchedAt": "2026-11-03T23:39:34.730Z"
+          "fetchedAt": "2026-12-05T20:52:33.329Z"
         }
       },
       "community": {
@@ -140542,10 +140622,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:34.730Z",
-          "nextAttemptAt": "2026-12-03T23:39:34.730Z",
+          "checkedAt": "2026-12-05T20:52:33.329Z",
+          "nextAttemptAt": "2027-01-04T20:52:33.329Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:34.730Z",
+          "lastSuccessAt": "2026-12-05T20:52:33.329Z",
           "matched": true
         },
         "bangumi": {
@@ -140626,7 +140706,7 @@
           "url": "https://bgm.tv/subject/197401",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4282",
-          "fetchedAt": "2026-11-03T23:39:35.860Z"
+          "fetchedAt": "2026-12-05T20:52:33.947Z"
         },
         "erogamescape": {
           "score": 77,
@@ -140636,7 +140716,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24165",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4282",
-          "fetchedAt": "2026-11-03T23:39:35.860Z"
+          "fetchedAt": "2026-12-05T20:52:33.947Z"
         }
       },
       "community": {
@@ -140717,10 +140797,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:35.860Z",
-          "nextAttemptAt": "2026-12-03T23:39:35.860Z",
+          "checkedAt": "2026-12-05T20:52:33.947Z",
+          "nextAttemptAt": "2027-01-04T20:52:33.947Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:35.860Z",
+          "lastSuccessAt": "2026-12-05T20:52:33.947Z",
           "matched": true
         },
         "bangumi": {
@@ -140797,13 +140877,13 @@
         },
         "bangumi": {
           "score": 6.5,
-          "votes": 137,
+          "votes": 139,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/197099",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/749",
-          "fetchedAt": "2026-11-03T23:39:36.971Z"
+          "fetchedAt": "2026-12-05T20:52:34.460Z"
         },
         "erogamescape": {
           "score": 70,
@@ -140813,7 +140893,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24412",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/749",
-          "fetchedAt": "2026-11-03T23:39:36.971Z"
+          "fetchedAt": "2026-12-05T20:52:34.460Z"
         }
       },
       "community": {
@@ -140941,10 +141021,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:36.971Z",
-          "nextAttemptAt": "2026-12-03T23:39:36.971Z",
+          "checkedAt": "2026-12-05T20:52:34.460Z",
+          "nextAttemptAt": "2027-01-04T20:52:34.460Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:36.971Z",
+          "lastSuccessAt": "2026-12-05T20:52:34.460Z",
           "matched": true
         },
         "bangumi": {
@@ -141021,13 +141101,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "votes": 412,
+          "votes": 414,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/198734",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/102",
-          "fetchedAt": "2026-11-03T23:39:38.007Z"
+          "fetchedAt": "2026-12-05T20:52:34.983Z"
         },
         "erogamescape": {
           "score": 77,
@@ -141037,7 +141117,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24466",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/102",
-          "fetchedAt": "2026-11-03T23:39:38.007Z"
+          "fetchedAt": "2026-12-05T20:52:34.983Z"
         }
       },
       "community": {
@@ -141188,10 +141268,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:38.007Z",
-          "nextAttemptAt": "2026-12-03T23:39:38.007Z",
+          "checkedAt": "2026-12-05T20:52:34.983Z",
+          "nextAttemptAt": "2027-01-04T20:52:34.983Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:38.007Z",
+          "lastSuccessAt": "2026-12-05T20:52:34.983Z",
           "matched": true
         },
         "bangumi": {
@@ -141264,13 +141344,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "votes": 95,
+          "votes": 97,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/200093",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1811",
-          "fetchedAt": "2026-11-03T23:39:39.093Z"
+          "fetchedAt": "2026-12-05T20:52:35.463Z"
         },
         "erogamescape": {
           "score": 75,
@@ -141280,7 +141360,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=24447",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1811",
-          "fetchedAt": "2026-11-03T23:39:39.093Z"
+          "fetchedAt": "2026-12-05T20:52:35.463Z"
         }
       },
       "community": {
@@ -141358,10 +141438,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:39.094Z",
-          "nextAttemptAt": "2026-12-03T23:39:39.094Z",
+          "checkedAt": "2026-12-05T20:52:35.463Z",
+          "nextAttemptAt": "2027-01-04T20:52:35.463Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:39.094Z",
+          "lastSuccessAt": "2026-12-05T20:52:35.463Z",
           "matched": true
         },
         "bangumi": {
@@ -141433,7 +141513,7 @@
           "url": "https://bgm.tv/subject/220931",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4329",
-          "fetchedAt": "2026-11-03T23:39:40.142Z"
+          "fetchedAt": "2026-12-05T20:52:36.057Z"
         },
         "erogamescape": {
           "score": 74,
@@ -141443,7 +141523,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=25560",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4329",
-          "fetchedAt": "2026-11-03T23:39:40.142Z"
+          "fetchedAt": "2026-12-05T20:52:36.057Z"
         }
       },
       "community": {
@@ -141552,10 +141632,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:40.142Z",
-          "nextAttemptAt": "2026-12-03T23:39:40.142Z",
+          "checkedAt": "2026-12-05T20:52:36.057Z",
+          "nextAttemptAt": "2027-01-04T20:52:36.057Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:40.142Z",
+          "lastSuccessAt": "2026-12-05T20:52:36.057Z",
           "matched": true
         },
         "bangumi": {
@@ -141628,13 +141708,13 @@
         },
         "bangumi": {
           "score": 6.2,
-          "votes": 264,
+          "votes": 265,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/230166",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/21",
-          "fetchedAt": "2026-11-03T23:39:41.320Z"
+          "fetchedAt": "2026-12-05T20:52:36.558Z"
         },
         "erogamescape": {
           "score": 72,
@@ -141644,7 +141724,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=26098",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/21",
-          "fetchedAt": "2026-11-03T23:39:41.320Z"
+          "fetchedAt": "2026-12-05T20:52:36.558Z"
         }
       },
       "community": {
@@ -141771,10 +141851,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:41.320Z",
-          "nextAttemptAt": "2026-12-03T23:39:41.320Z",
+          "checkedAt": "2026-12-05T20:52:36.558Z",
+          "nextAttemptAt": "2027-01-04T20:52:36.558Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:41.320Z",
+          "lastSuccessAt": "2026-12-05T20:52:36.558Z",
           "matched": true
         },
         "bangumi": {
@@ -141854,14 +141934,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 6.7,
-          "votes": 415,
+          "score": 6.8,
+          "votes": 416,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/241844",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/614",
-          "fetchedAt": "2026-11-03T23:39:42.394Z"
+          "fetchedAt": "2026-12-05T20:52:37.025Z"
         },
         "erogamescape": {
           "score": 80,
@@ -141871,7 +141951,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=26624",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/614",
-          "fetchedAt": "2026-11-03T23:39:42.394Z"
+          "fetchedAt": "2026-12-05T20:52:37.025Z"
         }
       },
       "community": {
@@ -141974,10 +142054,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:42.394Z",
-          "nextAttemptAt": "2026-12-03T23:39:42.394Z",
+          "checkedAt": "2026-12-05T20:52:37.025Z",
+          "nextAttemptAt": "2027-01-04T20:52:37.025Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:42.394Z",
+          "lastSuccessAt": "2026-12-05T20:52:37.025Z",
           "matched": true
         },
         "bangumi": {
@@ -142051,13 +142131,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "votes": 193,
+          "votes": 194,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/265979",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/78",
-          "fetchedAt": "2026-11-03T23:39:43.416Z"
+          "fetchedAt": "2026-12-05T20:52:37.449Z"
         },
         "erogamescape": {
           "score": 70,
@@ -142067,7 +142147,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=27433",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/78",
-          "fetchedAt": "2026-11-03T23:39:43.416Z"
+          "fetchedAt": "2026-12-05T20:52:37.449Z"
         }
       },
       "community": {
@@ -142191,10 +142271,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:43.416Z",
-          "nextAttemptAt": "2026-12-03T23:39:43.416Z",
+          "checkedAt": "2026-12-05T20:52:37.449Z",
+          "nextAttemptAt": "2027-01-04T20:52:37.449Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:43.416Z",
+          "lastSuccessAt": "2026-12-05T20:52:37.449Z",
           "matched": true
         },
         "bangumi": {
@@ -142268,13 +142348,13 @@
         },
         "bangumi": {
           "score": 6.8,
-          "votes": 332,
+          "votes": 336,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/269560",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1667",
-          "fetchedAt": "2026-11-03T23:39:44.407Z"
+          "fetchedAt": "2026-12-05T20:52:37.946Z"
         },
         "erogamescape": {
           "score": 78,
@@ -142284,7 +142364,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=27542",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1667",
-          "fetchedAt": "2026-11-03T23:39:44.407Z"
+          "fetchedAt": "2026-12-05T20:52:37.946Z"
         }
       },
       "community": {
@@ -142396,10 +142476,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:44.408Z",
-          "nextAttemptAt": "2026-12-03T23:39:44.408Z",
+          "checkedAt": "2026-12-05T20:52:37.946Z",
+          "nextAttemptAt": "2027-01-04T20:52:37.946Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:44.408Z",
+          "lastSuccessAt": "2026-12-05T20:52:37.946Z",
           "matched": true
         },
         "bangumi": {
@@ -142480,13 +142560,13 @@
         },
         "bangumi": {
           "score": 7,
-          "votes": 757,
+          "votes": 765,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/283745",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/666",
-          "fetchedAt": "2026-11-03T23:39:45.594Z"
+          "fetchedAt": "2026-12-05T20:52:38.609Z"
         },
         "erogamescape": {
           "score": 80,
@@ -142496,7 +142576,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28072",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/666",
-          "fetchedAt": "2026-11-03T23:39:45.594Z"
+          "fetchedAt": "2026-12-05T20:52:38.609Z"
         }
       },
       "community": {
@@ -142592,10 +142672,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:45.594Z",
-          "nextAttemptAt": "2026-12-03T23:39:45.594Z",
+          "checkedAt": "2026-12-05T20:52:38.610Z",
+          "nextAttemptAt": "2027-01-04T20:52:38.610Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:45.594Z",
+          "lastSuccessAt": "2026-12-05T20:52:38.610Z",
           "matched": true
         },
         "bangumi": {
@@ -142678,13 +142758,13 @@
         },
         "bangumi": {
           "score": 6.9,
-          "votes": 462,
+          "votes": 464,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/290678",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7414",
-          "fetchedAt": "2026-11-03T23:39:46.277Z"
+          "fetchedAt": "2026-12-05T20:52:38.948Z"
         },
         "erogamescape": {
           "score": 75,
@@ -142694,7 +142774,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28635",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7414",
-          "fetchedAt": "2026-11-03T23:39:46.277Z"
+          "fetchedAt": "2026-12-05T20:52:38.948Z"
         }
       },
       "community": {
@@ -142814,10 +142894,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:46.277Z",
-          "nextAttemptAt": "2026-12-03T23:39:46.277Z",
+          "checkedAt": "2026-12-05T20:52:38.948Z",
+          "nextAttemptAt": "2027-01-04T20:52:38.948Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:46.277Z",
+          "lastSuccessAt": "2026-12-05T20:52:38.948Z",
           "matched": true
         }
       },
@@ -142883,13 +142963,13 @@
         },
         "bangumi": {
           "score": 5.6,
-          "votes": 160,
+          "votes": 162,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/293607",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2216",
-          "fetchedAt": "2026-11-03T23:39:47.131Z"
+          "fetchedAt": "2026-12-05T20:52:39.449Z"
         },
         "erogamescape": {
           "score": 70,
@@ -142899,7 +142979,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=28799",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2216",
-          "fetchedAt": "2026-11-03T23:39:47.131Z"
+          "fetchedAt": "2026-12-05T20:52:39.449Z"
         }
       },
       "community": {
@@ -142977,10 +143057,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:47.131Z",
-          "nextAttemptAt": "2026-12-03T23:39:47.131Z",
+          "checkedAt": "2026-12-05T20:52:39.449Z",
+          "nextAttemptAt": "2027-01-04T20:52:39.449Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:47.131Z",
+          "lastSuccessAt": "2026-12-05T20:52:39.449Z",
           "matched": true
         },
         "bangumi": {
@@ -143056,13 +143136,13 @@
         },
         "bangumi": {
           "score": 7.1,
-          "votes": 412,
+          "votes": 414,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/310158",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/615",
-          "fetchedAt": "2026-11-03T23:39:47.788Z"
+          "fetchedAt": "2026-12-05T20:52:40.062Z"
         },
         "erogamescape": {
           "score": 75,
@@ -143072,7 +143152,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=29791",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/615",
-          "fetchedAt": "2026-11-03T23:39:47.788Z"
+          "fetchedAt": "2026-12-05T20:52:40.062Z"
         }
       },
       "community": {
@@ -143188,10 +143268,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:47.788Z",
-          "nextAttemptAt": "2026-12-03T23:39:47.788Z",
+          "checkedAt": "2026-12-05T20:52:40.062Z",
+          "nextAttemptAt": "2027-01-04T20:52:40.062Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:47.788Z",
+          "lastSuccessAt": "2026-12-05T20:52:40.062Z",
           "matched": true
         }
       },
@@ -143262,7 +143342,7 @@
           "url": "https://bgm.tv/subject/338145",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/473",
-          "fetchedAt": "2026-11-03T23:39:48.643Z"
+          "fetchedAt": "2026-12-05T20:52:40.460Z"
         },
         "erogamescape": {
           "score": 73,
@@ -143272,7 +143352,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=31160",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/473",
-          "fetchedAt": "2026-11-03T23:39:48.643Z"
+          "fetchedAt": "2026-12-05T20:52:40.460Z"
         }
       },
       "community": {
@@ -143363,10 +143443,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:48.643Z",
-          "nextAttemptAt": "2026-12-03T23:39:48.643Z",
+          "checkedAt": "2026-12-05T20:52:40.460Z",
+          "nextAttemptAt": "2027-01-04T20:52:40.460Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:48.643Z",
+          "lastSuccessAt": "2026-12-05T20:52:40.460Z",
           "matched": true
         },
         "bangumi": {
@@ -143441,13 +143521,13 @@
         },
         "bangumi": {
           "score": 5.4,
-          "votes": 77,
+          "votes": 78,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/366803",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/537",
-          "fetchedAt": "2026-11-03T23:39:49.619Z"
+          "fetchedAt": "2026-12-05T20:52:40.947Z"
         },
         "erogamescape": {
           "score": 63,
@@ -143457,7 +143537,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=32219",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/537",
-          "fetchedAt": "2026-11-03T23:39:49.619Z"
+          "fetchedAt": "2026-12-05T20:52:40.947Z"
         }
       },
       "community": {
@@ -143559,10 +143639,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:49.619Z",
-          "nextAttemptAt": "2026-12-03T23:39:49.619Z",
+          "checkedAt": "2026-12-05T20:52:40.947Z",
+          "nextAttemptAt": "2027-01-04T20:52:40.947Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:49.619Z",
+          "lastSuccessAt": "2026-12-05T20:52:40.947Z",
           "matched": true
         },
         "bangumi": {
@@ -143634,14 +143714,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 4.7,
-          "votes": 14,
+          "score": 4.8,
+          "votes": 15,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/364841",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5510",
-          "fetchedAt": "2026-11-03T23:39:50.794Z"
+          "fetchedAt": "2026-12-05T20:52:41.559Z"
         },
         "erogamescape": {
           "score": 58,
@@ -143651,7 +143731,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=31998",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5510",
-          "fetchedAt": "2026-11-03T23:39:50.794Z"
+          "fetchedAt": "2026-12-05T20:52:41.559Z"
         }
       },
       "community": {
@@ -143756,10 +143836,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:50.794Z",
-          "nextAttemptAt": "2026-12-03T23:39:50.794Z",
+          "checkedAt": "2026-12-05T20:52:41.559Z",
+          "nextAttemptAt": "2027-01-04T20:52:41.559Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:50.794Z",
+          "lastSuccessAt": "2026-12-05T20:52:41.559Z",
           "matched": true
         },
         "bangumi": {
@@ -143828,12 +143908,13 @@
         },
         "bangumi": {
           "score": 6.5,
-          "scale": 10,
           "votes": 4,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/385151",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:14:56.067Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/6150",
+          "fetchedAt": "2026-12-05T20:52:41.950Z"
         },
         "erogamescape": {
           "score": 60,
@@ -143843,7 +143924,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=32477",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6150",
-          "fetchedAt": "2026-11-03T23:39:51.499Z"
+          "fetchedAt": "2026-12-05T20:52:41.950Z"
         }
       },
       "community": {
@@ -143922,10 +144003,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:51.499Z",
-          "nextAttemptAt": "2026-12-03T23:39:51.499Z",
+          "checkedAt": "2026-12-05T20:52:41.950Z",
+          "nextAttemptAt": "2027-01-04T20:52:41.950Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:51.499Z",
+          "lastSuccessAt": "2026-12-05T20:52:41.950Z",
           "matched": true
         },
         "bangumi": {
@@ -143996,13 +144077,13 @@
         },
         "bangumi": {
           "score": 6.6,
-          "votes": 110,
+          "votes": 111,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/387623",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/472",
-          "fetchedAt": "2026-11-03T23:39:52.795Z"
+          "fetchedAt": "2026-12-05T20:52:42.600Z"
         },
         "erogamescape": {
           "score": 75,
@@ -144012,7 +144093,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=32819",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/472",
-          "fetchedAt": "2026-11-03T23:39:52.795Z"
+          "fetchedAt": "2026-12-05T20:52:42.600Z"
         }
       },
       "community": {
@@ -144027,7 +144108,7 @@
       },
       "cover": null,
       "originalDescription": "The protagonist who's always being teased by his sister ends up in the same school as her and their childhood friend, Shinoa, and he's being forced into their literature club.\nHowever the club is in danger if they dont win the next summer competition. Otherwise the club will be abolished. \nIn exchange for making the protagonist do the work, the girls all help out by giving him some extra services. Meanwhile Eimi, the protagonist older sister, declared war against the other girls and wont let them have her brother.",
-      "description": "总是被姐姐捉弄的主人公，日野翔太。\n升学后也是偶然叠着偶然，\n被强行拉进了辣妹姐姐日野瑛巳与姐姐的朋友梨木莉爱和有马史乃亚所在的文艺部，\n学校却下达通知，如果在夏季比赛中不获奖就没收部室……。\n\n虽然被瑛巳她们强行塞了制作比赛作品的活，\n莉爱和史乃亚却打着协助的名义，发起了各种色情攻势。\n更何况瑛巳也不甘示弱地加入战局——。\n为了死守部室而制作色情比赛作品的行动开始了——。",
+      "description": "总是被姐姐捉弄的主人公，日野翔太。\n升学后也是偶然叠着偶然，\n被强行拉进了辣妹姐姐日野瑛巳与姐姐的朋友梨木莉爱和有马史乃亚所在的文艺部，\n学校却下达通知，如果在夏季比赛中不获奖就没收部室……。\n\n虽然被瑛巳她们强行塞了制作比赛作品的活，\n更何况瑛巳也不甘示弱地加入战局——。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/472",
       "staff": [
@@ -144119,10 +144200,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:52.795Z",
-          "nextAttemptAt": "2026-12-03T23:39:52.795Z",
+          "checkedAt": "2026-12-05T20:52:42.600Z",
+          "nextAttemptAt": "2027-01-04T20:52:42.600Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:52.795Z",
+          "lastSuccessAt": "2026-12-05T20:52:42.600Z",
           "matched": true
         },
         "bangumi": {
@@ -144195,12 +144276,13 @@
         },
         "bangumi": {
           "score": 7.3,
+          "votes": 472,
           "scale": 10,
-          "votes": 473,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/403275",
-          "via": "原站",
-          "fetchedAt": "2026-12-05T08:31:00.907Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/668",
+          "fetchedAt": "2026-12-05T20:52:43.292Z"
         },
         "erogamescape": {
           "score": 80,
@@ -144210,7 +144292,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=33322",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/668",
-          "fetchedAt": "2026-11-03T23:39:53.795Z"
+          "fetchedAt": "2026-12-05T20:52:43.292Z"
         }
       },
       "community": {
@@ -144225,7 +144307,7 @@
       },
       "cover": null,
       "originalDescription": "The protagonist loves boobs and maids above all else. He visits a maid café everyday where his childhood friend, Mei, works and dreams about one day becoming a real master while playing a maid themed social game. Suddenly one day, the screen on his phone starts shining. Before they knew it, he, Mei and Mei's mother, Maasa, were transported to another world. They arrived at a bathhouse of a maid academy, where various races learn to become good maids! They encounter nine  maids that shake their nice, plump breasts. \n\nSoon after, the chairwoman of the maid academy told him that the nine maids he had met at the bathhouse had been cursed by a certain curse and could not serve their masters. They are known as the \"Damned Maids\". However, the curse of this world does not apply to the protagonist, a visitor from another world, and it turns out that the cursed maids are people who can serve him. The protagonist is begged by the chairwoman to become the master of those girls. To become the master of maids at the maid academy in Fifrecia, the country of maids....this request did not need much thinking to answer.\n\n\"I'LL DO IT!!\"\n\nThus, the protagonist finally became the master he has longed to be. For the cursed maids, as well, the appearance of a master to serve was a long-cherished accomplishment. The maids compete with each other to serve the protagonist with their erotic services. The mothers of the maids also provide support for their daughters, seducing the protagonist with the services of their voluptuous bodies. In addition, when the protagonist arrived in another world, he had acquired an irregular skill, the \"dirty service skill\". This skill boosts the sincerity and ulterior motives of the maids, and both parents and children serve the protagonist with their dirty services. And so the goal is to win the most prestigious competition in Fifrecia, the \"MAID-1 Grand Prix\". Who would have thought that these girls, who were abhorred as cursed maids, would gain a master who appeared from another world and later cause a great upheaval in the Grand Prix? The protagonist's sexual battle, led by 10 maids (plus their mothers), including Mei, is now about to begin!\n\n\"I'm going to raise all my titty maids to be perverted maids with the best of intentions and ulterior motives!\"",
-      "description": "比起什么都喜欢欧派和女仆的主人公。\n梦想着有朝一日成为真正的主人，在青梅竹马萌依打工的女仆咖啡厅里，玩着日常的女仆手游《和主人一起现场换装侍奉抽卡》。\n这时智能手机的画面突然闪耀出刺眼的光芒，令主人公和萌依大吃一惊。\n\n“哦哦！？终于在抽卡里抽中神卡了！”\n\n然而这并非抽中神卡，而是竟然和萌依以及母亲真亚纱一起被转移到了异世界。\n那里是各种种族为了成为优秀女仆而学习的女仆学园的大浴场！\n主人公并没有受到摇晃着丰满欧派的女仆们的欢迎……而是作为可疑分子被带走了。\n接着从女仆学园的理事长那里得知，在浴场遇到的9名女仆因为某种诅咒而无法侍奉主人，是“被诅咒的女仆们”。\n但是作为来自异世界的访客，主人公不受这个世界的诅咒影响，被查明是“被诅咒的女仆们”唯一能够侍奉的主人。\n理事长恳求主人公，无论如何请成为那些孩子们的主人。\n在这个女仆之国·菲弗蕾西亚的女仆学园里，成为只属于自己的女仆们的主人……答案无需多想。\n\n“干吧！！”\n\n就这样，主人公终于如愿以偿地成为了主人。\n对于“被诅咒的女仆们”来说，应该侍奉的主人出现也是达成了夙愿。\n女仆们像竞争一样用色情的侍奉为主人公竭尽全力。\n更有甚者，女仆们的母亲也像是为了支援女儿一样，用丰满的身体进行侍奉来诱惑主人公。\n除此之外，主人公来到异世界时，还掌握了名为“超色情侍奉技能”的异常技能。\n通过这个技能，给女仆们的真心和私心加成，让母女一起用超色情的侍奉为主人公竭尽全力。\n这样一来，目标就是在这个菲弗蕾西亚最光荣的大赛“MAID-1大奖赛”中夺冠。\n被忌讳为“被诅咒的女仆”的她们，在得到了从异世界出现的主人后，日后会在大奖赛中掀起轩然大波，谁又能预料到呢。\n率领着加上萌依在内的10名女仆（＋她们的母亲们）的主人公的性战，现在拉开帷幕！\n\n“我要把我的欧派女仆们，培养成拥有最棒的真心和私心的超色情女仆！”",
+      "description": "主人公比什么都喜欢欧派和女仆。\n为了有朝一日成为真正的老爷，他在青梅竹马萌依打工的女仆咖啡厅里，\n玩着日常必玩的女仆手游《和主人一起现场更衣侍奉抽卡》。\n就在这时，手机屏幕突然绽放出刺眼的光芒，令主人公和萌依大吃一惊。\n\n「哦哦！？终于在抽卡里抽到神卡了啊！」\n\n然而那并非神抽，他们竟和萌依以及她的母亲真亚纱一起被转移到了异世界。\n那里是各种族为了成为优秀女仆而学习的女仆学园的大浴场！\n并没有受到摇晃着丰满欧派的女仆们的欢迎……主人公被当作可疑人士押走了。\n随后他从女仆学园的理事长那里得知，在浴场相遇的9名女仆因某种诅咒而无法侍奉主人，\n是被称为「被诅咒的女仆们」的存在。\n然而身为异世界来访者的主人公不受这个世界诅咒的影响，\n被判定为被诅咒的女仆们唯一能够侍奉的主人。\n理事长恳求主人公，请务必成为那些孩子们的主人。\n在这女仆之国——菲弗蕾西娅的女仆学园里，成为只属于自己的女仆们的主人……答案无需多想。\n\n「干吧！！」\n\n就这样，主人公终于如愿以偿地成为了主人。\n对于被诅咒的女仆们而言，能够侍奉的主人的出现也是悲愿的达成。\n女仆们竞相以色情的侍奉尽心服务于主人公。\n更有女仆们的母亲也像是在为女儿助攻一般，以丰满的身体为筹码的侍奉来诱惑主人公。\n而且主人公来到异世界时，还掌握了非常规的技能——「超色情侍奉技能」。\n凭借这一技能，他为女仆们的真心与私心加成，让母女一同以超色情的侍奉为主人公尽心尽力。\n如此一来，目标便是菲弗蕾西娅最负盛名的赛事——「MAID-1大奖赛」的冠军。\n被忌讳为被诅咒的女仆的她们，得到了来自异世界的主人，\n日后将在大奖赛掀起惊天波澜，这又有谁能预料到呢。\n率领着包括萌依在内的10名女仆（＋她们的母亲们）的主人公的性战，现在拉开帷幕！\n\n「我要把我的欧派女仆们，培养成拥有最棒的真心与私心的超色情女仆！」",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/668",
       "staff": [
@@ -144294,10 +144376,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:53.795Z",
-          "nextAttemptAt": "2026-12-03T23:39:53.795Z",
+          "checkedAt": "2026-12-05T20:52:43.292Z",
+          "nextAttemptAt": "2027-01-04T20:52:43.292Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:53.795Z",
+          "lastSuccessAt": "2026-12-05T20:52:43.292Z",
           "matched": true
         },
         "bangumi": {
@@ -144600,13 +144682,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "votes": 373,
+          "votes": 375,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/460743",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/521",
-          "fetchedAt": "2026-11-03T23:39:56.026Z"
+          "fetchedAt": "2026-12-05T20:52:43.960Z"
         },
         "erogamescape": {
           "score": 80,
@@ -144616,7 +144698,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=35499",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/521",
-          "fetchedAt": "2026-11-03T23:39:56.026Z"
+          "fetchedAt": "2026-12-05T20:52:43.960Z"
         }
       },
       "community": {
@@ -144837,10 +144919,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:56.026Z",
-          "nextAttemptAt": "2026-12-03T23:39:56.026Z",
+          "checkedAt": "2026-12-05T20:52:43.960Z",
+          "nextAttemptAt": "2027-01-04T20:52:43.960Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:56.026Z",
+          "lastSuccessAt": "2026-12-05T20:52:43.960Z",
           "matched": true
         },
         "bangumi": {
@@ -144916,13 +144998,13 @@
         },
         "bangumi": {
           "score": 6.3,
-          "votes": 112,
+          "votes": 114,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/477147",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/463",
-          "fetchedAt": "2026-11-03T23:39:56.834Z"
+          "fetchedAt": "2026-12-05T20:52:44.395Z"
         },
         "erogamescape": {
           "score": 75,
@@ -144932,7 +145014,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=35892",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/463",
-          "fetchedAt": "2026-11-03T23:39:56.834Z"
+          "fetchedAt": "2026-12-05T20:52:44.395Z"
         }
       },
       "community": {
@@ -145027,10 +145109,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:56.834Z",
-          "nextAttemptAt": "2026-12-03T23:39:56.834Z",
+          "checkedAt": "2026-12-05T20:52:44.395Z",
+          "nextAttemptAt": "2027-01-04T20:52:44.395Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:56.834Z",
+          "lastSuccessAt": "2026-12-05T20:52:44.395Z",
           "matched": true
         },
         "bangumi": {
@@ -145099,13 +145181,13 @@
         },
         "bangumi": {
           "score": 5.9,
-          "votes": 58,
+          "votes": 61,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/500576",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/798",
-          "fetchedAt": "2026-11-03T23:39:57.722Z"
+          "fetchedAt": "2026-12-05T20:52:44.756Z"
         },
         "erogamescape": {
           "score": 71,
@@ -145115,7 +145197,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=36676",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/798",
-          "fetchedAt": "2026-11-03T23:39:57.722Z"
+          "fetchedAt": "2026-12-05T20:52:44.756Z"
         }
       },
       "community": {
@@ -145178,10 +145260,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:57.722Z",
-          "nextAttemptAt": "2026-12-03T23:39:57.722Z",
+          "checkedAt": "2026-12-05T20:52:44.756Z",
+          "nextAttemptAt": "2027-01-04T20:52:44.756Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:57.722Z",
+          "lastSuccessAt": "2026-12-05T20:52:44.756Z",
           "matched": true
         },
         "bangumi": {
@@ -145253,13 +145335,13 @@
         },
         "bangumi": {
           "score": 5.7,
-          "votes": 49,
+          "votes": 52,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/500577",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/797",
-          "fetchedAt": "2026-11-03T23:39:58.875Z"
+          "fetchedAt": "2026-12-05T20:52:45.269Z"
         },
         "erogamescape": {
           "score": 70,
@@ -145269,7 +145351,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=36677",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/797",
-          "fetchedAt": "2026-11-03T23:39:58.875Z"
+          "fetchedAt": "2026-12-05T20:52:45.269Z"
         }
       },
       "community": {
@@ -145332,10 +145414,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:58.875Z",
-          "nextAttemptAt": "2026-12-03T23:39:58.875Z",
+          "checkedAt": "2026-12-05T20:52:45.269Z",
+          "nextAttemptAt": "2027-01-04T20:52:45.269Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:58.875Z",
+          "lastSuccessAt": "2026-12-05T20:52:45.269Z",
           "matched": true
         },
         "bangumi": {
@@ -145412,7 +145494,7 @@
           "url": "https://bgm.tv/subject/526228",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1732",
-          "fetchedAt": "2026-11-03T23:39:59.730Z"
+          "fetchedAt": "2026-12-05T20:52:45.873Z"
         },
         "erogamescape": {
           "score": 70,
@@ -145422,7 +145504,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=37418",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/1732",
-          "fetchedAt": "2026-11-03T23:39:59.730Z"
+          "fetchedAt": "2026-12-05T20:52:45.873Z"
         }
       },
       "community": {
@@ -145494,10 +145576,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:39:59.730Z",
-          "nextAttemptAt": "2026-12-03T23:39:59.730Z",
+          "checkedAt": "2026-12-05T20:52:45.873Z",
+          "nextAttemptAt": "2027-01-04T20:52:45.873Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:39:59.730Z",
+          "lastSuccessAt": "2026-12-05T20:52:45.873Z",
           "matched": true
         },
         "bangumi": {
@@ -145565,13 +145647,13 @@
         },
         "bangumi": {
           "score": 7.3,
-          "votes": 325,
+          "votes": 333,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/530511",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2756",
-          "fetchedAt": "2026-11-03T23:40:00.563Z"
+          "fetchedAt": "2026-12-05T20:52:46.491Z"
         },
         "erogamescape": {
           "score": 80,
@@ -145581,7 +145663,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=37607",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/2756",
-          "fetchedAt": "2026-11-03T23:40:00.563Z"
+          "fetchedAt": "2026-12-05T20:52:46.491Z"
         }
       },
       "community": {
@@ -145594,7 +145676,7 @@
           "url": "https://bgm.tv/subject/530511"
         }
       },
-      "description": "主人公炎条寺炎辉是就读于兔咲学园的二年级学生。\n喜欢胸部和兔女郎的主人公，在自己担任部长的“应用开发部”\n“欢迎来到让人怀孕的异世界兔女郎学园！（暂定）”\n这种美少女游戏，也就是俗称的黄油，进行着轻松且极密的开发。\n（表面上伪装成健全的社团活动，但实际上是挂名社团，真面目是“美少女游戏开发部”）\n然而，在兔咲学园的公开课参观当天，在调试中突然，\n和来到社团的青梅竹马、部员，以及参观日来到的母亲们一起\n转移到了正在开发的黄油中的异世界！\n\n转移的目的地是自己开发的美少女游戏的异世界尤里德拉希尔。\n学生、老师，甚至连学园理事长都是极品爆乳＋“全员兔女郎”\n简直是让下半身蹦蹦跳跳的兔女郎学园！\n\n后来查明，转移是学园方面进行的召唤。\n主人公作为“传说中伟大的老师”\n肩负起拯救兔女郎偏差值下降、濒临废校危机的学园的\n救世主的责任！\n对主人公进行技能搜索的学园理事长。\n这时，“超色情教育技能”发动了！\n\n通过性交来“教育”理事长的色情肉体！不对，是成功！\n而且发现，通过内射的精液，理事长的兔女郎偏差值和技能也飞跃式地提升了！\n这样就能拯救兔女郎偏差值在低空飞行的学园了！\n看着齐聚爆乳的兔女郎学生们和她们的母亲们，内心进一步源源不断地\n在下半身涌起的色情野心。\n如果有这个“超色情教育技能”，是不是就能征服……不，是性服学园乃至异世界呢？\n\n在下半身燃烧着异世界学园色情性服、母女性服野心的主人公。\n“我要把这个兔女郎学园的学生和母亲们都‘超色情教育’一番！”\n主人公的兔女郎学园性服野心开始了！",
+      "description": "主人公炎条寺炎辉（えんじょうじ　ほむら）是就读于兔咲学园（うさき がくえん）的二年级学生。\n\n喜欢胸部和兔女郎的主人公，在自己担任部长的\"应用开发部\"中，正悠闲且秘密地开发着名为《孕ませ異世界おっぱいバニー学園へようこそ！（仮）》的美少女游戏，也就是所谓的黄油。\n（表面上伪装成健全的社团活动，但实际上只是挂名社团，真面目是\"美少女游戏开发部\"）\n然而，在兔咲学园的公开课参观当日，调试中突然间，\n主人公与来到社团的青梅竹马、部员们，以及前来参观日的母亲们一起，\n被传送到了正在开发的黄油所在的异世界！\n\n传送的目的地正是自己开发的美少女游戏的异世界尤德拉萨尔。\n学生、老师，甚至连学园理事长全都拥有丰满爆乳＋\"全员兔女郎\"，\n简直就是一个让人下半身蹦蹦跳跳的兔女郎学园！\n\n之后查明，传送是学园方面进行的召唤。\n主人公作为\"传说中伟大的老师\"，\n肩负起拯救因兔女郎偏差值下降而濒临废校危机的学园的救世主职责！\n对主人公进行技能搜索的学园理事长。\n此时，\"色情教育技能\"发动了！\n\n通过性交来\"教育\"理事长的色情身材！不，是成功！\n并且发现，通过内射的精液，理事长的兔女郎偏差值与技能也出现了飞跃性的提升！\n这样一来就能拯救兔女郎偏差值低空飞行的学园了！\n看着爆乳齐聚的兔女郎学生们及其母亲们，下半身更是源源不断涌起色情的野心。\n只要有这个\"色情教育技能\"，说不定能征服……不，是性服学园乃至异世界？\n\n在异世界的学园色情性服、母女性服的野心让下半身热血沸腾的主人公。\n\"我要把这个胸部兔女郎学园的学生和母亲们'色情教育'个够！\"\n主人公的胸部兔女郎学园性服野心就此开始！",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/2756",
       "descriptionSourceName": "Bangumi（KUN 资料镜像）",
@@ -145668,10 +145750,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:00.563Z",
-          "nextAttemptAt": "2026-12-03T23:40:00.563Z",
+          "checkedAt": "2026-12-05T20:52:46.491Z",
+          "nextAttemptAt": "2027-01-04T20:52:46.491Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:00.563Z",
+          "lastSuccessAt": "2026-12-05T20:52:46.491Z",
           "matched": true
         }
       },
@@ -145740,7 +145822,7 @@
           "url": "https://bgm.tv/subject/569683",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4133",
-          "fetchedAt": "2026-11-03T23:40:01.416Z"
+          "fetchedAt": "2026-12-05T20:52:46.898Z"
         },
         "erogamescape": {
           "score": 55,
@@ -145750,7 +145832,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=39073",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4133",
-          "fetchedAt": "2026-11-03T23:40:01.416Z"
+          "fetchedAt": "2026-12-05T20:52:46.898Z"
         }
       },
       "community": {
@@ -145828,10 +145910,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:01.416Z",
-          "nextAttemptAt": "2026-12-03T23:40:01.416Z",
+          "checkedAt": "2026-12-05T20:52:46.898Z",
+          "nextAttemptAt": "2027-01-04T20:52:46.898Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:01.416Z",
+          "lastSuccessAt": "2026-12-05T20:52:46.898Z",
           "matched": true
         },
         "bangumi": {
@@ -145898,13 +145980,13 @@
         },
         "bangumi": {
           "score": 6.8,
-          "votes": 78,
+          "votes": 80,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/585782",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3859",
-          "fetchedAt": "2026-11-03T23:40:02.403Z"
+          "fetchedAt": "2026-12-05T20:52:47.489Z"
         },
         "erogamescape": {
           "score": 75,
@@ -145914,7 +145996,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=39358",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3859",
-          "fetchedAt": "2026-11-03T23:40:02.403Z"
+          "fetchedAt": "2026-12-05T20:52:47.489Z"
         }
       },
       "community": {
@@ -145986,10 +146068,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:02.403Z",
-          "nextAttemptAt": "2026-12-03T23:40:02.403Z",
+          "checkedAt": "2026-12-05T20:52:47.489Z",
+          "nextAttemptAt": "2027-01-04T20:52:47.489Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:02.403Z",
+          "lastSuccessAt": "2026-12-05T20:52:47.489Z",
           "matched": true
         },
         "bangumi": {
@@ -146058,13 +146140,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "votes": 142,
+          "votes": 148,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/644499",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/61101",
-          "fetchedAt": "2026-11-03T23:40:03.559Z"
+          "fetchedAt": "2026-12-05T20:52:47.995Z"
         },
         "erogamescape": {
           "score": 75,
@@ -146074,7 +146156,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=40723",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/61101",
-          "fetchedAt": "2026-11-03T23:40:03.559Z"
+          "fetchedAt": "2026-12-05T20:52:47.995Z"
         }
       },
       "community": {
@@ -146158,10 +146240,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:03.559Z",
-          "nextAttemptAt": "2026-12-03T23:40:03.559Z",
+          "checkedAt": "2026-12-05T20:52:47.995Z",
+          "nextAttemptAt": "2027-01-04T20:52:47.995Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:03.559Z",
+          "lastSuccessAt": "2026-12-05T20:52:47.995Z",
           "matched": true
         },
         "bangumi": {
@@ -146444,13 +146526,13 @@
         },
         "bangumi": {
           "score": 6.7,
-          "votes": 220,
+          "votes": 221,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/2345",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7334",
-          "fetchedAt": "2026-11-03T23:40:05.766Z"
+          "fetchedAt": "2026-12-05T20:52:48.536Z"
         },
         "erogamescape": {
           "score": 75,
@@ -146460,7 +146542,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=1347",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/7334",
-          "fetchedAt": "2026-11-03T23:40:05.766Z"
+          "fetchedAt": "2026-12-05T20:52:48.536Z"
         }
       },
       "community": {
@@ -146657,10 +146739,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:05.766Z",
-          "nextAttemptAt": "2026-12-03T23:40:05.766Z",
+          "checkedAt": "2026-12-05T20:52:48.536Z",
+          "nextAttemptAt": "2027-01-04T20:52:48.536Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:05.766Z",
+          "lastSuccessAt": "2026-12-05T20:52:48.536Z",
           "matched": true
         },
         "bangumi": {
@@ -146732,12 +146814,13 @@
         },
         "bangumi": {
           "score": 6.5,
-          "scale": 10,
           "votes": 55,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/12320",
-          "via": "原站",
-          "fetchedAt": "2026-12-04T08:15:05.217Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/4606",
+          "fetchedAt": "2026-12-05T20:52:49.871Z"
         },
         "erogamescape": {
           "score": 70,
@@ -146747,7 +146830,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=5918",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4606",
-          "fetchedAt": "2026-11-03T23:40:06.783Z"
+          "fetchedAt": "2026-12-05T20:52:49.871Z"
         }
       },
       "community": {
@@ -146770,7 +146853,7 @@
         "source": "https://vndb.org/v310"
       },
       "originalDescription": "While his parents are away working overseas our protagonist takes this opportunity to visit his childhood friend (and her twin sister). They live with their mother and are located pretty close to the high school he and the twins go to. So, seeing that he'd be living alone otherwise, they decide to have him live with them in the meantime. \n\nThere's also a prestigious all-female school nearby; this being the case, several students/teachers live in the same neighborhood as the protagonist's childhood friend; thus the rarely seen male presence begins a bit of an uproar as awkward, hormone-charged interactions begin.",
-      "description": "今年春天决定入读“将星学园”的静真(静真)，\n\n比起跟随父母，选择了在学园的新生活。\n\n熟人是小时候见过几次面的人类“巴(巴)”一家。\n\n与静真同岁的双胞胎女儿“有希奈(有希奈)”和“真纪奈(真纪奈)”，以及母亲，一家三口。\n\n她们的家离学园很近，而且是一座大宅邸。\n\n宅邸里除了这三人之外，还有寄宿的少女们。\n\n在附近的女子大学上学的精灵“凛(凛)”，以及虽然年纪小但跳级成为静真他们前辈的狼人“库库尔(ククル)”，\n\n以及住在隔壁宅邸的同岁人类少女“缇塔(ティータ)”。\n\n被她们围绕着，静真将成为宅邸里第一个男性寄宿生住下。\n\n无论是在家还是在学园都与女性们产生深厚交集的静真，却是个认真且死板的人。\n\n至今为止既没有和女孩子交往过，甚至连女性朋友都几乎没有的纯情少年。\n\n跨越因同居而发生的各种事件，不久后将与一个特别的对象变得亲密起来。\n\n在那里等待着的是祝福，还是说……。\n\n年幼的恋爱相互触碰，相互认可，成长为成人的爱。\n\n这是这样一个，甜蜜而温柔的恋爱故事。",
+      "description": "今年春天已决定入学「将星学园」的静真，\n\n比起跟随父母，选择了在学园里的新生活。\n\n熟人是他小时候见过几次面的人类「巴」一家。\n\n与静真同岁的双胞胎女儿「有希奈」和「真纪奈」，以及母亲，一家三口。\n\n她们的家离学园很近，而且是一座大宅邸。\n\n宅邸里除了这三人之外，还住着几位寄宿的少女。\n\n在附近女子大学上学的精灵族「凛」，以及年纪虽小却跳级成为静真等人的学姐的狼人「库库尔」。\n\n还有住在隔壁宅邸、与静真同岁的人类少女「蒂塔」。\n\n被她们环绕着，静真将成为宅邸里第一位男性寄宿人。\n\n无论是在家中还是学园，静真都与女性们产生深深的交集，然而他为人认真且一板一眼。\n\n至今为止既没有和女孩交往过，甚至连女性朋友都几乎没有过的纯情少年。\n\n跨越因同居而发生的种种事件，他终将与一位特别的对象变得亲密起来。\n\n等待在前方的是祝福，还是……\n\n年幼的恋情相互触碰、彼此认可，成长为成熟的爱。\n\n这是这样一段甜蜜而温柔的恋爱故事。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/4606",
       "staff": [
@@ -146890,10 +146973,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:06.783Z",
-          "nextAttemptAt": "2026-12-03T23:40:06.783Z",
+          "checkedAt": "2026-12-05T20:52:49.871Z",
+          "nextAttemptAt": "2027-01-04T20:52:49.871Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:06.783Z",
+          "lastSuccessAt": "2026-12-05T20:52:49.871Z",
           "matched": true
         },
         "bangumi": {
@@ -146974,13 +147057,13 @@
         },
         "bangumi": {
           "score": 7,
-          "votes": 48,
+          "votes": 49,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/6968",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5187",
-          "fetchedAt": "2026-11-03T23:40:07.825Z"
+          "fetchedAt": "2026-12-05T20:52:50.161Z"
         },
         "erogamescape": {
           "score": 80,
@@ -146990,7 +147073,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=8036",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5187",
-          "fetchedAt": "2026-11-03T23:40:07.825Z"
+          "fetchedAt": "2026-12-05T20:52:50.161Z"
         }
       },
       "community": {
@@ -147165,10 +147248,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:07.825Z",
-          "nextAttemptAt": "2026-12-03T23:40:07.825Z",
+          "checkedAt": "2026-12-05T20:52:50.161Z",
+          "nextAttemptAt": "2027-01-04T20:52:50.161Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:07.825Z",
+          "lastSuccessAt": "2026-12-05T20:52:50.161Z",
           "matched": true
         },
         "bangumi": {
@@ -147236,14 +147319,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 7.1,
-          "votes": 36,
+          "score": 7,
+          "votes": 37,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/6969",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5186",
-          "fetchedAt": "2026-11-03T23:40:08.690Z"
+          "fetchedAt": "2026-12-05T20:52:50.627Z"
         },
         "erogamescape": {
           "score": 75,
@@ -147253,7 +147336,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7452",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/5186",
-          "fetchedAt": "2026-11-03T23:40:08.690Z"
+          "fetchedAt": "2026-12-05T20:52:50.627Z"
         }
       },
       "community": {
@@ -147399,10 +147482,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:08.690Z",
-          "nextAttemptAt": "2026-12-03T23:40:08.690Z",
+          "checkedAt": "2026-12-05T20:52:50.627Z",
+          "nextAttemptAt": "2027-01-04T20:52:50.627Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:08.690Z",
+          "lastSuccessAt": "2026-12-05T20:52:50.627Z",
           "matched": true
         },
         "bangumi": {
@@ -147477,7 +147560,7 @@
           "url": "https://bgm.tv/subject/43337",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6507",
-          "fetchedAt": "2026-11-03T23:40:09.692Z"
+          "fetchedAt": "2026-12-05T20:52:51.133Z"
         },
         "erogamescape": {
           "score": 70,
@@ -147487,7 +147570,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=9124",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/6507",
-          "fetchedAt": "2026-11-03T23:40:09.692Z"
+          "fetchedAt": "2026-12-05T20:52:51.133Z"
         }
       },
       "community": {
@@ -147638,10 +147721,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:09.693Z",
-          "nextAttemptAt": "2026-12-03T23:40:09.693Z",
+          "checkedAt": "2026-12-05T20:52:51.133Z",
+          "nextAttemptAt": "2027-01-04T20:52:51.133Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:09.693Z",
+          "lastSuccessAt": "2026-12-05T20:52:51.133Z",
           "matched": true
         },
         "bangumi": {
@@ -147720,12 +147803,13 @@
         },
         "bangumi": {
           "score": 7.1,
-          "scale": 10,
           "votes": 491,
+          "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/7979",
-          "via": "原站",
-          "fetchedAt": "2026-12-02T03:39:06.186Z"
+          "via": "KUN 评分快照",
+          "viaUrl": "https://www.kungal.com/galgame/3099",
+          "fetchedAt": "2026-12-05T20:52:51.774Z"
         },
         "erogamescape": {
           "score": 85,
@@ -147735,7 +147819,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=17462",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/3099",
-          "fetchedAt": "2026-11-03T23:40:10.869Z"
+          "fetchedAt": "2026-12-05T20:52:51.774Z"
         }
       },
       "community": {
@@ -147899,10 +147983,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:10.869Z",
-          "nextAttemptAt": "2026-12-03T23:40:10.869Z",
+          "checkedAt": "2026-12-05T20:52:51.774Z",
+          "nextAttemptAt": "2027-01-04T20:52:51.774Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:10.869Z",
+          "lastSuccessAt": "2026-12-05T20:52:51.774Z",
           "matched": true
         }
       },
@@ -147978,7 +148062,7 @@
           "url": "https://bgm.tv/subject/90584",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9804",
-          "fetchedAt": "2026-11-03T23:40:11.573Z"
+          "fetchedAt": "2026-12-05T20:52:52.255Z"
         },
         "erogamescape": {
           "score": 67,
@@ -147988,7 +148072,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=700",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9804",
-          "fetchedAt": "2026-11-03T23:40:11.573Z"
+          "fetchedAt": "2026-12-05T20:52:52.255Z"
         }
       },
       "community": {
@@ -148011,7 +148095,7 @@
         "source": "https://vndb.org/v927"
       },
       "originalDescription": "That winter, and those women he met...",
-      "description": "随处可见的学生主人公。随处可见的街道。 今天也一如既往地和青梅竹马的女主角一起去上学。 ・・那样的，随处可见的主人公结识各种女孩子，发展出各种各样的故事。 ・・就是描写这种日常的作品。",
+      "description": "随处可见的学生主人公。随处可见的街道。今天也一如既往地，和青梅竹马的女主角一起上学。……这样的，随处可见的主人公结识各种各样的女孩子，发展出各种各样的故事。……就是一部描写了这种日常的作品。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/9804",
       "staff": [
@@ -148116,10 +148200,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:11.573Z",
-          "nextAttemptAt": "2026-12-03T23:40:11.573Z",
+          "checkedAt": "2026-12-05T20:52:52.255Z",
+          "nextAttemptAt": "2027-01-04T20:52:52.255Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:11.573Z",
+          "lastSuccessAt": "2026-12-05T20:52:52.255Z",
           "matched": true
         },
         "bangumi": {
@@ -148193,7 +148277,7 @@
           "url": "https://bgm.tv/subject/115355",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9813",
-          "fetchedAt": "2026-11-03T23:40:12.739Z"
+          "fetchedAt": "2026-12-05T20:52:52.860Z"
         },
         "erogamescape": {
           "score": 70,
@@ -148203,7 +148287,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=3935",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/9813",
-          "fetchedAt": "2026-11-03T23:40:12.739Z"
+          "fetchedAt": "2026-12-05T20:52:52.860Z"
         }
       },
       "community": {
@@ -148310,10 +148394,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:12.739Z",
-          "nextAttemptAt": "2026-12-03T23:40:12.739Z",
+          "checkedAt": "2026-12-05T20:52:52.860Z",
+          "nextAttemptAt": "2027-01-04T20:52:52.860Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:12.739Z",
+          "lastSuccessAt": "2026-12-05T20:52:52.860Z",
           "matched": true
         },
         "bangumi": {
@@ -148385,7 +148469,7 @@
           "url": "https://bgm.tv/subject/1327",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4351",
-          "fetchedAt": "2026-11-03T23:40:13.942Z"
+          "fetchedAt": "2026-12-05T20:52:53.394Z"
         },
         "erogamescape": {
           "score": 80,
@@ -148395,7 +148479,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=7302",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/4351",
-          "fetchedAt": "2026-11-03T23:40:13.942Z"
+          "fetchedAt": "2026-12-05T20:52:53.394Z"
         }
       },
       "community": {
@@ -148419,7 +148503,7 @@
         "source": "https://vndb.org/r2406"
       },
       "originalDescription": "Ohno Akito is a military otaku. Akito dropped out of school a year ago and is now camping on a small island off Okinawa, where he went in the forlorn hope that the American military presence would give him a chance to play with real guns. He's unexpectedly approached by a foreigner girl, Shizuka, who tells him he's in a restricted area. That night, Akito sees a B-2 stealth bomber flying overhead, and realizes something is happening that shouldn't be. The next day, as he's trying to break into Kadena Air Base to get a closer look at the B-2, he runs into Shizuka again...\n\nThe story is told from 2 perspectives: Kurou, a super-spy from the prestigious Bettou-Izumi-Scarlett family, and Akito. The former wields knowledge, strength, and great political power, while the latter was just a normal high school guy. But their differing views on the world and how they themselves change is one of the main reasons that the story’s interesting. Scarlett is just a simple little story about 2 people, their different worlds, and the people they love.",
-      "description": "猫猫社的第10部作品。事先已宣告本作之后，猫猫社将停止活动。因此，本作与以往《White 〜セツナサのカケラ〜》《みずいろ》《ラムネ》等作品中可见的“以普通小镇为舞台的普通故事”划清了界限，成为了一部与众不同的作品。\n\n作品的主题是“日常与非日常”。对猫猫社此前一直坚持的“日常”给出了结论。即：“既不是出现剑、魔法或机器人的故事，也不是以普通小镇为舞台的普通故事。目标是打造成熟稳重的娱乐作品。”\n\n故事的舞台是现代社会。聚焦于被称为所谓谍报员或间谍等，为了让自身所属的国家在国际上占据优势，而在黑社会暗中活跃的职业。然而，几乎没有像007系列等作品中那种枪支与暴力起决定性作用的情节，反而是设定了被称为“高级谍报家”的一族，他们认为“杀掉比放任不管要麻烦得多”，并以驱使他们进行阴谋策略为主线。\n\n此外，对于该公司来说比较罕见的是，男性角色也有语音。\n\n另外，本游戏的OP主题曲《Escarlata》是意为斯嘉丽的西班牙语。歌词中完全没有日语或英语的部分，全部用西班牙语演唱。",
+      "description": "猫猫社的第10部作品。猫猫社事先宣告将在本作之后停止活动。因此，本作与以往在《White 〜セツナサのカケラ〜》《みずいろ》《ラムネ》等作品中可见的“以普通小镇为舞台的普通故事”划清了界限，成为了一部截然不同的作品。\n\n作品的主题是“日常与非日常”。对猫猫社此前一直坚持的“日常”给出了结论。即：“既非出现剑、魔法与机器人的故事，但也并非以普通小镇为舞台的普通故事。旨在打造一部深沉的娱乐作品。”\n\n故事的舞台是现代社会。聚焦于被称为所谓情报员或间谍、为了让自身所属的国家在国际上占据优势而在黑社会暗中活跃的职业。然而，几乎没有像007系列等作品中那种枪支与暴力说了算的情节发展，反而是设定了一个被称为“高级情报家”的家族，他们被认为“杀掉比放任不管要麻烦得多”，故事以操纵他们所引发的阴谋策略为主。\n\n此外，本游戏的OP主题曲《Escarlata》是意为斯嘉丽的西班牙语。歌词中完全没有日语或英语的部分，全部以西班牙语演唱。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://www.kungal.com/galgame/4351",
       "staff": [
@@ -148565,10 +148649,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:13.943Z",
-          "nextAttemptAt": "2026-12-03T23:40:13.943Z",
+          "checkedAt": "2026-12-05T20:52:53.394Z",
+          "nextAttemptAt": "2027-01-04T20:52:53.394Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:13.943Z",
+          "lastSuccessAt": "2026-12-05T20:52:53.394Z",
           "matched": true
         },
         "bangumi": {
@@ -148637,14 +148721,14 @@
           "fetchedAt": "2026-12-02T03:30:57.049Z"
         },
         "bangumi": {
-          "score": 6.7,
+          "score": 6.6,
           "votes": 179,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/7980",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/166",
-          "fetchedAt": "2026-11-03T23:40:14.792Z"
+          "fetchedAt": "2026-12-05T20:52:53.874Z"
         },
         "erogamescape": {
           "score": 74,
@@ -148654,7 +148738,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=2798",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/166",
-          "fetchedAt": "2026-11-03T23:40:14.792Z"
+          "fetchedAt": "2026-12-05T20:52:53.874Z"
         }
       },
       "community": {
@@ -148803,10 +148887,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:14.792Z",
-          "nextAttemptAt": "2026-12-03T23:40:14.792Z",
+          "checkedAt": "2026-12-05T20:52:53.874Z",
+          "nextAttemptAt": "2027-01-04T20:52:53.874Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:14.792Z",
+          "lastSuccessAt": "2026-12-05T20:52:53.874Z",
           "matched": true
         },
         "bangumi": {
@@ -148879,13 +148963,13 @@
         },
         "bangumi": {
           "score": 6.6,
-          "votes": 216,
+          "votes": 217,
           "scale": 10,
           "metric": "站点评分",
           "url": "https://bgm.tv/subject/114064",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/216",
-          "fetchedAt": "2026-11-03T23:40:15.675Z"
+          "fetchedAt": "2026-12-05T20:52:54.371Z"
         },
         "erogamescape": {
           "score": 72,
@@ -148895,7 +148979,7 @@
           "url": "https://erogamescape.dyndns.org/~ap2/ero/toukei_kaiseki/game.php?game=12065",
           "via": "KUN 评分快照",
           "viaUrl": "https://www.kungal.com/galgame/216",
-          "fetchedAt": "2026-11-03T23:40:15.675Z"
+          "fetchedAt": "2026-12-05T20:52:54.371Z"
         }
       },
       "community": {
@@ -149011,10 +149095,10 @@
         },
         "community": {
           "status": "success",
-          "checkedAt": "2026-11-03T23:40:15.675Z",
-          "nextAttemptAt": "2026-12-03T23:40:15.675Z",
+          "checkedAt": "2026-12-05T20:52:54.371Z",
+          "nextAttemptAt": "2027-01-04T20:52:54.371Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-03T23:40:15.675Z",
+          "lastSuccessAt": "2026-12-05T20:52:54.371Z",
           "matched": true
         },
         "bangumi": {
@@ -224723,8 +224807,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:03.093Z",
-          "nextAttemptAt": "2026-12-03T14:49:03.093Z",
+          "checkedAt": "2026-12-05T21:08:56.056Z",
+          "nextAttemptAt": "2027-01-04T21:08:56.056Z",
           "failures": 0
         },
         "community": {
@@ -224898,8 +224982,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:04.793Z",
-          "nextAttemptAt": "2026-12-03T14:49:04.793Z",
+          "checkedAt": "2026-12-05T21:08:57.203Z",
+          "nextAttemptAt": "2027-01-04T21:08:57.203Z",
           "failures": 0
         },
         "community": {
@@ -225074,8 +225158,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:06.493Z",
-          "nextAttemptAt": "2026-12-03T14:49:06.493Z",
+          "checkedAt": "2026-12-05T21:08:58.904Z",
+          "nextAttemptAt": "2027-01-04T21:08:58.904Z",
           "failures": 0
         },
         "community": {
@@ -225230,8 +225314,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:08.195Z",
-          "nextAttemptAt": "2026-12-03T14:49:08.195Z",
+          "checkedAt": "2026-12-05T21:09:00.602Z",
+          "nextAttemptAt": "2027-01-04T21:09:00.602Z",
           "failures": 0
         },
         "community": {
@@ -225421,8 +225505,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:09.899Z",
-          "nextAttemptAt": "2026-12-03T14:49:09.899Z",
+          "checkedAt": "2026-12-05T21:09:02.303Z",
+          "nextAttemptAt": "2027-01-04T21:09:02.303Z",
           "failures": 0
         },
         "community": {
@@ -225758,8 +225842,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:13.299Z",
-          "nextAttemptAt": "2026-12-03T14:49:13.299Z",
+          "checkedAt": "2026-12-05T21:09:04.005Z",
+          "nextAttemptAt": "2027-01-04T21:09:04.005Z",
           "failures": 0
         },
         "community": {
@@ -226321,8 +226405,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:14.999Z",
-          "nextAttemptAt": "2026-12-03T14:49:14.999Z",
+          "checkedAt": "2026-12-05T21:09:05.709Z",
+          "nextAttemptAt": "2027-01-04T21:09:05.709Z",
           "failures": 0
         },
         "community": {
@@ -226676,8 +226760,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:16.700Z",
-          "nextAttemptAt": "2026-12-03T14:49:16.700Z",
+          "checkedAt": "2026-12-05T21:09:07.404Z",
+          "nextAttemptAt": "2027-01-04T21:09:07.404Z",
           "failures": 0
         },
         "community": {
@@ -226986,8 +227070,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:18.402Z",
-          "nextAttemptAt": "2026-12-03T14:49:18.402Z",
+          "checkedAt": "2026-12-05T21:09:09.106Z",
+          "nextAttemptAt": "2027-01-04T21:09:09.106Z",
           "failures": 0
         },
         "community": {
@@ -227158,8 +227242,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:20.101Z",
-          "nextAttemptAt": "2026-12-03T14:49:20.101Z",
+          "checkedAt": "2026-12-05T21:09:10.807Z",
+          "nextAttemptAt": "2027-01-04T21:09:10.807Z",
           "failures": 0
         },
         "community": {
@@ -227279,8 +227363,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:21.802Z",
-          "nextAttemptAt": "2026-12-03T14:49:21.802Z",
+          "checkedAt": "2026-12-05T21:09:12.509Z",
+          "nextAttemptAt": "2027-01-04T21:09:12.509Z",
           "failures": 0
         },
         "community": {
@@ -227678,8 +227762,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:25.206Z",
-          "nextAttemptAt": "2026-12-03T14:49:25.206Z",
+          "checkedAt": "2026-12-05T21:09:14.208Z",
+          "nextAttemptAt": "2027-01-04T21:09:14.208Z",
           "failures": 0
         },
         "community": {
@@ -227818,8 +227902,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:26.906Z",
-          "nextAttemptAt": "2026-12-03T14:49:26.906Z",
+          "checkedAt": "2026-12-05T21:09:15.910Z",
+          "nextAttemptAt": "2027-01-04T21:09:15.910Z",
           "failures": 0
         },
         "community": {
@@ -227938,8 +228022,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:28.610Z",
-          "nextAttemptAt": "2026-12-03T14:49:28.610Z",
+          "checkedAt": "2026-12-05T21:09:17.610Z",
+          "nextAttemptAt": "2027-01-04T21:09:17.610Z",
           "failures": 0
         },
         "community": {
@@ -228058,8 +228142,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:30.304Z",
-          "nextAttemptAt": "2026-12-03T14:49:30.304Z",
+          "checkedAt": "2026-12-05T21:09:19.311Z",
+          "nextAttemptAt": "2027-01-04T21:09:19.311Z",
           "failures": 0
         },
         "community": {
@@ -228547,8 +228631,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:32.006Z",
-          "nextAttemptAt": "2026-12-03T14:49:32.006Z",
+          "checkedAt": "2026-12-05T21:09:21.013Z",
+          "nextAttemptAt": "2027-01-04T21:09:21.013Z",
           "failures": 0
         },
         "community": {
@@ -228740,8 +228824,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T14:49:33.706Z",
-          "nextAttemptAt": "2026-12-03T14:49:33.706Z",
+          "checkedAt": "2026-12-05T21:09:22.712Z",
+          "nextAttemptAt": "2027-01-04T21:09:22.712Z",
           "failures": 0
         },
         "community": {
@@ -228909,8 +228993,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:46.480Z",
-          "nextAttemptAt": "2026-12-03T23:47:46.480Z",
+          "checkedAt": "2026-12-05T21:09:24.411Z",
+          "nextAttemptAt": "2027-01-04T21:09:24.411Z",
           "failures": 0
         },
         "community": {
@@ -229327,8 +229411,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:47.495Z",
-          "nextAttemptAt": "2026-12-03T23:47:47.495Z",
+          "checkedAt": "2026-12-05T21:09:26.112Z",
+          "nextAttemptAt": "2027-01-04T21:09:26.112Z",
           "failures": 0
         },
         "community": {
@@ -229511,8 +229595,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:49.197Z",
-          "nextAttemptAt": "2026-12-03T23:47:49.197Z",
+          "checkedAt": "2026-12-05T21:09:27.811Z",
+          "nextAttemptAt": "2027-01-04T21:09:27.811Z",
           "failures": 0
         },
         "community": {
@@ -229904,8 +229988,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:50.896Z",
-          "nextAttemptAt": "2026-12-03T23:47:50.896Z",
+          "checkedAt": "2026-12-05T21:09:29.512Z",
+          "nextAttemptAt": "2027-01-04T21:09:29.512Z",
           "failures": 0
         },
         "community": {
@@ -230073,8 +230157,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:52.598Z",
-          "nextAttemptAt": "2026-12-03T23:47:52.598Z",
+          "checkedAt": "2026-12-05T21:09:31.220Z",
+          "nextAttemptAt": "2027-01-04T21:09:31.220Z",
           "failures": 0
         },
         "community": {
@@ -230696,8 +230780,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:55.998Z",
-          "nextAttemptAt": "2026-12-03T23:47:55.998Z",
+          "checkedAt": "2026-12-05T21:09:32.912Z",
+          "nextAttemptAt": "2027-01-04T21:09:32.912Z",
           "failures": 0
         },
         "community": {
@@ -231070,8 +231154,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:57.700Z",
-          "nextAttemptAt": "2026-12-03T23:47:57.700Z",
+          "checkedAt": "2026-12-05T21:09:34.615Z",
+          "nextAttemptAt": "2027-01-04T21:09:34.615Z",
           "failures": 0
         },
         "community": {
@@ -231275,8 +231359,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:47:59.401Z",
-          "nextAttemptAt": "2026-12-03T23:47:59.401Z",
+          "checkedAt": "2026-12-05T21:09:36.314Z",
+          "nextAttemptAt": "2027-01-04T21:09:36.314Z",
           "failures": 0
         },
         "community": {
@@ -231443,8 +231527,8 @@
         },
         "cover": {
           "status": "unavailable",
-          "checkedAt": "2026-11-03T23:48:01.102Z",
-          "nextAttemptAt": "2026-12-03T23:48:01.102Z",
+          "checkedAt": "2026-12-05T21:09:38.017Z",
+          "nextAttemptAt": "2027-01-04T21:09:38.017Z",
           "failures": 0
         },
         "community": {
@@ -452894,10 +452978,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:27:34.428Z",
-          "nextAttemptAt": "2026-12-05T20:27:34.428Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:27:34.428Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -453229,10 +453313,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:27:37.825Z",
-          "nextAttemptAt": "2026-12-05T20:27:37.825Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:27:37.825Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -455350,10 +455434,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:27:56.533Z",
-          "nextAttemptAt": "2026-12-05T20:27:56.533Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:27:56.533Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -455712,10 +455796,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:27:59.934Z",
-          "nextAttemptAt": "2026-12-05T20:27:59.934Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:27:59.934Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -456187,10 +456271,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:28:05.035Z",
-          "nextAttemptAt": "2026-12-05T20:28:05.035Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:28:05.035Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -462002,10 +462086,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:29:03.104Z",
-          "nextAttemptAt": "2026-12-05T20:29:03.104Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:29:03.104Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -463776,10 +463860,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:29:18.154Z",
-          "nextAttemptAt": "2026-12-05T20:29:18.154Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:29:18.154Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -464129,10 +464213,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:29:21.557Z",
-          "nextAttemptAt": "2026-12-05T20:29:21.557Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:29:21.557Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
@@ -464308,10 +464392,10 @@
         },
         "cover": {
           "status": "success",
-          "checkedAt": "2026-11-05T20:29:23.255Z",
-          "nextAttemptAt": "2026-12-05T20:29:23.255Z",
+          "checkedAt": "2026-12-05T21:08:55.373Z",
+          "nextAttemptAt": "2027-01-04T21:08:55.373Z",
           "failures": 0,
-          "lastSuccessAt": "2026-11-05T20:29:23.255Z"
+          "lastSuccessAt": "2026-12-05T21:08:55.373Z"
         },
         "community": {
           "status": "success",
