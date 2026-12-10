@@ -29229,7 +29229,7 @@
             "弥赛亚"
           ],
           "released": "2006-08-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1612/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无封面</span>メサイア</span></div><h3>メサイア</h3><p>CORE-DUSK</p><div class=\"card-heat muted\">2006-08-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1612/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/85/92585.jpg\" data-cover-full=\"https://t.vndb.org/cv/85/92585.jpg\" alt=\"メサイア封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>メサイア</h3><p>CORE-DUSK</p><div class=\"card-heat muted\">2006-08-25</div></a></article>"
         },
         {
           "name": "メサイア～パラノイア∞パラドックス",
@@ -33292,7 +33292,7 @@
             "유작"
           ],
           "released": "1995-08-25",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2340/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/49/43949.jpg\" alt=\"遗作封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>遗作</h3><p>elf</p><div class=\"card-heat muted\">1995-08-25</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v2340/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/22/142722.jpg\" data-cover-full=\"https://t.vndb.org/cv/22/142722.jpg\" alt=\"遗作封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>遗作</h3><p>elf</p><div class=\"card-heat muted\">1995-08-25</div></a></article>"
         },
         {
           "name": "Obey Me!",
