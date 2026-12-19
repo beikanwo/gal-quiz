@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T05:57:37.594Z",
+  "updatedAt": "2026-12-19T12:47:53.611Z",
   "works": {
     "v69315": {
       "id": "v69315",
@@ -16973,9 +16973,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:42:24.719Z",
-          "nextAttemptAt": "2026-12-19T06:02:24.719Z",
-          "failures": 3,
+          "checkedAt": "2026-12-19T12:44:29.559Z",
+          "nextAttemptAt": "2026-12-19T13:24:29.559Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-18T07:55:58.289Z",
           "reason": "http_404"
         },
@@ -17352,9 +17352,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:42:31.193Z",
-          "nextAttemptAt": "2026-12-19T06:02:31.193Z",
-          "failures": 3,
+          "checkedAt": "2026-12-19T12:44:30.202Z",
+          "nextAttemptAt": "2026-12-19T13:24:30.202Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-18T07:55:59.594Z",
           "reason": "http_404"
         },
@@ -25745,9 +25745,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T22:26:56.912Z",
-          "nextAttemptAt": "2026-12-19T09:06:56.912Z",
-          "failures": 8,
+          "checkedAt": "2026-12-19T12:44:30.812Z",
+          "nextAttemptAt": "2026-12-20T10:04:30.812Z",
+          "failures": 9,
           "lastSuccessAt": "2026-11-16T07:14:59.504Z",
           "reason": "http_404"
         },
@@ -160365,9 +160365,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:04.160Z",
-          "nextAttemptAt": "2026-12-19T10:41:04.160Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:44:31.427Z",
+          "nextAttemptAt": "2026-12-20T10:04:31.427Z",
+          "failures": 11,
           "lastSuccessAt": "2026-11-11T07:11:19.051Z",
           "reason": "http_404"
         }
@@ -161963,9 +161963,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T22:31:22.203Z",
-          "nextAttemptAt": "2026-12-19T09:11:22.203Z",
-          "failures": 8,
+          "checkedAt": "2026-12-19T12:44:32.031Z",
+          "nextAttemptAt": "2026-12-20T10:04:32.031Z",
+          "failures": 9,
           "lastSuccessAt": "2026-11-16T07:19:08.593Z",
           "reason": "http_404"
         },
@@ -184325,9 +184325,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:42:32.507Z",
-          "nextAttemptAt": "2026-12-19T08:22:32.507Z",
-          "failures": 6,
+          "checkedAt": "2026-12-19T12:44:32.639Z",
+          "nextAttemptAt": "2026-12-19T18:04:32.639Z",
+          "failures": 7,
           "lastSuccessAt": "2026-11-17T08:36:12.124Z",
           "reason": "http_404"
         }
@@ -187040,9 +187040,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:42:33.925Z",
-          "nextAttemptAt": "2026-12-19T06:02:33.925Z",
-          "failures": 3,
+          "checkedAt": "2026-12-19T12:44:35.319Z",
+          "nextAttemptAt": "2026-12-19T13:24:35.319Z",
+          "failures": 4,
           "lastSuccessAt": "2026-11-18T08:02:05.507Z",
           "reason": "http_404"
         }
@@ -265040,9 +265040,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:08.748Z",
-          "nextAttemptAt": "2026-12-19T10:41:08.748Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:35.920Z",
+          "nextAttemptAt": "2026-12-20T10:04:35.920Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-12T07:54:10.868Z",
           "reason": "http_404"
         },
@@ -267224,9 +267224,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:09.353Z",
-          "nextAttemptAt": "2026-12-19T10:41:09.353Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:36.518Z",
+          "nextAttemptAt": "2026-12-20T10:04:36.518Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-12T07:54:15.614Z",
           "reason": "http_404"
         }
@@ -270361,9 +270361,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:10.292Z",
-          "nextAttemptAt": "2026-12-19T10:41:10.292Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:44:37.154Z",
+          "nextAttemptAt": "2026-12-20T10:04:37.154Z",
+          "failures": 11,
           "lastSuccessAt": "2026-11-09T22:50:08.082Z",
           "reason": "http_404"
         }
@@ -276922,9 +276922,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:10.898Z",
-          "nextAttemptAt": "2026-12-19T10:41:10.898Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:38.140Z",
+          "nextAttemptAt": "2026-12-20T10:04:38.140Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-12T07:54:38.338Z",
           "reason": "http_404"
         }
@@ -279016,9 +279016,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:11.531Z",
-          "nextAttemptAt": "2026-12-19T10:41:11.531Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:38.739Z",
+          "nextAttemptAt": "2026-12-20T10:04:38.739Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-12T07:54:43.723Z",
           "reason": "http_404"
         }
@@ -280715,9 +280715,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:12.198Z",
-          "nextAttemptAt": "2026-12-19T10:41:12.198Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:39.339Z",
+          "nextAttemptAt": "2026-12-20T10:04:39.339Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-12T07:54:47.818Z",
           "reason": "http_404"
         },
@@ -338576,9 +338576,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:12.797Z",
-          "nextAttemptAt": "2026-12-19T10:41:12.797Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:44:39.936Z",
+          "nextAttemptAt": "2026-12-20T10:04:39.936Z",
+          "failures": 11,
           "lastSuccessAt": "2026-11-09T07:17:25.034Z",
           "reason": "http_404"
         }
@@ -426594,9 +426594,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:13.419Z",
-          "nextAttemptAt": "2026-12-19T10:41:13.419Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:44:40.535Z",
+          "nextAttemptAt": "2026-12-20T10:04:40.535Z",
+          "failures": 11,
           "lastSuccessAt": "2026-11-08T22:41:41.006Z",
           "reason": "http_404"
         }
@@ -437863,9 +437863,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:14.030Z",
-          "nextAttemptAt": "2026-12-19T10:41:14.030Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:41.136Z",
+          "nextAttemptAt": "2026-12-20T10:04:41.136Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-11T07:19:48.278Z",
           "reason": "http_404"
         },
@@ -445208,9 +445208,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:14.660Z",
-          "nextAttemptAt": "2026-12-19T10:41:14.660Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:44:41.733Z",
+          "nextAttemptAt": "2026-12-20T10:04:41.733Z",
+          "failures": 11,
           "lastSuccessAt": "2026-11-09T07:21:46.757Z",
           "reason": "http_404"
         }
@@ -464089,9 +464089,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:51:10.279Z",
-          "nextAttemptAt": "2026-12-19T11:11:10.279Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:44:42.358Z",
+          "nextAttemptAt": "2026-12-19T23:24:42.358Z",
+          "failures": 8,
           "lastSuccessAt": "2026-11-16T22:33:09.846Z",
           "reason": "http_404"
         }
@@ -496532,9 +496532,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:19.921Z",
-          "nextAttemptAt": "2026-12-19T10:41:19.921Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:44:42.953Z",
+          "nextAttemptAt": "2026-12-20T10:04:42.953Z",
+          "failures": 10,
           "lastSuccessAt": "2026-11-11T07:06:09.573Z",
           "reason": "http_404"
         },
@@ -622300,9 +622300,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T22:37:24.447Z",
-          "nextAttemptAt": "2026-12-19T09:17:24.447Z",
-          "failures": 8,
+          "checkedAt": "2026-12-19T12:44:43.566Z",
+          "nextAttemptAt": "2026-12-20T10:04:43.566Z",
+          "failures": 9,
           "lastSuccessAt": "2026-11-13T20:14:30.026Z",
           "reason": "http_404"
         }
@@ -647375,9 +647375,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:21.142Z",
-          "nextAttemptAt": "2026-12-19T10:41:21.142Z",
-          "failures": 24,
+          "checkedAt": "2026-12-19T12:44:44.506Z",
+          "nextAttemptAt": "2026-12-20T10:04:44.506Z",
+          "failures": 25,
           "reason": "http_404"
         }
       },
@@ -647546,9 +647546,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:21.752Z",
-          "nextAttemptAt": "2026-12-19T10:41:21.752Z",
-          "failures": 24,
+          "checkedAt": "2026-12-19T12:44:45.107Z",
+          "nextAttemptAt": "2026-12-20T10:04:45.107Z",
+          "failures": 25,
           "reason": "http_404"
         }
       },
@@ -647738,9 +647738,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:22.402Z",
-          "nextAttemptAt": "2026-12-19T10:41:22.402Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:45.704Z",
+          "nextAttemptAt": "2026-12-20T10:04:45.704Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -647906,9 +647906,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:23.015Z",
-          "nextAttemptAt": "2026-12-19T10:41:23.015Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:46.308Z",
+          "nextAttemptAt": "2026-12-20T10:04:46.308Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648019,9 +648019,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:23.629Z",
-          "nextAttemptAt": "2026-12-19T10:41:23.629Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:46.907Z",
+          "nextAttemptAt": "2026-12-20T10:04:46.907Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648155,9 +648155,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:24.246Z",
-          "nextAttemptAt": "2026-12-19T10:41:24.246Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:47.507Z",
+          "nextAttemptAt": "2026-12-20T10:04:47.507Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648324,9 +648324,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:24.858Z",
-          "nextAttemptAt": "2026-12-19T10:41:24.858Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:48.104Z",
+          "nextAttemptAt": "2026-12-20T10:04:48.104Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648522,9 +648522,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:25.467Z",
-          "nextAttemptAt": "2026-12-19T10:41:25.467Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:48.718Z",
+          "nextAttemptAt": "2026-12-20T10:04:48.718Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648673,9 +648673,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:26.376Z",
-          "nextAttemptAt": "2026-12-19T10:41:26.376Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:49.318Z",
+          "nextAttemptAt": "2026-12-20T10:04:49.318Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648852,9 +648852,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:26.986Z",
-          "nextAttemptAt": "2026-12-19T10:41:26.986Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:49.917Z",
+          "nextAttemptAt": "2026-12-20T10:04:49.917Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -648983,9 +648983,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:27.626Z",
-          "nextAttemptAt": "2026-12-19T10:41:27.626Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:50.846Z",
+          "nextAttemptAt": "2026-12-20T10:04:50.846Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649179,9 +649179,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:28.251Z",
-          "nextAttemptAt": "2026-12-19T10:41:28.251Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:51.447Z",
+          "nextAttemptAt": "2026-12-20T10:04:51.447Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649341,9 +649341,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:28.862Z",
-          "nextAttemptAt": "2026-12-19T10:41:28.862Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:52.049Z",
+          "nextAttemptAt": "2026-12-20T10:04:52.049Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649472,9 +649472,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:29.466Z",
-          "nextAttemptAt": "2026-12-19T10:41:29.466Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:52.653Z",
+          "nextAttemptAt": "2026-12-20T10:04:52.653Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649607,9 +649607,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:30.074Z",
-          "nextAttemptAt": "2026-12-19T10:41:30.074Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:53.255Z",
+          "nextAttemptAt": "2026-12-20T10:04:53.255Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649748,9 +649748,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:30.689Z",
-          "nextAttemptAt": "2026-12-19T10:41:30.689Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:53.858Z",
+          "nextAttemptAt": "2026-12-20T10:04:53.858Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -649911,9 +649911,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:31.296Z",
-          "nextAttemptAt": "2026-12-19T10:41:31.296Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:54.460Z",
+          "nextAttemptAt": "2026-12-20T10:04:54.460Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650088,9 +650088,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:31.908Z",
-          "nextAttemptAt": "2026-12-19T10:41:31.908Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:55.059Z",
+          "nextAttemptAt": "2026-12-20T10:04:55.059Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650252,9 +650252,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:32.815Z",
-          "nextAttemptAt": "2026-12-19T10:41:32.815Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:55.655Z",
+          "nextAttemptAt": "2026-12-20T10:04:55.655Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650396,9 +650396,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:33.419Z",
-          "nextAttemptAt": "2026-12-19T10:41:33.419Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:56.251Z",
+          "nextAttemptAt": "2026-12-20T10:04:56.251Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650598,9 +650598,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:34.030Z",
-          "nextAttemptAt": "2026-12-19T10:41:34.030Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:57.150Z",
+          "nextAttemptAt": "2026-12-20T10:04:57.150Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650779,9 +650779,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:34.637Z",
-          "nextAttemptAt": "2026-12-19T10:41:34.637Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:57.743Z",
+          "nextAttemptAt": "2026-12-20T10:04:57.743Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -650919,9 +650919,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:35.241Z",
-          "nextAttemptAt": "2026-12-19T10:41:35.241Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:58.346Z",
+          "nextAttemptAt": "2026-12-20T10:04:58.346Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651033,9 +651033,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:35.840Z",
-          "nextAttemptAt": "2026-12-19T10:41:35.840Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:58.942Z",
+          "nextAttemptAt": "2026-12-20T10:04:58.942Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651230,9 +651230,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:36.451Z",
-          "nextAttemptAt": "2026-12-19T10:41:36.451Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:44:59.549Z",
+          "nextAttemptAt": "2026-12-20T10:04:59.549Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651381,9 +651381,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:37.049Z",
-          "nextAttemptAt": "2026-12-19T10:41:37.049Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:00.155Z",
+          "nextAttemptAt": "2026-12-20T10:05:00.155Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651568,9 +651568,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:37.671Z",
-          "nextAttemptAt": "2026-12-19T10:41:37.671Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:00.779Z",
+          "nextAttemptAt": "2026-12-20T10:05:00.779Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651681,9 +651681,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:38.270Z",
-          "nextAttemptAt": "2026-12-19T10:41:38.270Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:01.428Z",
+          "nextAttemptAt": "2026-12-20T10:05:01.428Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -651880,9 +651880,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:39.165Z",
-          "nextAttemptAt": "2026-12-19T10:41:39.165Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:02.088Z",
+          "nextAttemptAt": "2026-12-20T10:05:02.088Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -652048,9 +652048,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:39.772Z",
-          "nextAttemptAt": "2026-12-19T10:41:39.772Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:02.728Z",
+          "nextAttemptAt": "2026-12-20T10:05:02.728Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -652159,9 +652159,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:40.387Z",
-          "nextAttemptAt": "2026-12-19T10:41:40.387Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:03.671Z",
+          "nextAttemptAt": "2026-12-20T10:05:03.671Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -652324,9 +652324,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:41.009Z",
-          "nextAttemptAt": "2026-12-19T10:41:41.009Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:04.282Z",
+          "nextAttemptAt": "2026-12-20T10:05:04.282Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -652517,9 +652517,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:41.611Z",
-          "nextAttemptAt": "2026-12-19T10:41:41.611Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:04.878Z",
+          "nextAttemptAt": "2026-12-20T10:05:04.878Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -652856,9 +652856,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:42.228Z",
-          "nextAttemptAt": "2026-12-19T10:41:42.228Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:05.474Z",
+          "nextAttemptAt": "2026-12-20T10:05:05.474Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653027,9 +653027,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:42.841Z",
-          "nextAttemptAt": "2026-12-19T10:41:42.841Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:06.071Z",
+          "nextAttemptAt": "2026-12-20T10:05:06.071Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653140,9 +653140,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:43.446Z",
-          "nextAttemptAt": "2026-12-19T10:41:43.446Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:06.678Z",
+          "nextAttemptAt": "2026-12-20T10:05:06.678Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653341,9 +653341,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:44.048Z",
-          "nextAttemptAt": "2026-12-19T10:41:44.048Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:07.280Z",
+          "nextAttemptAt": "2026-12-20T10:05:07.280Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653594,9 +653594,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:44.654Z",
-          "nextAttemptAt": "2026-12-19T10:41:44.654Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:07.882Z",
+          "nextAttemptAt": "2026-12-20T10:05:07.882Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653850,9 +653850,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:45.560Z",
-          "nextAttemptAt": "2026-12-19T10:41:45.560Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:08.482Z",
+          "nextAttemptAt": "2026-12-20T10:05:08.482Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -653959,9 +653959,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:46.167Z",
-          "nextAttemptAt": "2026-12-19T10:41:46.167Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:09.089Z",
+          "nextAttemptAt": "2026-12-20T10:05:09.089Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -654136,9 +654136,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:46.764Z",
-          "nextAttemptAt": "2026-12-19T10:41:46.764Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:10.024Z",
+          "nextAttemptAt": "2026-12-20T10:05:10.024Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -654245,9 +654245,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:47.440Z",
-          "nextAttemptAt": "2026-12-19T10:41:47.440Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:10.624Z",
+          "nextAttemptAt": "2026-12-20T10:05:10.624Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -654533,9 +654533,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:48.056Z",
-          "nextAttemptAt": "2026-12-19T10:41:48.056Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:11.223Z",
+          "nextAttemptAt": "2026-12-20T10:05:11.223Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -655104,9 +655104,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:49.288Z",
-          "nextAttemptAt": "2026-12-19T10:41:49.288Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:11.822Z",
+          "nextAttemptAt": "2026-12-20T10:05:11.822Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -655297,9 +655297,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:49.893Z",
-          "nextAttemptAt": "2026-12-19T10:41:49.893Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:12.421Z",
+          "nextAttemptAt": "2026-12-20T10:05:12.421Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -655533,9 +655533,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:50.529Z",
-          "nextAttemptAt": "2026-12-19T10:41:50.529Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:13.021Z",
+          "nextAttemptAt": "2026-12-20T10:05:13.021Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -655784,9 +655784,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:51.170Z",
-          "nextAttemptAt": "2026-12-19T10:41:51.170Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:13.619Z",
+          "nextAttemptAt": "2026-12-20T10:05:13.619Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -655958,9 +655958,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:52.068Z",
-          "nextAttemptAt": "2026-12-19T10:41:52.068Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:14.216Z",
+          "nextAttemptAt": "2026-12-20T10:05:14.216Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -656245,9 +656245,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:52.669Z",
-          "nextAttemptAt": "2026-12-19T10:41:52.669Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:14.818Z",
+          "nextAttemptAt": "2026-12-20T10:05:14.818Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -656385,9 +656385,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:53.284Z",
-          "nextAttemptAt": "2026-12-19T10:41:53.284Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:15.416Z",
+          "nextAttemptAt": "2026-12-20T10:05:15.416Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -656544,9 +656544,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:53.887Z",
-          "nextAttemptAt": "2026-12-19T10:41:53.887Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:16.315Z",
+          "nextAttemptAt": "2026-12-20T10:05:16.315Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -656749,9 +656749,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:54.497Z",
-          "nextAttemptAt": "2026-12-19T10:41:54.497Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:16.931Z",
+          "nextAttemptAt": "2026-12-20T10:05:16.931Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -656910,9 +656910,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:55.535Z",
-          "nextAttemptAt": "2026-12-19T10:41:55.535Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:17.540Z",
+          "nextAttemptAt": "2026-12-20T10:05:17.540Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -657070,9 +657070,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:56.144Z",
-          "nextAttemptAt": "2026-12-19T10:41:56.144Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:18.144Z",
+          "nextAttemptAt": "2026-12-20T10:05:18.144Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -657304,9 +657304,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:57.456Z",
-          "nextAttemptAt": "2026-12-19T10:41:57.456Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:25.074Z",
+          "nextAttemptAt": "2026-12-20T10:05:25.074Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -657533,9 +657533,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:58.051Z",
-          "nextAttemptAt": "2026-12-19T10:41:58.051Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:28.523Z",
+          "nextAttemptAt": "2026-12-20T10:05:28.523Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -657730,9 +657730,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:58.662Z",
-          "nextAttemptAt": "2026-12-19T10:41:58.662Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:32.134Z",
+          "nextAttemptAt": "2026-12-20T10:05:32.134Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -657961,9 +657961,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:21:59.577Z",
-          "nextAttemptAt": "2026-12-19T10:41:59.577Z",
-          "failures": 23,
+          "checkedAt": "2026-12-19T12:45:35.477Z",
+          "nextAttemptAt": "2026-12-20T10:05:35.477Z",
+          "failures": 24,
           "reason": "http_404"
         }
       },
@@ -658123,9 +658123,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:00.191Z",
-          "nextAttemptAt": "2026-12-19T10:42:00.191Z",
-          "failures": 24,
+          "checkedAt": "2026-12-19T12:45:42.253Z",
+          "nextAttemptAt": "2026-12-20T10:05:42.253Z",
+          "failures": 25,
           "reason": "http_404"
         },
         "cover": {
@@ -658284,9 +658284,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:00.790Z",
-          "nextAttemptAt": "2026-12-19T10:42:00.790Z",
-          "failures": 24,
+          "checkedAt": "2026-12-19T12:45:47.023Z",
+          "nextAttemptAt": "2026-12-20T10:05:47.023Z",
+          "failures": 25,
           "reason": "http_404"
         },
         "cover": {
@@ -658455,9 +658455,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:01.398Z",
-          "nextAttemptAt": "2026-12-19T10:42:01.398Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:47.941Z",
+          "nextAttemptAt": "2026-12-20T10:05:47.941Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -658630,9 +658630,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:02.011Z",
-          "nextAttemptAt": "2026-12-19T10:42:02.011Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:48.545Z",
+          "nextAttemptAt": "2026-12-20T10:05:48.545Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -658858,9 +658858,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:02.617Z",
-          "nextAttemptAt": "2026-12-19T10:42:02.617Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:49.148Z",
+          "nextAttemptAt": "2026-12-20T10:05:49.148Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659014,9 +659014,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:03.219Z",
-          "nextAttemptAt": "2026-12-19T10:42:03.219Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:49.751Z",
+          "nextAttemptAt": "2026-12-20T10:05:49.751Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659165,9 +659165,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:03.860Z",
-          "nextAttemptAt": "2026-12-19T10:42:03.860Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:50.394Z",
+          "nextAttemptAt": "2026-12-20T10:05:50.394Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659330,9 +659330,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:04.463Z",
-          "nextAttemptAt": "2026-12-19T10:42:04.463Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:51.030Z",
+          "nextAttemptAt": "2026-12-20T10:05:51.030Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659477,9 +659477,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:05.067Z",
-          "nextAttemptAt": "2026-12-19T10:42:05.067Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:51.647Z",
+          "nextAttemptAt": "2026-12-20T10:05:51.647Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659716,9 +659716,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:05.983Z",
-          "nextAttemptAt": "2026-12-19T10:42:05.983Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:52.274Z",
+          "nextAttemptAt": "2026-12-20T10:05:52.274Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -659878,9 +659878,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:06.603Z",
-          "nextAttemptAt": "2026-12-19T10:42:06.603Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:52.890Z",
+          "nextAttemptAt": "2026-12-20T10:05:52.890Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660008,9 +660008,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:07.213Z",
-          "nextAttemptAt": "2026-12-19T10:42:07.213Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:53.495Z",
+          "nextAttemptAt": "2026-12-20T10:05:53.495Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660228,9 +660228,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:07.820Z",
-          "nextAttemptAt": "2026-12-19T10:42:07.820Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:54.424Z",
+          "nextAttemptAt": "2026-12-20T10:05:54.424Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660324,9 +660324,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:08.429Z",
-          "nextAttemptAt": "2026-12-19T10:42:08.429Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:55.022Z",
+          "nextAttemptAt": "2026-12-20T10:05:55.022Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660513,9 +660513,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:09.030Z",
-          "nextAttemptAt": "2026-12-19T10:42:09.030Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:55.618Z",
+          "nextAttemptAt": "2026-12-20T10:05:55.618Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660716,9 +660716,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:09.636Z",
-          "nextAttemptAt": "2026-12-19T10:42:09.636Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:56.220Z",
+          "nextAttemptAt": "2026-12-20T10:05:56.220Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -660923,9 +660923,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:10.245Z",
-          "nextAttemptAt": "2026-12-19T10:42:10.245Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:56.818Z",
+          "nextAttemptAt": "2026-12-20T10:05:56.818Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -661160,9 +661160,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:10.852Z",
-          "nextAttemptAt": "2026-12-19T10:42:10.852Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:57.415Z",
+          "nextAttemptAt": "2026-12-20T10:05:57.415Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -661359,9 +661359,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:11.459Z",
-          "nextAttemptAt": "2026-12-19T10:42:11.459Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:58.012Z",
+          "nextAttemptAt": "2026-12-20T10:05:58.012Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -661575,9 +661575,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:12.369Z",
-          "nextAttemptAt": "2026-12-19T10:42:12.369Z",
-          "failures": 22,
+          "checkedAt": "2026-12-19T12:45:58.609Z",
+          "nextAttemptAt": "2026-12-20T10:05:58.609Z",
+          "failures": 23,
           "reason": "http_404"
         }
       },
@@ -663175,9 +663175,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:12.975Z",
-          "nextAttemptAt": "2026-12-19T10:42:12.975Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:45:59.207Z",
+          "nextAttemptAt": "2026-12-20T10:05:59.207Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -663580,9 +663580,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:13.584Z",
-          "nextAttemptAt": "2026-12-19T10:42:13.584Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:45:59.808Z",
+          "nextAttemptAt": "2026-12-20T10:05:59.808Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -663803,9 +663803,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:14.225Z",
-          "nextAttemptAt": "2026-12-19T10:42:14.225Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:00.708Z",
+          "nextAttemptAt": "2026-12-20T10:06:00.708Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -663990,9 +663990,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:14.831Z",
-          "nextAttemptAt": "2026-12-19T10:42:14.831Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:01.305Z",
+          "nextAttemptAt": "2026-12-20T10:06:01.305Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -664201,9 +664201,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:15.435Z",
-          "nextAttemptAt": "2026-12-19T10:42:15.435Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:01.904Z",
+          "nextAttemptAt": "2026-12-20T10:06:01.904Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -664390,9 +664390,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:16.042Z",
-          "nextAttemptAt": "2026-12-19T10:42:16.042Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:02.512Z",
+          "nextAttemptAt": "2026-12-20T10:06:02.512Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -664612,9 +664612,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:16.647Z",
-          "nextAttemptAt": "2026-12-19T10:42:16.647Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:03.109Z",
+          "nextAttemptAt": "2026-12-20T10:06:03.109Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -664732,9 +664732,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:17.262Z",
-          "nextAttemptAt": "2026-12-19T10:42:17.262Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:03.705Z",
+          "nextAttemptAt": "2026-12-20T10:06:03.705Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -664868,9 +664868,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:17.870Z",
-          "nextAttemptAt": "2026-12-19T10:42:17.870Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:04.306Z",
+          "nextAttemptAt": "2026-12-20T10:06:04.306Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -665054,9 +665054,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:18.764Z",
-          "nextAttemptAt": "2026-12-19T10:42:18.764Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:04.904Z",
+          "nextAttemptAt": "2026-12-20T10:06:04.904Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -665217,9 +665217,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:19.374Z",
-          "nextAttemptAt": "2026-12-19T10:42:19.374Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:05.499Z",
+          "nextAttemptAt": "2026-12-20T10:06:05.499Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -665359,9 +665359,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:19.984Z",
-          "nextAttemptAt": "2026-12-19T10:42:19.984Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:06.100Z",
+          "nextAttemptAt": "2026-12-20T10:06:06.100Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -665544,9 +665544,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:20.586Z",
-          "nextAttemptAt": "2026-12-19T10:42:20.586Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:07.004Z",
+          "nextAttemptAt": "2026-12-20T10:06:07.004Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -665787,9 +665787,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:21.192Z",
-          "nextAttemptAt": "2026-12-19T10:42:21.192Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:07.604Z",
+          "nextAttemptAt": "2026-12-20T10:06:07.604Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666013,9 +666013,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:21.791Z",
-          "nextAttemptAt": "2026-12-19T10:42:21.791Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:08.205Z",
+          "nextAttemptAt": "2026-12-20T10:06:08.205Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666249,9 +666249,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:22.409Z",
-          "nextAttemptAt": "2026-12-19T10:42:22.409Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:08.799Z",
+          "nextAttemptAt": "2026-12-20T10:06:08.799Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666439,9 +666439,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:23.011Z",
-          "nextAttemptAt": "2026-12-19T10:42:23.011Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:09.399Z",
+          "nextAttemptAt": "2026-12-20T10:06:09.399Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666612,9 +666612,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:23.609Z",
-          "nextAttemptAt": "2026-12-19T10:42:23.609Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:09.997Z",
+          "nextAttemptAt": "2026-12-20T10:06:09.997Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666800,9 +666800,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:24.208Z",
-          "nextAttemptAt": "2026-12-19T10:42:24.208Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:10.594Z",
+          "nextAttemptAt": "2026-12-20T10:06:10.594Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -666995,9 +666995,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:25.110Z",
-          "nextAttemptAt": "2026-12-19T10:42:25.110Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:11.192Z",
+          "nextAttemptAt": "2026-12-20T10:06:11.192Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -667144,9 +667144,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:25.716Z",
-          "nextAttemptAt": "2026-12-19T10:42:25.716Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:11.788Z",
+          "nextAttemptAt": "2026-12-20T10:06:11.788Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -667310,9 +667310,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:26.328Z",
-          "nextAttemptAt": "2026-12-19T10:42:26.328Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:12.390Z",
+          "nextAttemptAt": "2026-12-20T10:06:12.390Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -667469,9 +667469,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:26.936Z",
-          "nextAttemptAt": "2026-12-19T10:42:26.936Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:16.590Z",
+          "nextAttemptAt": "2026-12-20T10:06:16.590Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -667683,9 +667683,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:27.534Z",
-          "nextAttemptAt": "2026-12-19T10:42:27.534Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:20.113Z",
+          "nextAttemptAt": "2026-12-20T10:06:20.113Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -667857,9 +667857,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:28.136Z",
-          "nextAttemptAt": "2026-12-19T10:42:28.136Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:20.738Z",
+          "nextAttemptAt": "2026-12-20T10:06:20.738Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -668026,9 +668026,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:28.739Z",
-          "nextAttemptAt": "2026-12-19T10:42:28.739Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:22.470Z",
+          "nextAttemptAt": "2026-12-20T10:06:22.470Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -668227,9 +668227,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:29.337Z",
-          "nextAttemptAt": "2026-12-19T10:42:29.337Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:23.065Z",
+          "nextAttemptAt": "2026-12-20T10:06:23.065Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -668389,9 +668389,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:29.941Z",
-          "nextAttemptAt": "2026-12-19T10:42:29.941Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:23.663Z",
+          "nextAttemptAt": "2026-12-20T10:06:23.663Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -668667,9 +668667,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:30.546Z",
-          "nextAttemptAt": "2026-12-19T10:42:30.546Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:24.260Z",
+          "nextAttemptAt": "2026-12-20T10:06:24.260Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -668888,9 +668888,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:31.451Z",
-          "nextAttemptAt": "2026-12-19T10:42:31.451Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:24.862Z",
+          "nextAttemptAt": "2026-12-20T10:06:24.862Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -669046,9 +669046,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:32.052Z",
-          "nextAttemptAt": "2026-12-19T10:42:32.052Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:25.462Z",
+          "nextAttemptAt": "2026-12-20T10:06:25.462Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -669250,9 +669250,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:32.668Z",
-          "nextAttemptAt": "2026-12-19T10:42:32.668Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:26.062Z",
+          "nextAttemptAt": "2026-12-20T10:06:26.062Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -669410,9 +669410,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:33.276Z",
-          "nextAttemptAt": "2026-12-19T10:42:33.276Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:26.960Z",
+          "nextAttemptAt": "2026-12-20T10:06:26.960Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -669578,9 +669578,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:33.878Z",
-          "nextAttemptAt": "2026-12-19T10:42:33.878Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:27.556Z",
+          "nextAttemptAt": "2026-12-20T10:06:27.556Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -669743,9 +669743,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:34.496Z",
-          "nextAttemptAt": "2026-12-19T10:42:34.496Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:28.155Z",
+          "nextAttemptAt": "2026-12-20T10:06:28.155Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -670085,9 +670085,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:35.103Z",
-          "nextAttemptAt": "2026-12-19T10:42:35.103Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:28.753Z",
+          "nextAttemptAt": "2026-12-20T10:06:28.753Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -670253,9 +670253,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:35.706Z",
-          "nextAttemptAt": "2026-12-19T10:42:35.706Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:29.352Z",
+          "nextAttemptAt": "2026-12-20T10:06:29.352Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -670576,9 +670576,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:36.303Z",
-          "nextAttemptAt": "2026-12-19T10:42:36.303Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:29.946Z",
+          "nextAttemptAt": "2026-12-20T10:06:29.946Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -670749,9 +670749,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:36.925Z",
-          "nextAttemptAt": "2026-12-19T10:42:36.925Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:30.545Z",
+          "nextAttemptAt": "2026-12-20T10:06:30.545Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -670896,9 +670896,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:37.867Z",
-          "nextAttemptAt": "2026-12-19T10:42:37.867Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:31.152Z",
+          "nextAttemptAt": "2026-12-20T10:06:31.152Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671074,9 +671074,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:38.479Z",
-          "nextAttemptAt": "2026-12-19T10:42:38.479Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:31.816Z",
+          "nextAttemptAt": "2026-12-20T10:06:31.816Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671206,9 +671206,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:39.097Z",
-          "nextAttemptAt": "2026-12-19T10:42:39.097Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:32.414Z",
+          "nextAttemptAt": "2026-12-20T10:06:32.414Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671399,9 +671399,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:39.732Z",
-          "nextAttemptAt": "2026-12-19T10:42:39.732Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:33.319Z",
+          "nextAttemptAt": "2026-12-20T10:06:33.319Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671600,9 +671600,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:40.351Z",
-          "nextAttemptAt": "2026-12-19T10:42:40.351Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:33.922Z",
+          "nextAttemptAt": "2026-12-20T10:06:33.922Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671781,9 +671781,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:40.969Z",
-          "nextAttemptAt": "2026-12-19T10:42:40.969Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:34.520Z",
+          "nextAttemptAt": "2026-12-20T10:06:34.520Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -671969,9 +671969,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:41.575Z",
-          "nextAttemptAt": "2026-12-19T10:42:41.575Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:35.116Z",
+          "nextAttemptAt": "2026-12-20T10:06:35.116Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -672177,9 +672177,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:42.174Z",
-          "nextAttemptAt": "2026-12-19T10:42:42.174Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:35.710Z",
+          "nextAttemptAt": "2026-12-20T10:06:35.710Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -672387,9 +672387,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:42.784Z",
-          "nextAttemptAt": "2026-12-19T10:42:42.784Z",
-          "failures": 15,
+          "checkedAt": "2026-12-19T12:46:36.318Z",
+          "nextAttemptAt": "2026-12-20T10:06:36.318Z",
+          "failures": 16,
           "reason": "http_404"
         },
         "cover": {
@@ -672579,9 +672579,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:43.394Z",
-          "nextAttemptAt": "2026-12-19T10:42:43.394Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:36.916Z",
+          "nextAttemptAt": "2026-12-20T10:06:36.916Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -672780,9 +672780,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:44.305Z",
-          "nextAttemptAt": "2026-12-19T10:42:44.305Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:37.521Z",
+          "nextAttemptAt": "2026-12-20T10:06:37.521Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -672950,9 +672950,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:44.905Z",
-          "nextAttemptAt": "2026-12-19T10:42:44.905Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:38.119Z",
+          "nextAttemptAt": "2026-12-20T10:06:38.119Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -673177,9 +673177,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:45.510Z",
-          "nextAttemptAt": "2026-12-19T10:42:45.510Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:38.716Z",
+          "nextAttemptAt": "2026-12-20T10:06:38.716Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -673369,9 +673369,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:46.127Z",
-          "nextAttemptAt": "2026-12-19T10:42:46.127Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:39.623Z",
+          "nextAttemptAt": "2026-12-20T10:06:39.623Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -673545,9 +673545,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:46.736Z",
-          "nextAttemptAt": "2026-12-19T10:42:46.736Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:40.221Z",
+          "nextAttemptAt": "2026-12-20T10:06:40.221Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -673751,9 +673751,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:47.348Z",
-          "nextAttemptAt": "2026-12-19T10:42:47.348Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:40.829Z",
+          "nextAttemptAt": "2026-12-20T10:06:40.829Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -673932,9 +673932,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:47.958Z",
-          "nextAttemptAt": "2026-12-19T10:42:47.958Z",
-          "failures": 14,
+          "checkedAt": "2026-12-19T12:46:41.424Z",
+          "nextAttemptAt": "2026-12-20T10:06:41.424Z",
+          "failures": 15,
           "reason": "http_404"
         },
         "cover": {
@@ -674144,9 +674144,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:48.566Z",
-          "nextAttemptAt": "2026-12-19T10:42:48.566Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:42.027Z",
+          "nextAttemptAt": "2026-12-20T10:06:42.027Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -674296,9 +674296,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:49.165Z",
-          "nextAttemptAt": "2026-12-19T10:42:49.165Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:42.624Z",
+          "nextAttemptAt": "2026-12-20T10:06:42.624Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -674499,9 +674499,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:49.773Z",
-          "nextAttemptAt": "2026-12-19T10:42:49.773Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:43.233Z",
+          "nextAttemptAt": "2026-12-20T10:06:43.233Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -674631,9 +674631,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:50.683Z",
-          "nextAttemptAt": "2026-12-19T10:42:50.683Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:43.830Z",
+          "nextAttemptAt": "2026-12-20T10:06:43.830Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -674831,9 +674831,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:51.287Z",
-          "nextAttemptAt": "2026-12-19T10:42:51.287Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:44.426Z",
+          "nextAttemptAt": "2026-12-20T10:06:44.426Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675004,9 +675004,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:51.892Z",
-          "nextAttemptAt": "2026-12-19T10:42:51.892Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:45.024Z",
+          "nextAttemptAt": "2026-12-20T10:06:45.024Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675180,9 +675180,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:52.506Z",
-          "nextAttemptAt": "2026-12-19T10:42:52.506Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:45.938Z",
+          "nextAttemptAt": "2026-12-20T10:06:45.938Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675380,9 +675380,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:53.113Z",
-          "nextAttemptAt": "2026-12-19T10:42:53.113Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:46.539Z",
+          "nextAttemptAt": "2026-12-20T10:06:46.539Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675541,9 +675541,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:53.727Z",
-          "nextAttemptAt": "2026-12-19T10:42:53.727Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:47.140Z",
+          "nextAttemptAt": "2026-12-20T10:06:47.140Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675736,9 +675736,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:54.335Z",
-          "nextAttemptAt": "2026-12-19T10:42:54.335Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:47.737Z",
+          "nextAttemptAt": "2026-12-20T10:06:47.737Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -675917,9 +675917,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:54.946Z",
-          "nextAttemptAt": "2026-12-19T10:42:54.946Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:48.343Z",
+          "nextAttemptAt": "2026-12-20T10:06:48.343Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676105,9 +676105,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:55.561Z",
-          "nextAttemptAt": "2026-12-19T10:42:55.561Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:48.937Z",
+          "nextAttemptAt": "2026-12-20T10:06:48.937Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676273,9 +676273,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:56.162Z",
-          "nextAttemptAt": "2026-12-19T10:42:56.162Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:49.537Z",
+          "nextAttemptAt": "2026-12-20T10:06:49.537Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676451,9 +676451,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:57.082Z",
-          "nextAttemptAt": "2026-12-19T10:42:57.082Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:50.138Z",
+          "nextAttemptAt": "2026-12-20T10:06:50.138Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676622,9 +676622,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:57.694Z",
-          "nextAttemptAt": "2026-12-19T10:42:57.694Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:50.741Z",
+          "nextAttemptAt": "2026-12-20T10:06:50.741Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676807,9 +676807,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:58.302Z",
-          "nextAttemptAt": "2026-12-19T10:42:58.302Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:51.461Z",
+          "nextAttemptAt": "2026-12-20T10:06:51.461Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -676997,9 +676997,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:58.911Z",
-          "nextAttemptAt": "2026-12-19T10:42:58.911Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:55.329Z",
+          "nextAttemptAt": "2026-12-20T10:06:55.329Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -677155,9 +677155,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:22:59.516Z",
-          "nextAttemptAt": "2026-12-19T10:42:59.516Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:55.927Z",
+          "nextAttemptAt": "2026-12-20T10:06:55.927Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -677332,9 +677332,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:00.126Z",
-          "nextAttemptAt": "2026-12-19T10:43:00.126Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:56.522Z",
+          "nextAttemptAt": "2026-12-20T10:06:56.522Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -677524,9 +677524,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:00.738Z",
-          "nextAttemptAt": "2026-12-19T10:43:00.738Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:57.125Z",
+          "nextAttemptAt": "2026-12-20T10:06:57.125Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -677697,9 +677697,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:01.343Z",
-          "nextAttemptAt": "2026-12-19T10:43:01.343Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:57.722Z",
+          "nextAttemptAt": "2026-12-20T10:06:57.722Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -677883,9 +677883,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:01.946Z",
-          "nextAttemptAt": "2026-12-19T10:43:01.946Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:58.318Z",
+          "nextAttemptAt": "2026-12-20T10:06:58.318Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -678201,9 +678201,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:02.553Z",
-          "nextAttemptAt": "2026-12-19T10:43:02.553Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:58.917Z",
+          "nextAttemptAt": "2026-12-20T10:06:58.917Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -678366,9 +678366,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:03.458Z",
-          "nextAttemptAt": "2026-12-19T10:43:03.458Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:46:59.511Z",
+          "nextAttemptAt": "2026-12-20T10:06:59.511Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -678521,9 +678521,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:04.063Z",
-          "nextAttemptAt": "2026-12-19T10:43:04.063Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:00.111Z",
+          "nextAttemptAt": "2026-12-20T10:07:00.111Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -678659,9 +678659,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:04.674Z",
-          "nextAttemptAt": "2026-12-19T10:43:04.674Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:00.712Z",
+          "nextAttemptAt": "2026-12-20T10:07:00.712Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -678848,9 +678848,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:05.272Z",
-          "nextAttemptAt": "2026-12-19T10:43:05.272Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:01.611Z",
+          "nextAttemptAt": "2026-12-20T10:07:01.611Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679038,9 +679038,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:05.879Z",
-          "nextAttemptAt": "2026-12-19T10:43:05.879Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:02.208Z",
+          "nextAttemptAt": "2026-12-20T10:07:02.208Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679186,9 +679186,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:06.483Z",
-          "nextAttemptAt": "2026-12-19T10:43:06.483Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:02.810Z",
+          "nextAttemptAt": "2026-12-20T10:07:02.810Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679351,9 +679351,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:07.129Z",
-          "nextAttemptAt": "2026-12-19T10:43:07.129Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:03.408Z",
+          "nextAttemptAt": "2026-12-20T10:07:03.408Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679500,9 +679500,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:07.745Z",
-          "nextAttemptAt": "2026-12-19T10:43:07.745Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:04.014Z",
+          "nextAttemptAt": "2026-12-20T10:07:04.014Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679658,9 +679658,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:08.353Z",
-          "nextAttemptAt": "2026-12-19T10:43:08.353Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:04.610Z",
+          "nextAttemptAt": "2026-12-20T10:07:04.610Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679803,9 +679803,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:08.966Z",
-          "nextAttemptAt": "2026-12-19T10:43:08.966Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:05.217Z",
+          "nextAttemptAt": "2026-12-20T10:07:05.217Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -679955,9 +679955,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:09.877Z",
-          "nextAttemptAt": "2026-12-19T10:43:09.877Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:05.812Z",
+          "nextAttemptAt": "2026-12-20T10:07:05.812Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -680095,9 +680095,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:10.494Z",
-          "nextAttemptAt": "2026-12-19T10:43:10.494Z",
-          "failures": 13,
+          "checkedAt": "2026-12-19T12:47:06.412Z",
+          "nextAttemptAt": "2026-12-20T10:07:06.412Z",
+          "failures": 14,
           "reason": "http_404"
         },
         "cover": {
@@ -680229,9 +680229,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:11.096Z",
-          "nextAttemptAt": "2026-12-19T10:43:11.096Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:07.008Z",
+          "nextAttemptAt": "2026-12-20T10:07:07.008Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -680383,9 +680383,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:11.695Z",
-          "nextAttemptAt": "2026-12-19T10:43:11.695Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:07.932Z",
+          "nextAttemptAt": "2026-12-20T10:07:07.932Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -680722,9 +680722,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:12.296Z",
-          "nextAttemptAt": "2026-12-19T10:43:12.296Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:08.529Z",
+          "nextAttemptAt": "2026-12-20T10:07:08.529Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -680944,9 +680944,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:12.906Z",
-          "nextAttemptAt": "2026-12-19T10:43:12.906Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:09.139Z",
+          "nextAttemptAt": "2026-12-20T10:07:09.139Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -681153,9 +681153,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:13.513Z",
-          "nextAttemptAt": "2026-12-19T10:43:13.513Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:09.741Z",
+          "nextAttemptAt": "2026-12-20T10:07:09.741Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -681389,9 +681389,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:14.133Z",
-          "nextAttemptAt": "2026-12-19T10:43:14.133Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:10.339Z",
+          "nextAttemptAt": "2026-12-20T10:07:10.339Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -681603,9 +681603,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:14.737Z",
-          "nextAttemptAt": "2026-12-19T10:43:14.737Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:10.933Z",
+          "nextAttemptAt": "2026-12-20T10:07:10.933Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -681788,9 +681788,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:15.336Z",
-          "nextAttemptAt": "2026-12-19T10:43:15.336Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:11.529Z",
+          "nextAttemptAt": "2026-12-20T10:07:11.529Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -681982,9 +681982,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:16.216Z",
-          "nextAttemptAt": "2026-12-19T10:43:16.216Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:12.123Z",
+          "nextAttemptAt": "2026-12-20T10:07:12.123Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -682193,9 +682193,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:16.823Z",
-          "nextAttemptAt": "2026-12-19T10:43:16.823Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:12.720Z",
+          "nextAttemptAt": "2026-12-20T10:07:12.720Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -682400,9 +682400,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:17.420Z",
-          "nextAttemptAt": "2026-12-19T10:43:17.420Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:13.314Z",
+          "nextAttemptAt": "2026-12-20T10:07:13.314Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -682617,9 +682617,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:18.031Z",
-          "nextAttemptAt": "2026-12-19T10:43:18.031Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:14.467Z",
+          "nextAttemptAt": "2026-12-20T10:07:14.467Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -682853,9 +682853,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:18.632Z",
-          "nextAttemptAt": "2026-12-19T10:43:18.632Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:15.065Z",
+          "nextAttemptAt": "2026-12-20T10:07:15.065Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -683048,9 +683048,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:19.286Z",
-          "nextAttemptAt": "2026-12-19T10:43:19.286Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:15.661Z",
+          "nextAttemptAt": "2026-12-20T10:07:15.661Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -683212,9 +683212,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:19.897Z",
-          "nextAttemptAt": "2026-12-19T10:43:19.897Z",
-          "failures": 12,
+          "checkedAt": "2026-12-19T12:47:16.263Z",
+          "nextAttemptAt": "2026-12-20T10:07:16.263Z",
+          "failures": 13,
           "reason": "http_404"
         },
         "cover": {
@@ -683394,9 +683394,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:20.502Z",
-          "nextAttemptAt": "2026-12-19T10:43:20.502Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:16.864Z",
+          "nextAttemptAt": "2026-12-20T10:07:16.864Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -683534,9 +683534,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:21.097Z",
-          "nextAttemptAt": "2026-12-19T10:43:21.097Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:17.459Z",
+          "nextAttemptAt": "2026-12-20T10:07:17.459Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -683869,9 +683869,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:21.782Z",
-          "nextAttemptAt": "2026-12-19T10:43:21.782Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:18.054Z",
+          "nextAttemptAt": "2026-12-20T10:07:18.054Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -684061,9 +684061,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:22.715Z",
-          "nextAttemptAt": "2026-12-19T10:43:22.715Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:18.651Z",
+          "nextAttemptAt": "2026-12-20T10:07:18.651Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -684313,9 +684313,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:23.322Z",
-          "nextAttemptAt": "2026-12-19T10:43:23.322Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:19.249Z",
+          "nextAttemptAt": "2026-12-20T10:07:19.249Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -684655,9 +684655,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:23.929Z",
-          "nextAttemptAt": "2026-12-19T10:43:23.929Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:19.847Z",
+          "nextAttemptAt": "2026-12-20T10:07:19.847Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -684901,9 +684901,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:24.533Z",
-          "nextAttemptAt": "2026-12-19T10:43:24.533Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:20.768Z",
+          "nextAttemptAt": "2026-12-20T10:07:20.768Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -685105,9 +685105,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:25.145Z",
-          "nextAttemptAt": "2026-12-19T10:43:25.145Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:23.372Z",
+          "nextAttemptAt": "2026-12-20T10:07:23.372Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -685276,9 +685276,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:25.748Z",
-          "nextAttemptAt": "2026-12-19T10:43:25.748Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:23.972Z",
+          "nextAttemptAt": "2026-12-20T10:07:23.972Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -685458,9 +685458,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:26.363Z",
-          "nextAttemptAt": "2026-12-19T10:43:26.363Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:24.575Z",
+          "nextAttemptAt": "2026-12-20T10:07:24.575Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -685679,9 +685679,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:26.959Z",
-          "nextAttemptAt": "2026-12-19T10:43:26.959Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:25.179Z",
+          "nextAttemptAt": "2026-12-20T10:07:25.179Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -685881,9 +685881,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:27.558Z",
-          "nextAttemptAt": "2026-12-19T10:43:27.558Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:25.775Z",
+          "nextAttemptAt": "2026-12-20T10:07:25.775Z",
+          "failures": 12,
           "reason": "http_404"
         }
       },
@@ -686061,9 +686061,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:28.167Z",
-          "nextAttemptAt": "2026-12-19T10:43:28.167Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:26.373Z",
+          "nextAttemptAt": "2026-12-20T10:07:26.373Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -686239,9 +686239,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:29.093Z",
-          "nextAttemptAt": "2026-12-19T10:43:29.093Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:26.974Z",
+          "nextAttemptAt": "2026-12-20T10:07:26.974Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -686416,9 +686416,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:29.715Z",
-          "nextAttemptAt": "2026-12-19T10:43:29.715Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:27.572Z",
+          "nextAttemptAt": "2026-12-20T10:07:27.572Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -686605,9 +686605,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:30.321Z",
-          "nextAttemptAt": "2026-12-19T10:43:30.321Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:28.178Z",
+          "nextAttemptAt": "2026-12-20T10:07:28.178Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -686769,9 +686769,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:31.108Z",
-          "nextAttemptAt": "2026-12-19T10:43:31.108Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:29.070Z",
+          "nextAttemptAt": "2026-12-20T10:07:29.070Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -686933,9 +686933,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:33.078Z",
-          "nextAttemptAt": "2026-12-19T10:43:33.078Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:29.664Z",
+          "nextAttemptAt": "2026-12-20T10:07:29.664Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -687133,9 +687133,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:33.674Z",
-          "nextAttemptAt": "2026-12-19T10:43:33.674Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:30.264Z",
+          "nextAttemptAt": "2026-12-20T10:07:30.264Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -687282,9 +687282,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:34.342Z",
-          "nextAttemptAt": "2026-12-19T10:43:34.342Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:30.859Z",
+          "nextAttemptAt": "2026-12-20T10:07:30.859Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -687462,9 +687462,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:34.958Z",
-          "nextAttemptAt": "2026-12-19T10:43:34.958Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:31.459Z",
+          "nextAttemptAt": "2026-12-20T10:07:31.459Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -687621,9 +687621,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:35.564Z",
-          "nextAttemptAt": "2026-12-19T10:43:35.564Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:32.053Z",
+          "nextAttemptAt": "2026-12-20T10:07:32.053Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688002,9 +688002,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:36.165Z",
-          "nextAttemptAt": "2026-12-19T10:43:36.165Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:32.649Z",
+          "nextAttemptAt": "2026-12-20T10:07:32.649Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688169,9 +688169,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:37.077Z",
-          "nextAttemptAt": "2026-12-19T10:43:37.077Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:33.245Z",
+          "nextAttemptAt": "2026-12-20T10:07:33.245Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688326,9 +688326,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:37.681Z",
-          "nextAttemptAt": "2026-12-19T10:43:37.681Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:33.844Z",
+          "nextAttemptAt": "2026-12-20T10:07:33.844Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688546,9 +688546,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:38.296Z",
-          "nextAttemptAt": "2026-12-19T10:43:38.296Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:34.444Z",
+          "nextAttemptAt": "2026-12-20T10:07:34.444Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688695,9 +688695,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:38.891Z",
-          "nextAttemptAt": "2026-12-19T10:43:38.891Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:35.365Z",
+          "nextAttemptAt": "2026-12-20T10:07:35.365Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -688876,9 +688876,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:39.502Z",
-          "nextAttemptAt": "2026-12-19T10:43:39.502Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:35.966Z",
+          "nextAttemptAt": "2026-12-20T10:07:35.966Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -689102,9 +689102,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:40.105Z",
-          "nextAttemptAt": "2026-12-19T10:43:40.105Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:36.567Z",
+          "nextAttemptAt": "2026-12-20T10:07:36.567Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -689305,9 +689305,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:40.711Z",
-          "nextAttemptAt": "2026-12-19T10:43:40.711Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:37.165Z",
+          "nextAttemptAt": "2026-12-20T10:07:37.165Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -689467,9 +689467,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:41.320Z",
-          "nextAttemptAt": "2026-12-19T10:43:41.320Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:37.763Z",
+          "nextAttemptAt": "2026-12-20T10:07:37.763Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -689612,9 +689612,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:41.924Z",
-          "nextAttemptAt": "2026-12-19T10:43:41.924Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:38.364Z",
+          "nextAttemptAt": "2026-12-20T10:07:38.364Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -689827,9 +689827,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:42.523Z",
-          "nextAttemptAt": "2026-12-19T10:43:42.523Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:38.960Z",
+          "nextAttemptAt": "2026-12-20T10:07:38.960Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -690005,9 +690005,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:43.428Z",
-          "nextAttemptAt": "2026-12-19T10:43:43.428Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:39.557Z",
+          "nextAttemptAt": "2026-12-20T10:07:39.557Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -690185,9 +690185,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:44.055Z",
-          "nextAttemptAt": "2026-12-19T10:43:44.055Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:40.176Z",
+          "nextAttemptAt": "2026-12-20T10:07:40.176Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -690392,9 +690392,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:44.672Z",
-          "nextAttemptAt": "2026-12-19T10:43:44.672Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:41.008Z",
+          "nextAttemptAt": "2026-12-20T10:07:41.008Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -690595,9 +690595,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:45.281Z",
-          "nextAttemptAt": "2026-12-19T10:43:45.281Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:42.003Z",
+          "nextAttemptAt": "2026-12-20T10:07:42.003Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -691639,9 +691639,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:45.882Z",
-          "nextAttemptAt": "2026-12-19T10:43:45.882Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:42.600Z",
+          "nextAttemptAt": "2026-12-20T10:07:42.600Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -691792,9 +691792,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:46.486Z",
-          "nextAttemptAt": "2026-12-19T10:43:46.486Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:43.198Z",
+          "nextAttemptAt": "2026-12-20T10:07:43.198Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -692022,9 +692022,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:47.087Z",
-          "nextAttemptAt": "2026-12-19T10:43:47.087Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:43.805Z",
+          "nextAttemptAt": "2026-12-20T10:07:43.805Z",
+          "failures": 12,
           "reason": "http_404"
         },
         "cover": {
@@ -692245,9 +692245,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:47.710Z",
-          "nextAttemptAt": "2026-12-19T10:43:47.710Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:44.404Z",
+          "nextAttemptAt": "2026-12-20T10:07:44.404Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -692427,9 +692427,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:48.307Z",
-          "nextAttemptAt": "2026-12-19T10:43:48.307Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:45.000Z",
+          "nextAttemptAt": "2026-12-20T10:07:45.000Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -692654,9 +692654,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:48.913Z",
-          "nextAttemptAt": "2026-12-19T10:43:48.913Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:45.599Z",
+          "nextAttemptAt": "2026-12-20T10:07:45.599Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -692887,9 +692887,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:49.831Z",
-          "nextAttemptAt": "2026-12-19T10:43:49.831Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:46.197Z",
+          "nextAttemptAt": "2026-12-20T10:07:46.197Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -693102,9 +693102,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:50.438Z",
-          "nextAttemptAt": "2026-12-19T10:43:50.438Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:46.800Z",
+          "nextAttemptAt": "2026-12-20T10:07:46.800Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -693334,9 +693334,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:51.053Z",
-          "nextAttemptAt": "2026-12-19T10:43:51.053Z",
-          "failures": 10,
+          "checkedAt": "2026-12-19T12:47:47.399Z",
+          "nextAttemptAt": "2026-12-20T10:07:47.399Z",
+          "failures": 11,
           "reason": "http_404"
         }
       },
@@ -693562,9 +693562,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:51.655Z",
-          "nextAttemptAt": "2026-12-19T10:43:51.655Z",
-          "failures": 11,
+          "checkedAt": "2026-12-19T12:47:48.315Z",
+          "nextAttemptAt": "2026-12-20T10:07:48.315Z",
+          "failures": 12,
           "reason": "http_404"
         },
         "cover": {
@@ -693787,9 +693787,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T13:23:52.908Z",
-          "nextAttemptAt": "2026-12-19T10:43:52.908Z",
-          "failures": 9,
+          "checkedAt": "2026-12-19T12:47:48.912Z",
+          "nextAttemptAt": "2026-12-20T10:07:48.912Z",
+          "failures": 10,
           "reason": "http_404"
         }
       },
@@ -696392,9 +696392,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T22:38:03.384Z",
-          "nextAttemptAt": "2026-12-19T09:18:03.384Z",
-          "failures": 8,
+          "checkedAt": "2026-12-19T12:47:49.513Z",
+          "nextAttemptAt": "2026-12-20T10:07:49.513Z",
+          "failures": 9,
           "reason": "http_404"
         }
       },
@@ -696551,9 +696551,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-18T22:38:03.993Z",
-          "nextAttemptAt": "2026-12-19T09:18:03.993Z",
-          "failures": 8,
+          "checkedAt": "2026-12-19T12:47:50.110Z",
+          "nextAttemptAt": "2026-12-20T10:07:50.110Z",
+          "failures": 9,
           "reason": "http_404"
         }
       },
@@ -702612,9 +702612,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:57:34.119Z",
-          "nextAttemptAt": "2026-12-19T11:17:34.119Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:47:50.706Z",
+          "nextAttemptAt": "2026-12-19T23:27:50.706Z",
+          "failures": 8,
           "reason": "http_404"
         }
       },
@@ -702774,9 +702774,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:57:34.780Z",
-          "nextAttemptAt": "2026-12-19T11:17:34.780Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:47:51.304Z",
+          "nextAttemptAt": "2026-12-19T23:27:51.304Z",
+          "failures": 8,
           "reason": "http_404"
         }
       },
@@ -702964,9 +702964,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:57:35.446Z",
-          "nextAttemptAt": "2026-12-19T11:17:35.446Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:47:51.903Z",
+          "nextAttemptAt": "2026-12-19T23:27:51.903Z",
+          "failures": 8,
           "reason": "http_404"
         }
       },
@@ -703086,9 +703086,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:57:36.123Z",
-          "nextAttemptAt": "2026-12-19T11:17:36.123Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:47:52.505Z",
+          "nextAttemptAt": "2026-12-19T23:27:52.505Z",
+          "failures": 8,
           "reason": "http_404"
         }
       },
@@ -703309,9 +703309,9 @@
         },
         "bangumi": {
           "status": "failed",
-          "checkedAt": "2026-12-19T05:57:36.790Z",
-          "nextAttemptAt": "2026-12-19T11:17:36.790Z",
-          "failures": 7,
+          "checkedAt": "2026-12-19T12:47:53.107Z",
+          "nextAttemptAt": "2026-12-19T23:27:53.107Z",
+          "failures": 8,
           "reason": "http_404"
         }
       },
