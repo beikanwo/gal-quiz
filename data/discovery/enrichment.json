@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-23T06:30:33.098Z",
+  "startedAt": "2026-12-23T14:18:30.321Z",
   "before": {
     "total": 3561,
     "detailed": 3560,
@@ -17,404 +17,168 @@
   "stages": {
     "vndb": 0,
     "community": 0,
-    "bangumi": 131,
+    "bangumi": 44,
     "cover": 0
   },
   "failures": [
     {
-      "workId": "v24381",
+      "workId": "v660",
       "stage": "bangumi"
     },
     {
-      "workId": "v19269",
+      "workId": "v3992",
       "stage": "bangumi"
     },
     {
-      "workId": "v19365",
+      "workId": "v6678",
       "stage": "bangumi"
     },
     {
-      "workId": "v19663",
+      "workId": "v652",
       "stage": "bangumi"
     },
     {
-      "workId": "v20406",
+      "workId": "v24320",
       "stage": "bangumi"
     },
     {
-      "workId": "v20695",
+      "workId": "v26523",
       "stage": "bangumi"
     },
     {
-      "workId": "v21199",
+      "workId": "v12984",
       "stage": "bangumi"
     },
     {
-      "workId": "v23281",
+      "workId": "v26376",
       "stage": "bangumi"
     },
     {
-      "workId": "v23314",
+      "workId": "v1115",
       "stage": "bangumi"
     },
     {
-      "workId": "v23464",
+      "workId": "v28666",
       "stage": "bangumi"
     },
     {
-      "workId": "v23732",
+      "workId": "v33205",
       "stage": "bangumi"
     },
     {
-      "workId": "v24016",
+      "workId": "v10082",
       "stage": "bangumi"
     },
     {
-      "workId": "v24728",
+      "workId": "v11993",
       "stage": "bangumi"
     },
     {
-      "workId": "v25198",
+      "workId": "v15761",
       "stage": "bangumi"
     },
     {
-      "workId": "v25996",
+      "workId": "v17002",
       "stage": "bangumi"
     },
     {
-      "workId": "v26232",
+      "workId": "v17638",
       "stage": "bangumi"
     },
     {
-      "workId": "v26547",
+      "workId": "v25707",
       "stage": "bangumi"
     },
     {
-      "workId": "v27072",
+      "workId": "v28332",
       "stage": "bangumi"
     },
     {
-      "workId": "v27492",
+      "workId": "v5855",
       "stage": "bangumi"
     },
     {
-      "workId": "v27829",
+      "workId": "v16338",
       "stage": "bangumi"
     },
     {
-      "workId": "v28875",
+      "workId": "v21295",
       "stage": "bangumi"
     },
     {
-      "workId": "v29312",
+      "workId": "v23458",
       "stage": "bangumi"
     },
     {
-      "workId": "v29313",
+      "workId": "v6291",
       "stage": "bangumi"
     },
     {
-      "workId": "v30162",
+      "workId": "v10793",
       "stage": "bangumi"
     },
     {
-      "workId": "v32308",
+      "workId": "v11301",
       "stage": "bangumi"
     },
     {
-      "workId": "v32624",
+      "workId": "v11487",
       "stage": "bangumi"
     },
     {
-      "workId": "v33721",
+      "workId": "v11686",
       "stage": "bangumi"
     },
     {
-      "workId": "v37758",
+      "workId": "v12292",
       "stage": "bangumi"
     },
     {
-      "workId": "v42887",
+      "workId": "v13694",
       "stage": "bangumi"
     },
     {
-      "workId": "v44890",
+      "workId": "v15393",
       "stage": "bangumi"
     },
     {
-      "workId": "v49274",
+      "workId": "v16483",
       "stage": "bangumi"
     },
     {
-      "workId": "v50152",
+      "workId": "v17790",
       "stage": "bangumi"
     },
     {
-      "workId": "v52209",
+      "workId": "v18681",
       "stage": "bangumi"
     },
     {
-      "workId": "v55877",
+      "workId": "v19142",
       "stage": "bangumi"
     },
     {
-      "workId": "v55886",
+      "workId": "v19385",
       "stage": "bangumi"
     },
     {
-      "workId": "v63184",
+      "workId": "v19769",
       "stage": "bangumi"
     },
     {
-      "workId": "v66872",
+      "workId": "v20227",
       "stage": "bangumi"
     },
     {
-      "workId": "v292",
+      "workId": "v21161",
       "stage": "bangumi"
     },
     {
-      "workId": "v649",
+      "workId": "v21534",
       "stage": "bangumi"
     },
     {
-      "workId": "v2225",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v4037",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v4848",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6750",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v14556",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v19634",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v65624",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10680",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v28",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v590",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1141",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1823",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3194",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3200",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v8664",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v18130",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v25725",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v30216",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v38052",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v201",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v202",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v617",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v729",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1185",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1194",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1270",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1899",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3759",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3859",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6427",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7064",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10933",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v15293",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v16459",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v20623",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v21501",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v22308",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v24730",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v24748",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v51452",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v177",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7583",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10240",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v22783",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v33099",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3326",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7333",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10239",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v11644",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v14061",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v28635",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7838",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7023",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1178",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v2189",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v3034",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v4826",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6414",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7886",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v9177",
+      "workId": "v22302",
       "stage": "bangumi"
     },
     {
@@ -422,131 +186,15 @@
       "stage": "bangumi"
     },
     {
-      "workId": "v25838",
+      "workId": "v23244",
       "stage": "bangumi"
     },
     {
-      "workId": "v47553",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v23744",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1472",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1473",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6555",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6557",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6558",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6559",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6560",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6563",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v6568",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7230",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v7967",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10271",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10652",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10833",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v13632",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v14000",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v14558",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v15869",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v20002",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v21517",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v22033",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v22379",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v24336",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v24702",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v39905",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v1898",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10557",
-      "stage": "bangumi"
-    },
-    {
-      "workId": "v10979",
+      "workId": "v24275",
       "stage": "bangumi"
     }
   ],
-  "updatedAt": "2026-12-23T06:46:25.502Z",
+  "updatedAt": "2026-12-23T14:34:23.504Z",
   "after": {
     "total": 3561,
     "detailed": 3560,
@@ -561,5 +209,5 @@
       "erogamescape": 3197
     }
   },
-  "finishedAt": "2026-12-23T06:46:25.502Z"
+  "finishedAt": "2026-12-23T14:34:23.504Z"
 }
