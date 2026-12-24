@@ -40537,7 +40537,7 @@
             "FGO"
           ],
           "released": "2023-05-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v70327/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>Fate/Grand Order: Unofficial Story Port</span></div><h3>Fate/Grand Order: Unofficial Story Port</h3><p>LOSTBELT / Dark Crow Gamez</p><div class=\"card-heat muted\">2023-05-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v70327/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/17/151817.jpg\" data-cover-full=\"https://t.vndb.org/cv/17/151817.jpg\" alt=\"Fate/Grand Order: Unofficial Story Port封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Fate/Grand Order: Unofficial Story Port</h3><p>LOSTBELT</p><div class=\"card-heat muted\">2023-05-26</div></a></article>"
         },
         {
           "name": "只有两人的海",
@@ -40599,8 +40599,8 @@
             "Determinable Unstable",
             "Determinable Unstable"
           ],
-          "released": "TBA",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28274/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/07/42907.jpg\" alt=\"Determinable Unstable封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Determinable Unstable</h3><p>FreakilyCharming</p><div class=\"card-heat muted\">TBA</div></a></article>"
+          "released": "",
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v28274/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv/07/42907.jpg\" alt=\"Determinable Unstable封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Determinable Unstable</h3><p>FreakilyCharming</p><div class=\"card-heat muted\">发行时间待补充</div></a></article>"
         },
         {
           "name": "CauseCurse -邪神の契り-",
@@ -40676,7 +40676,7 @@
             "more than friend and under sweethearts"
           ],
           "released": "2004-07-09",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v519/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/80/99980.jpg\" data-cover-full=\"https://t.vndb.org/cv/80/99980.jpg\" alt=\"Dear My Friend封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Dear My Friend</h3><p>light</p><div class=\"card-heat muted\">2004-07-09</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v519/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/34/154834.jpg\" data-cover-full=\"https://t.vndb.org/cv/34/154834.jpg\" alt=\"Dear My Friend封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>Dear My Friend</h3><p>light</p><div class=\"card-heat muted\">2004-07-09</div></a></article>"
         },
         {
           "name": "Sultan ~The Lovesong is Forever~",
@@ -41971,7 +41971,7 @@
             "虹色炼金橘子"
           ],
           "released": "2007-08-31",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v803/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/84/137084.jpg\" data-cover-full=\"https://t.vndb.org/cv/84/137084.jpg\" alt=\"虹色鍊金橘子封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>虹色鍊金橘子</h3><p>しらたま</p><div class=\"card-heat muted\">2007-08-31</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v803/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/36/158836.jpg\" data-cover-full=\"https://t.vndb.org/cv/36/158836.jpg\" alt=\"虹色鍊金橘子封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>虹色鍊金橘子</h3><p>しらたま</p><div class=\"card-heat muted\">2007-08-31</div></a></article>"
         },
         {
           "name": "樱吹雪",
@@ -41981,6 +41981,7 @@
             "桜吹雪～千年の恋をしました～",
             "Hanafubuki ~Sennen no Koi o Shimashita~",
             "桜吹雪(はなふぶき) －千年の恋をしました－",
+            "樱吹雪~千年之恋~",
             "樱吹雪 ～千年之恋～"
           ],
           "released": "2009-04-24",
@@ -42072,7 +42073,7 @@
           "aliases": [
             "Mi・da・ra",
             "Mi・da・ra",
-            "Mi da ra"
+            "Mi-da-ra"
           ],
           "released": "2000-12-08",
           "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v6188/\"><div class=\"cover \"><span class=\"cover-fallback\" aria-label=\"暂无封面\"><span>暂无符合展示标准的封面</span>Mi・da・ra</span></div><h3>Mi・da・ra</h3><p>ミンク</p><div class=\"card-heat muted\">2000-12-08</div></a></article>"
@@ -42348,7 +42349,7 @@
             "귀작"
           ],
           "released": "2001-03-30",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1131/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/59/104359.jpg\" data-cover-full=\"https://t.vndb.org/cv/59/104359.jpg\" alt=\"鬼作封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>鬼作</h3><p>elf</p><div class=\"card-heat muted\">2001-03-30</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v1131/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/149726.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/149726.jpg\" alt=\"鬼作封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>鬼作</h3><p>elf</p><div class=\"card-heat muted\">2001-03-30</div></a></article>"
         },
         {
           "name": "インタールード",
@@ -42430,7 +42431,7 @@
             "Rui Calls Tomo"
           ],
           "released": "2008-06-26",
-          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v776/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/26/91726.jpg\" data-cover-full=\"https://t.vndb.org/cv/26/91726.jpg\" alt=\"智以泪聚封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>智以泪聚</h3><p>暁WORKS</p><div class=\"card-heat muted\">2008-06-26</div></a></article>"
+          "html": "<article class=\"work-card\"><a href=\"@@ROOT@@works/v776/\"><div class=\"cover \"><img src=\"https://t.vndb.org/cv.t/96/88196.jpg\" data-cover-full=\"https://t.vndb.org/cv/96/88196.jpg\" alt=\"智以泪聚封面\" loading=\"lazy\" referrerpolicy=\"no-referrer\"></div><h3>智以泪聚</h3><p>暁WORKS</p><div class=\"card-heat muted\">2008-06-26</div></a></article>"
         },
         {
           "name": "詩乃先生の誘惑授業",

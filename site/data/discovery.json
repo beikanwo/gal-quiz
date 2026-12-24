@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T14:37:34.820Z",
+  "updatedAt": "2026-12-24T23:32:30.262Z",
   "entries": [
     {
       "id": "v69315",
@@ -50512,8 +50512,8 @@
         "F/GO",
         "FGO"
       ],
-      "image": null,
-      "subtitle": "LOSTBELT / Dark Crow Gamez",
+      "image": "https://t.vndb.org/cv/17/151817.jpg",
+      "subtitle": "LOSTBELT",
       "path": "works/v70327/"
     },
     {
@@ -50684,7 +50684,7 @@
         "ディア マイ フレンド",
         "more than friend and under sweethearts"
       ],
-      "image": "https://t.vndb.org/cv/80/99980.jpg",
+      "image": "https://t.vndb.org/cv/34/154834.jpg",
       "subtitle": "light",
       "path": "works/v519/"
     },
@@ -52324,7 +52324,7 @@
         "Nijiiro Alchemikan ~Magic of Alchemy~",
         "虹色炼金橘子"
       ],
-      "image": "https://t.vndb.org/cv/84/137084.jpg",
+      "image": "https://t.vndb.org/cv/36/158836.jpg",
       "subtitle": "しらたま",
       "path": "works/v803/"
     },
@@ -52338,6 +52338,7 @@
         "桜吹雪～千年の恋をしました～",
         "Hanafubuki ~Sennen no Koi o Shimashita~",
         "桜吹雪(はなふぶき) －千年の恋をしました－",
+        "樱吹雪~千年之恋~",
         "樱吹雪 ～千年之恋～"
       ],
       "image": "https://t.vndb.org/cv/41/144541.jpg",
@@ -52453,7 +52454,7 @@
       "aliases": [
         "Mi・da・ra",
         "Mi・da・ra",
-        "Mi da ra"
+        "Mi-da-ra"
       ],
       "image": null,
       "subtitle": "ミンク",
@@ -52797,7 +52798,7 @@
         "Kisaku",
         "귀작"
       ],
-      "image": "https://t.vndb.org/cv/59/104359.jpg",
+      "image": "https://t.vndb.org/cv/26/149726.jpg",
       "subtitle": "elf",
       "path": "works/v1131/"
     },
@@ -52900,7 +52901,7 @@
         "ruitomo",
         "Rui Calls Tomo"
       ],
-      "image": "https://t.vndb.org/cv/26/91726.jpg",
+      "image": "https://t.vndb.org/cv/96/88196.jpg",
       "subtitle": "暁WORKS",
       "path": "works/v776/"
     },
