@@ -28,13 +28,32 @@
       "workId": "manual-tadaima-404",
       "confirmedGame": true,
       "note": "投稿简介直接指向作者的《ただいま404号室》发布页，标题剧情与作者介绍一致。"
+    },
+    "bilibili:BV1vpUDzgEWS": {
+      "exclude": true,
+      "note": "视频是游戏评分与TGA相关内容，CLANNAD仅出现在标签中，不是该作品的片段。"
+    },
+    "bilibili:BV1m3UfzSEJE": {
+      "exclude": true,
+      "note": "视频是国际象棋互动内容，千恋万花仅出现在标签中，不是该作品的片段。"
+    },
+    "bilibili:BV1i8UozfEQ5": {
+      "exclude": true,
+      "note": "视频是原创漫画，“魔法少女”是题材标签，不是同名作品。"
+    },
+    "bilibili:BV1J5UXzWEXA": {
+      "exclude": true,
+      "note": "视频是植物大战僵尸2杂谈，“魔法少女”是形容角色的标签，不是同名作品。"
     }
   },
   "works": {
     "manual-tadaima-404": {
       "title": "我回来了，404号室",
       "original": "ただいま404号室",
-      "matchingAliases": ["我回来了404号室", "ただいま404号室"],
+      "matchingAliases": [
+        "我回来了404号室",
+        "ただいま404号室"
+      ],
       "description": "青木昴独自搬进便宜的404号室，意外遇见被困在房间里的幽灵少年狛野凛太。一起生活的两人逐渐发现，这个房间曾经发生过什么。",
       "descriptionLanguage": "中文",
       "descriptionSource": "https://novelgame.jp/games/show/15006",
