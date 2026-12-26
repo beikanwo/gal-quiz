@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { observe,buildSignals,baseline,ageBucket,reclassifyReport } from '../engagement.mjs';
+import { observe,buildSignals,baseline,ageBucket,reclassifyReport,shadowIdentityIssue } from '../engagement.mjs';
 import { biliEngagement } from '../engagement-records.mjs';
 import { trialPeriods } from '../run-engagement.mjs';
 const settings={hotMinLikes:500,favoritesMin:50,douyinFavoriteLikeRatio:.3,bilibiliViewsMin:1000,bilibiliFavoriteViewRatio:.02,commentsMin:30};
@@ -77,4 +77,14 @@ test('门槛重算保存报告口径和原采集时间；已封存或过补充�
   const sealed={...report,finalized:true};
   assert.equal(reclassifyReport(sealed,posts,trial),sealed);
   assert.equal(reclassifyReport(report,posts,trial,'2026-11-09T00:00:00Z'),report);
+});
+test('新作品入库使旧视频产生歧义时，已封存观测不受影响，进行中的观测仍被拦下并指明视频',()=>{
+  const record=r({title:'最有魅力的男主 #galgame',tags:['人狼村之谜','秽翼的尤斯蒂娅']});
+  const before={v1:{id:'v1',title:'人狼村之谜'}},after={...before,v2:{id:'v2',title:'秽翼的尤斯蒂娅'}};
+  const check=(works,sealed,workId='v1')=>shadowIdentityIssue(record,workId,{sealed,catalogWorks:works,identities:works});
+  assert.equal(check(before,false),null);
+  assert.match(check(after,false),/douyin:123.*多个作品/);
+  assert.equal(check(after,true),null);
+  assert.match(check(after,true,'v2'),/不一致/);
+  assert.match(check({v2:after.v2},true),/不存在/);
 });

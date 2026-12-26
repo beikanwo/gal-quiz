@@ -35,6 +35,15 @@ export function baseline(post,posts) {
   }
   return Object.keys(metrics).length?{status:'available',sampleCount:refs.length,ageBucket:bucket,observedAt:target.collectedAt,scope:'observed-candidates',metrics,exceedsNormal:Object.values(metrics).some(m=>m.ratio>=2)}:{status:'insufficient',sampleCount:refs.length,reason:'参考数据缺失或基数过低'};
 }
+// 已封存的观测不会再更新，不能拿之后扩充的资料库重新识别；进行中的数据仍须逐条复核。
+export function shadowIdentityIssue(record,workId,{sealed,catalogWorks,identities,overrides={}}) {
+  const label=`${record.platform}:${record.id}（${workId}）`;
+  if(record.workId!==workId)return `${label} 记录的作品与所属条目不一致`;
+  if(!catalogWorks[workId])return `${label} 引用了资料库中不存在的作品`;
+  if(sealed)return null;
+  const identity=matchWork(record,identities,overrides);
+  return identity.status==='matched'&&identity.workId===workId?null:`${label} ${identity.reason??`现识别为 ${identity.workId}`}`;
+}
 const ownerKey=(r,settings)=>r.author?.id?(settings.authorGroups?.[`${r.platform}:${r.author.id}`]??r.author.id):null;
 export function buildSignals(records,period,settings,posts=[]) {
   const valid=dedupe(records).filter(r=>qualifies(r,period,0)&&r.workId&&!settings.excludeEvidence?.[`${r.platform}:${r.id}`]);

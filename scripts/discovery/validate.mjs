@@ -4,6 +4,7 @@ import path from 'node:path';
 import { readJson } from './io.mjs';
 import { qualifies, canonicalEvidenceUrl, rankEvidence, matchWork } from './core.mjs';
 import { canonicalWorks } from './identity-names.mjs';
+import { shadowIdentityIssue } from './engagement.mjs';
 import { isAllowedFile } from '../../cloudflare/worker.mjs';
 const catalog = await readJson('data/discovery/catalog.json');
 const periods = await readJson('data/discovery/periods.json');
@@ -61,8 +62,8 @@ for(const report of [interaction.preview,...interaction.reports].filter(Boolean)
   for(const kind of ['popular','favorites','discussion','watch','review'])for(const item of data[kind]??[])for(const record of item.evidence){
     assert.equal(record.platform,platform,'影子数据混合了平台');
     assert.ok(qualifies(record,report.period,0),'影子证据超出原投稿范围或数值无效');
-    const identity=matchWork(record,identities,overrides);
-    assert.ok(identity.status==='matched'&&identity.workId===item.workId,'影子证据的作品身份未通过');
+    const issue=shadowIdentityIssue(record,item.workId,{sealed:Boolean(report.finalized||interaction.trial?.endedAt),catalogWorks:catalog.works,identities,overrides});
+    assert.ok(!issue,`影子证据的作品身份未通过：${issue}`);
     for(const value of Object.values(record.metrics??{}))assert.ok(value===null||Number.isSafeInteger(value)&&value>=0,'互动指标不能伪造零或保留无效数值');
   }
 }
