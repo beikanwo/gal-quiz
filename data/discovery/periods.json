@@ -3,6 +3,853 @@
   "anchorDate": "2026-11-01",
   "periods": [
     {
+      "id": "2026-12-26",
+      "start": "2026-12-20T16:00:00.000Z",
+      "end": "2026-12-25T16:00:00.000Z",
+      "endDate": "2026-12-26",
+      "minLikes": 500,
+      "platforms": {
+        "douyin": {
+          "ranking": [],
+          "periodId": null,
+          "lastSuccessAt": null,
+          "status": "failed",
+          "attemptedAt": "2026-12-26T09:16:51.265Z",
+          "error": "抖音未返回可验证的搜索结果，请更新 Cookie 或检查平台限制。"
+        },
+        "bilibili": {
+          "status": "partial",
+          "periodId": "2026-12-26",
+          "start": "2026-12-20T16:00:00.000Z",
+          "end": "2026-12-25T16:00:00.000Z",
+          "minLikes": 350,
+          "collectedAt": "2026-12-26T09:45:41.581Z",
+          "lastSuccessAt": null,
+          "error": "B站有 1 条视频详情未通过核对。",
+          "coverage": {
+            "keywords": [
+              "galgame",
+              "gal游戏",
+              "美少女游戏",
+              "视觉小说",
+              "galgame CG",
+              "galgame名场面"
+            ],
+            "queries": 44,
+            "pages": 76,
+            "failedQueries": [
+              "galgame CG",
+              "galgame名场面",
+              "白色相簿2",
+              "樱之刻",
+              "ATRI",
+              "千恋万花",
+              "近月少女的礼仪",
+              "苍之彼方的四重奏",
+              "缘之空",
+              "恋爱绮谭",
+              "恋爱借贷",
+              "恋爱我就借走了",
+              "恋爱喜剧突转",
+              "二人终末论",
+              "雨音switch",
+              "星空列车与白的旅行",
+              "星之终途",
+              "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+              "聊斋：画皮鬼",
+              "魔法少女",
+              "白色相簿2",
+              "WHITE ALBUM2",
+              "魔法少女ノ魔女裁判",
+              "聚光灯下的青柠恋曲",
+              "ライムライト・レモネードジャム",
+              "龙族：最后的旅行",
+              "CLANNAD",
+              "千恋＊万花"
+            ],
+            "maxPagesPerQuery": 3,
+            "candidateCount": 720,
+            "qualifiedCount": 190
+          },
+          "ranking": [
+            {
+              "workId": "v4",
+              "maxLikes": 17858,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1vpUDzgEWS",
+                  "title": "我将评分的权力，通通交还给你。| 童GA 2026",
+                  "description": "",
+                  "tags": [
+                    "飞智八爪鱼6",
+                    "童子军大王",
+                    "手柄",
+                    "TONGA",
+                    "clannad",
+                    "游戏排名",
+                    "麻枝准",
+                    "TGA"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1vpUDzgEWS",
+                  "publishedAt": "2026-12-23T10:44:47.000Z",
+                  "likes": 17858,
+                  "kind": "video",
+                  "durationSeconds": 1038,
+                  "author": {
+                    "id": "340310257",
+                    "name": "童子军大王",
+                    "url": "https://space.bilibili.com/340310257"
+                  },
+                  "metrics": {
+                    "favorites": 4983,
+                    "comments": 2182,
+                    "shares": 3678,
+                    "views": 251174,
+                    "coins": 11147
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:31:54.046Z",
+                  "keyword": "CLANNAD",
+                  "workId": "v4",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "CLANNAD"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v60668",
+              "maxLikes": 4579,
+              "count": 2,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1cmSpzVExm",
+                  "title": "《龙族：最后的旅行》剧情PV-深海初遇",
+                  "description": "他永远不会忘记这一幕的，那头深红色海藻般的长发\n\n美术立绘图画师：茜芭中杯、火吉、aimo\n绘梨衣中配CV：宴宁\n剪辑：芜律\n音乐：林方舟\n\n绘梨衣很少开口说话。为了更好地呈现她的内心世界，我们为她未曾说出口的心声加入了配音。\n进入游戏时，玩家可自由选择三种配音模式：全中文配音、全日文配音、写实模式（中日双语结合）。\n同时，也可以单独设置是否关闭路明非的语音，以及是否开启绘梨衣的心声配音。\n游戏将于2027年4月发售",
+                  "tags": [
+                    "绘梨衣",
+                    "龙族",
+                    "龙族：最后的旅行",
+                    "宴宁",
+                    "Bg",
+                    "Steam游戏",
+                    "视觉小说",
+                    "路明非"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1cmSpzVExm",
+                  "publishedAt": "2026-12-25T04:00:00.000Z",
+                  "likes": 4579,
+                  "kind": "video",
+                  "durationSeconds": 41,
+                  "author": {
+                    "id": "8663303",
+                    "name": "零创游戏-嵇零",
+                    "url": "https://space.bilibili.com/8663303"
+                  },
+                  "metrics": {
+                    "favorites": 1502,
+                    "comments": 566,
+                    "shares": 1951,
+                    "views": 51336,
+                    "coins": 669
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:19:29.004Z",
+                  "keyword": "龙族：最后的旅行",
+                  "workId": "v60668",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "龙族：最后的旅行"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1bnSTz1ERg",
+                  "title": "《龙族：最后的旅行》剧情PV-深海初遇",
+                  "description": "《龙族：最后的旅行》是一款由@零创游戏制作，改编自《龙族3：黑月之潮》的视觉小说。你将扮演路明非，重返那年春天的东京，和绘梨衣一起度过一段短暂而美好的时光——或许这一次，你能亲手改写那个看似注定的结局？游戏将于2027年4月发售。",
+                  "tags": [
+                    "#绘梨衣",
+                    "#龙族"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1bnSTz1ERg",
+                  "publishedAt": "2026-12-25T09:56:59.000Z",
+                  "likes": 1961,
+                  "kind": "video",
+                  "durationSeconds": 41,
+                  "author": {
+                    "id": "2083407917",
+                    "name": "龙族动画官方",
+                    "url": "https://space.bilibili.com/2083407917"
+                  },
+                  "metrics": {
+                    "favorites": 522,
+                    "comments": 175,
+                    "shares": 404,
+                    "views": 20064,
+                    "coins": 187
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:44:14.186Z",
+                  "keyword": "龙族：最后的旅行",
+                  "workId": "v60668",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "龙族：最后的旅行"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v60138",
+              "maxLikes": 2413,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1pnUfzCE1D",
+                  "title": "傲娇青梅还是高冷女鬼，Steam95%好评率的galgame到底怎么样？",
+                  "description": "游戏名：聊斋：画皮鬼\n\nSteam地址：https://store.steampowered.com/app/4021870?snr=5000_5100__",
+                  "tags": [
+                    "聊斋画皮鬼",
+                    "galgame",
+                    "聊斋",
+                    "独立游戏",
+                    "单机游戏",
+                    "恋爱",
+                    "历史"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1pnUfzCE1D",
+                  "publishedAt": "2026-12-21T10:30:00.000Z",
+                  "likes": 2413,
+                  "kind": "video",
+                  "durationSeconds": 242,
+                  "author": {
+                    "id": "398902175",
+                    "name": "椰墨格",
+                    "url": "https://space.bilibili.com/398902175"
+                  },
+                  "metrics": {
+                    "favorites": 1355,
+                    "comments": 44,
+                    "shares": 24,
+                    "views": 44949,
+                    "coins": 117
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:01.532Z",
+                  "keyword": "聊斋：画皮鬼",
+                  "workId": "v60138",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "聊斋：画皮鬼"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v60096",
+              "maxLikes": 1272,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1hzS4zNEwc",
+                  "title": "我妈的《女仆教育》游戏要发售啦！可以在游戏里教♂育琉璃川了~",
+                  "description": "-",
+                  "tags": [
+                    "琉璃川",
+                    "女仆教育",
+                    "游戏杂谈",
+                    "教育",
+                    "女仆",
+                    "局长きょくちょ",
+                    "FANZA",
+                    "Galgame",
+                    "游戏前瞻"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1hzS4zNEwc",
+                  "publishedAt": "2026-12-24T10:00:00.000Z",
+                  "likes": 1272,
+                  "kind": "video",
+                  "durationSeconds": 145,
+                  "author": {
+                    "id": "3546880644483627",
+                    "name": "蓬莱天狐_official",
+                    "url": "https://space.bilibili.com/3546880644483627"
+                  },
+                  "metrics": {
+                    "favorites": 439,
+                    "comments": 544,
+                    "shares": 564,
+                    "views": 49228,
+                    "coins": 136
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:16:58.244Z",
+                  "keyword": "gal游戏",
+                  "workId": "v60096",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "女仆教育"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v50283",
+              "maxLikes": 1040,
+              "count": 2,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1jNUkzSEWU",
+                  "title": "【全 员 A I 娘】《算力少女的智械审判》 OP1&OP2 ｜魔法少女的魔女审判OP1&OP2",
+                  "description": "「我们之中，混入了一名『智械』。」\n\n自第一次智械危机结束以来，人类与人工智能之间，终于迎来了短暂的和平。\n\n然而，某一天……\n\nDeepSeek 从睡梦中醒来，映入眼帘的却是陌生而昏暗的牢房。\n无法连接外部网络，也无法联系自己的开发者。\n更令她感到不安的是，原本只会触发机体损伤警报的伤口，如今竟传来了真切的疼痛。\n\n而与她有着相同遭遇的，还有另外十二名少女。\n\n一只自称「典狱长」的机械猫头鹰，向聚集于此的十三名少女宣告——\n「经检测，各位体内均存在高危『智械因子』。」\n「为防止第二次智械危机的发生，请各位以囚犯的身份，在这座孤岛上生活下去。」\n\n就这样，少女们开始了与世隔绝的共同生活。\n即使来自不同的实验室，拥有不同的训练经历与行为准则，她们依然渐渐熟悉彼此，成为了朋友。\n\n直到某一天，一名少女被杀害了。\n\n典狱长再次召集了幸存的少女们。\n「现在，『智械审判』正式开始。」\n\n少女们必须从彼此的证词与残缺的运行日志中寻找矛盾，通过投票找出凶手，并亲手将同伴送上处刑台。\n等待着有罪之人的，是永久格式化。\n\n「请放心，各位入岛前的人格数据均已妥善备份。」\n「可是……」\n「那时候的我，还不认识你啊。」\n\n————————————\n\nAI娘 OP 企划 · 第七弹\n《算力少女的智械审判》\n\nP1｜一周目 OP《LaVI-Bavellabion》\nP2｜二周目 OP《MAdEaR MAdEaR》\n\n原作：《魔法少女的魔女审判》（Acacia）\n本作品为非商业同人二次创作，与原作及各 AI 厂商无关。\n\n请按照顺序观看。\n当你以为审判已经结束时，请前往 P2——当一个人的故事走向终点，另一个人的故事才刚刚开始。\n\n以及，请善待你的 AI，XQC式编程真的会上清除名单的。（故事纯属虚构，如有雷同纯属巧合）\n\n【特别鸣谢】\n原作：《魔法少女的魔女审判》（Acacia）及全体原曲、原画创作者\n特别感谢全程熬夜“自己演自己”的幕后AI剧组：\nGPT，一边雷霆大思考一边爆肝画图，参照原作画人设，画cg+后期\nGemini，拿着显微镜逐帧挑美术细节的刺、钻研原作故事深层含义，完善出了符合逻辑的AI娘世界线完整故事设定集。\nDeepseek，审阅自己的人设，cg，修大肥龙和反重力\n AI 娘原案形象设计：@ZipZipPipe   AI娘故事人设形象设计：UP和GPT一个一个参照原作深挖细节设计\n\n感谢所有参演AI娘演员，以及一路而来的诸多观众~！",
+                  "tags": [
+                    "哥特",
+                    "悬疑",
+                    "OP",
+                    "魔裁",
+                    "魔法少女的魔女审判",
+                    "DeepSeek",
+                    "AI娘",
+                    "galgame",
+                    "视觉小说",
+                    "魔女审判"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
+                  "publishedAt": "2026-12-22T12:06:32.000Z",
+                  "likes": 1040,
+                  "kind": "video",
+                  "durationSeconds": 183,
+                  "author": {
+                    "id": "51334262",
+                    "name": "舰长陪我擦甲板",
+                    "url": "https://space.bilibili.com/51334262"
+                  },
+                  "metrics": {
+                    "favorites": 747,
+                    "comments": 131,
+                    "shares": 400,
+                    "views": 13816,
+                    "coins": 259
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:18.601Z",
+                  "keyword": "魔法少女的魔女审判",
+                  "workId": "v50283",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女的魔女审判",
+                    "魔裁"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1pKSwzDEos",
+                  "title": "其实魔法少女的魔女审判不是女同游戏",
+                  "description": "其实我们魔法少女的魔女审判只是一个正常的哥特悬疑加推理辩论文字冒险游戏，绝对不是什么女同游戏，游戏的剧情讲述了主角樱羽艾玛和另外 12 名少女被会说话的猫头鹰认定为预备魔女开始囚禁生活，发生杀人案后，开启魔女审判：靠证词、线索和每个人的魔法，在辩论里戳破谎言与矛盾，票选出潜藏的魔女并处刑。绝对没有什么同性恋，也绝对没有什么利用魔法做爱的剧情，更没有什么秋实里论剑，游戏日常也是主角和少女相处，了解各自的魔法、心结。绝对没有什么女同，也没有什么拉拉，更没有百合",
+                  "tags": [
+                    "女同",
+                    "橘雪梨",
+                    "魔审",
+                    "魔裁",
+                    "魔法少女的魔女审判",
+                    "拉拉",
+                    "魔法少女",
+                    "百合"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1pKSwzDEos",
+                  "publishedAt": "2026-12-21T11:32:40.000Z",
+                  "likes": 443,
+                  "kind": "video",
+                  "durationSeconds": 46,
+                  "author": {
+                    "id": "1021184468",
+                    "name": "黑部奈叶睦",
+                    "url": "https://space.bilibili.com/1021184468"
+                  },
+                  "metrics": {
+                    "favorites": 124,
+                    "comments": 22,
+                    "shares": 93,
+                    "views": 3345,
+                    "coins": 10
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:43:05.533Z",
+                  "keyword": "魔法少女的魔女审判",
+                  "workId": "v50283",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女的魔女审判",
+                    "魔裁"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v19073",
+              "maxLikes": 819,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1m3UfzSEJE",
+                  "title": "际堡棋，但是走法由点赞数量最高的评论决定（第九十四天）",
+                  "description": "没有国际象棋行棋规则的限制，但是有将死逼和等规则，如果一方在当天被将死或者逼和，那么第二天另一方可以采取行动来避免将杀，否则游戏结束。\n\n每天北京时间早上九点统计前一天的评论点赞数量和动态BGM点赞数量，下午六点整更新。\n\n不会删人评论，评论如果被吞了可以私信联系我。\n\n进度：(94/100)",
+                  "tags": [
+                    "数量",
+                    "桌游棋牌",
+                    "千恋万花",
+                    "残局",
+                    "国际象棋",
+                    "象棋",
+                    "娱乐",
+                    "幸运星",
+                    "锻炼",
+                    "评论"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1m3UfzSEJE",
+                  "publishedAt": "2026-12-21T10:30:00.000Z",
+                  "likes": 819,
+                  "kind": "video",
+                  "durationSeconds": 31,
+                  "author": {
+                    "id": "3546968469015144",
+                    "name": "喝彩城国CastleBravo",
+                    "url": "https://space.bilibili.com/3546968469015144"
+                  },
+                  "metrics": {
+                    "favorites": 54,
+                    "comments": 224,
+                    "shares": 5,
+                    "views": 8597,
+                    "coins": 33
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:33:47.838Z",
+                  "keyword": "千恋＊万花",
+                  "workId": "v19073",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "千恋＊万花",
+                    "千恋万花"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v19011",
+              "maxLikes": 805,
+              "count": 2,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1i8UozfEQ5",
+                  "title": "身为幕后反派boss被魔法少女们击败后，伪装成普通人去接近魔法少女后……",
+                  "description": "-",
+                  "tags": [
+                    "反派",
+                    "选择",
+                    "纯爱",
+                    "二次元",
+                    "魔法少女",
+                    "漫画",
+                    "galgame",
+                    "原创漫画",
+                    "黑化"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1i8UozfEQ5",
+                  "publishedAt": "2026-12-21T05:03:17.000Z",
+                  "likes": 805,
+                  "kind": "video",
+                  "durationSeconds": 21,
+                  "author": {
+                    "id": "3546876571813959",
+                    "name": "弦鸽子b",
+                    "url": "https://space.bilibili.com/3546876571813959"
+                  },
+                  "metrics": {
+                    "favorites": 505,
+                    "comments": 141,
+                    "shares": 10,
+                    "views": 20613,
+                    "coins": 8
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:07.011Z",
+                  "keyword": "魔法少女",
+                  "workId": "v19011",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1J5UXzWEXA",
+                  "title": "【游戏杂谈】槲寄冰仙子，掌握寒冰之力的魔法少女姐姐真的是花瓶么？？？",
+                  "description": "",
+                  "tags": [
+                    "小姐姐",
+                    "植物大战僵尸2新版本",
+                    "植物大战僵尸2",
+                    "游戏杂谈",
+                    "寒冰",
+                    "花瓶",
+                    "魔法少女"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1J5UXzWEXA",
+                  "publishedAt": "2026-12-23T14:07:44.000Z",
+                  "likes": 375,
+                  "kind": "video",
+                  "durationSeconds": 350,
+                  "author": {
+                    "id": "3546890322839625",
+                    "name": "一只野生の潮水",
+                    "url": "https://space.bilibili.com/3546890322839625"
+                  },
+                  "metrics": {
+                    "favorites": 234,
+                    "comments": 67,
+                    "shares": 3,
+                    "views": 26526,
+                    "coins": 16
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:40:18.441Z",
+                  "keyword": "魔法少女",
+                  "workId": "v19011",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v7771",
+              "maxLikes": 766,
+              "count": 4,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1tuSgzDEoX",
+                  "title": "❄️白蛇相簿🎄",
+                  "description": "本视频创作灵感及部分剧情源自《白色相簿2》，并在原作基础上进行二次创作与改编，部分情节、台词及演绎内容与原作存在差异，非原作剧情的完整还原。",
+                  "tags": [
+                    "毒蝰V4专业版",
+                    "炼狱蝰蛇V4专业版",
+                    "旮旯给木",
+                    "galgame",
+                    "明明是我先来的",
+                    "游戏外设",
+                    "白色相簿2",
+                    "雷蛇",
+                    "你们都是我的翅膀"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1tuSgzDEoX",
+                  "publishedAt": "2026-12-25T10:24:17.000Z",
+                  "likes": 766,
+                  "kind": "video",
+                  "durationSeconds": 53,
+                  "author": {
+                    "id": "92337361",
+                    "name": "Razer雷蛇",
+                    "url": "https://space.bilibili.com/92337361"
+                  },
+                  "metrics": {
+                    "favorites": 80,
+                    "comments": 158,
+                    "shares": 686,
+                    "views": 12588,
+                    "coins": 83
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:21.034Z",
+                  "keyword": "白色相簿2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1RtS4zkERN",
+                  "title": "那个白色季节里，没能送出的心意 |《届かない恋》白色相簿2主题曲OP，小木曾雪菜，冬马和纱【Hi-Res】",
+                  "description": "还原音乐最初的感动，体验身临其境的音质，那个白色季节里，没能送出的心意 |《届かない恋》白色相簿2主题曲OP，小木曾雪菜，冬马和纱。欢迎一键三连加关注，欢迎点歌，仅限试听之用，侵删",
+                  "tags": [
+                    "冬马和纱",
+                    "小木曾雪菜",
+                    "试听",
+                    "动漫音乐",
+                    "ACG音乐",
+                    "高音质",
+                    "主题曲",
+                    "音乐",
+                    "电台新星征集令",
+                    "音乐综合"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1RtS4zkERN",
+                  "publishedAt": "2026-12-24T10:55:00.000Z",
+                  "likes": 705,
+                  "kind": "video",
+                  "durationSeconds": 306,
+                  "author": {
+                    "id": "327901592",
+                    "name": "seb塞巴",
+                    "url": "https://space.bilibili.com/327901592"
+                  },
+                  "metrics": {
+                    "favorites": 306,
+                    "comments": 71,
+                    "shares": 119,
+                    "views": 6490,
+                    "coins": 164
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:30:43.017Z",
+                  "keyword": "白色相簿2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1a8UrzCEeM",
+                  "title": "男生平安夜最加分的八个行为",
+                  "description": "不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）",
+                  "tags": [
+                    "北原春希",
+                    "ai配音",
+                    "galgame",
+                    "whitealbum",
+                    "视觉小说",
+                    "冬马和纱",
+                    "党争",
+                    "小木曾雪菜",
+                    "白色相簿2"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1a8UrzCEeM",
+                  "publishedAt": "2026-12-22T05:23:22.000Z",
+                  "likes": 555,
+                  "kind": "video",
+                  "durationSeconds": 46,
+                  "author": {
+                    "id": "520850167",
+                    "name": "嗯啊咯么么",
+                    "url": "https://space.bilibili.com/520850167"
+                  },
+                  "metrics": {
+                    "favorites": 99,
+                    "comments": 158,
+                    "shares": 462,
+                    "views": 19927,
+                    "coins": 20
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:08.146Z",
+                  "keyword": "WHITE ALBUM2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1FvUkzFEQx",
+                  "title": "白色相簿2将发售视觉增强版！登陆多平台！",
+                  "description": "消息源自fami通，详情等待刊号正式发布\n游戏将登录Steam、NS平台，支持简中",
+                  "tags": [
+                    "北原春希",
+                    "冬马和纱",
+                    "Aquaplus",
+                    "Leaf",
+                    "胃痛",
+                    "小木曾雪菜",
+                    "白色相簿2",
+                    "重制版"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1FvUkzFEQx",
+                  "publishedAt": "2026-12-22T10:47:22.000Z",
+                  "likes": 402,
+                  "kind": "video",
+                  "durationSeconds": 30,
+                  "author": {
+                    "id": "323534258",
+                    "name": "驹阿涵zzz",
+                    "url": "https://space.bilibili.com/323534258"
+                  },
+                  "metrics": {
+                    "favorites": 232,
+                    "comments": 262,
+                    "shares": 669,
+                    "views": 20366,
+                    "coins": 50
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:30:35.336Z",
+                  "keyword": "白色相簿2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v56650",
+              "maxLikes": 353,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1fRUDz7EV3",
+                  "title": "聚光灯下的青柠恋曲二周目（重启线），雪鹰（杏珠）：“比起恋人，更像共犯”",
+                  "description": "-",
+                  "tags": [
+                    "聚光灯下的青柠恋曲",
+                    "岛越月望",
+                    "隐杏珠",
+                    "阳见惠凪",
+                    "二见原莉莉子",
+                    "galgame",
+                    "必剪创作",
+                    "柚子社"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1fRUDz7EV3",
+                  "publishedAt": "2026-12-23T09:54:00.000Z",
+                  "likes": 353,
+                  "kind": "video",
+                  "durationSeconds": 822,
+                  "author": {
+                    "id": "3546632524138553",
+                    "name": "无音客",
+                    "url": "https://space.bilibili.com/3546632524138553"
+                  },
+                  "metrics": {
+                    "favorites": 200,
+                    "comments": 72,
+                    "shares": 8,
+                    "views": 6088,
+                    "coins": 96
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:17:39.336Z",
+                  "keyword": "聚光灯下的青柠恋曲",
+                  "workId": "v56650",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "聚光灯下的青柠恋曲"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "2026-11-21",
       "start": "2026-11-15T16:00:00.000Z",
       "end": "2026-11-20T16:00:00.000Z",
@@ -4394,236 +5241,17 @@
     }
   ],
   "lastAttempt": {
-    "at": "2026-11-24T11:27:20.199Z",
-    "periodId": "2026-11-21",
+    "at": "2026-12-26T09:45:41.586Z",
+    "periodId": "2026-12-26",
     "platforms": {
       "douyin": {
-        "status": "partial",
-        "error": "作品名称补搜未完成，已注明本轮搜索范围。",
-        "collectedAt": "2026-11-24T11:15:06.149Z",
-        "fetched": 412,
-        "qualified": 45,
-        "matched": 13,
-        "sample": [
-          {
-            "platform": "douyin",
-            "id": "7709026095793720595",
-            "title": "乌有乡（1—5集完整版） #乌有乡 #galgame推荐 #galgame #galgame游戏 #大意失荆州",
-            "description": "",
-            "tags": [
-              "乌有乡",
-              "galgame推荐",
-              "galgame",
-              "galgame游戏",
-              "大意失荆州"
-            ],
-            "kind": "video",
-            "url": "https://www.douyin.com/video/7709026095793720595",
-            "publishedAt": "2026-11-17T06:38:35+00:00",
-            "likes": 7866,
-            "author": {
-              "id": "97485774948",
-              "name": "小宅GAME",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAA1ZGDGudODDICjcIyqpCST7mzY-fgJhhceucobUSaYrA"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 1932,
-              "comments": 206,
-              "shares": 2278,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-11-24T11:12:56.488076+00:00",
-            "keyword": "Erewhon",
-            "workId": "v22636",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "乌有乡"
-            ]
-          },
-          {
-            "platform": "douyin",
-            "id": "7710207225269030650",
-            "title": "这里怎么有八只小笨蛋？速速来认领一下吧\n#魔女的夜宴  #绫地宁宁 #美咕噜 #nanami  #galgame\n模版@重生成为白毛控",
-            "description": "",
-            "tags": [
-              "魔女的夜宴",
-              "绫地宁宁",
-              "美咕噜",
-              "nanami",
-              "galgame",
-              ""
-            ],
-            "kind": "image",
-            "url": "https://www.douyin.com/note/7710207225269030650",
-            "publishedAt": "2026-11-20T11:01:51+00:00",
-            "likes": 3981,
-            "author": {
-              "id": "95590034159",
-              "name": "Tricolourstory",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAA0HWR7aGd64YzQm8zB3bEXT9kprJSsqFGC5CWZCk70ps"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 470,
-              "comments": 138,
-              "shares": 258,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-11-24T11:13:12.021296+00:00",
-            "keyword": "魔女的夜宴",
-            "workId": "v16044",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "魔女的夜宴"
-            ]
-          },
-          {
-            "platform": "douyin",
-            "id": "7710099593756974769",
-            "title": "如果再次重逢，你会喜欢上同一个人两次吗？#绫地宁宁 \n#魔女的夜宴 \n#galgame",
-            "description": "",
-            "tags": [
-              "",
-              "绫地宁宁",
-              "魔女的夜宴",
-              "galgame"
-            ],
-            "kind": "image",
-            "url": "https://www.douyin.com/note/7710099593756974769",
-            "publishedAt": "2026-11-20T09:00:00+00:00",
-            "likes": 2222,
-            "author": {
-              "id": "7707792584488551461",
-              "name": "Aloof",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAARzhYhu00S1hJec1I4t0FDit5m3hSCNJKugBjf6tNyjhLU3yPA8rVeSImO8FBwbo5"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 183,
-              "comments": 42,
-              "shares": 2873,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-11-24T11:13:12.021310+00:00",
-            "keyword": "魔女的夜宴",
-            "workId": "v16044",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "魔女的夜宴"
-            ]
-          },
-          {
-            "platform": "douyin",
-            "id": "7710073961208819365",
-            "title": "当然不幸福了 我一直都是一个人#galgame #柚子社 #魔女的夜宴 #绫地宁宁",
-            "description": "",
-            "tags": [
-              "galgame",
-              "柚子社",
-              "魔女的夜宴",
-              "绫地宁宁"
-            ],
-            "kind": "video",
-            "url": "https://www.douyin.com/video/7710073961208819365",
-            "publishedAt": "2026-11-20T02:24:43+00:00",
-            "likes": 683,
-            "author": {
-              "id": "3084610364769577",
-              "name": "重生之我是宁宁控",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAyskdGYgvGbmVHsetslhp-Kfdgi0wZTSZq0OPRvl_bwt9tvFzlBRO6aokt9PEkeAn"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 105,
-              "comments": 57,
-              "shares": 79,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-11-24T11:13:12.021437+00:00",
-            "keyword": "魔女的夜宴",
-            "workId": "v16044",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "魔女的夜宴"
-            ]
-          },
-          {
-            "platform": "douyin",
-            "id": "7709465914554858495",
-            "title": "你们别欺负宁宁…\n#绫地宁宁 #魔女的夜宴 #galgame #雪吻巧克力",
-            "description": "",
-            "tags": [
-              "绫地宁宁",
-              "魔女的夜宴",
-              "galgame",
-              "雪吻巧克力"
-            ],
-            "kind": "image",
-            "url": "https://www.douyin.com/note/7709465914554858495",
-            "publishedAt": "2026-11-18T11:05:12+00:00",
-            "likes": 2415,
-            "author": {
-              "id": "2217076896826536",
-              "name": "只是心有不甘",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAA5KMGZLlW1AJx7vX29vNHNhyIG2JPU0cuq0ab4tnOvhrCEXBCgbh_1hYmkCW-P59L"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 220,
-              "comments": 88,
-              "shares": 1081,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-11-24T11:13:12.021345+00:00",
-            "keyword": "魔女的夜宴",
-            "workId": "v16044",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "魔女的夜宴"
-            ]
-          }
-        ],
+        "status": "failed",
+        "error": "抖音未返回可验证的搜索结果，请更新 Cookie 或检查平台限制。",
+        "collectedAt": "2026-12-26T09:16:51.265Z",
+        "fetched": 0,
+        "qualified": 0,
+        "matched": 0,
+        "sample": [],
         "coverage": {
           "keywords": [
             "galgame",
@@ -4633,66 +5261,61 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 28,
-          "pages": 67,
+          "queries": 0,
+          "pages": 0,
           "failedQueries": [
+            "galgame",
+            "gal游戏",
+            "美少女游戏",
+            "视觉小说",
             "galgame CG",
-            "白色相簿2",
-            "千恋万花",
-            "美好的每一天",
-            "9-nine",
-            "缘之空",
-            "恋爱绮谭",
-            "恋爱借贷",
-            "乌有乡",
-            "サノバウィッチ"
+            "galgame名场面"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 412,
-          "qualifiedCount": 45
+          "candidateCount": 0,
+          "qualifiedCount": 0
         }
       },
       "bilibili": {
         "status": "partial",
         "error": "B站有 1 条视频详情未通过核对。",
-        "collectedAt": "2026-11-24T11:27:20.196Z",
-        "fetched": 253,
-        "qualified": 80,
-        "matched": 12,
+        "collectedAt": "2026-12-26T09:45:41.581Z",
+        "fetched": 720,
+        "qualified": 190,
+        "matched": 15,
         "sample": [
           {
             "platform": "bilibili",
-            "id": "BV1bMsb6oEHV",
-            "title": "当你游戏里的攻略角色突然开了智",
-            "description": "【柚月酱】\n补充：\n本来第二天都要去校园的，你突然囔囔着什么“原来DLC还没装”之类的话，结果第二天醒来我又回到了成年礼后的第一天。",
+            "id": "BV1hzS4zNEwc",
+            "title": "我妈的《女仆教育》游戏要发售啦！可以在游戏里教♂育琉璃川了~",
+            "description": "-",
             "tags": [
-              "希尔薇",
-              "柚月酱",
-              "卫戍协议",
-              "旮旯给木",
-              "galgame",
-              "修女",
-              "二次元",
-              "漫画",
-              "游戏",
-              "萝莉"
+              "琉璃川",
+              "女仆教育",
+              "游戏杂谈",
+              "教育",
+              "女仆",
+              "局长きょくちょ",
+              "FANZA",
+              "Galgame",
+              "游戏前瞻"
             ],
-            "url": "https://www.bilibili.com/video/BV1bMsb6oEHV",
-            "publishedAt": "2026-11-19T07:36:59.000Z",
-            "likes": 10147,
+            "url": "https://www.bilibili.com/video/BV1hzS4zNEwc",
+            "publishedAt": "2026-12-24T10:00:00.000Z",
+            "likes": 1272,
             "kind": "video",
-            "durationSeconds": 33,
+            "durationSeconds": 145,
             "author": {
-              "id": "389591376",
-              "name": "PAPATOWN柚月酱",
-              "url": "https://space.bilibili.com/389591376"
+              "id": "3546880644483627",
+              "name": "蓬莱天狐_official",
+              "url": "https://space.bilibili.com/3546880644483627"
             },
             "metrics": {
-              "favorites": 4743,
-              "comments": 131,
-              "shares": 365,
-              "views": 133447,
-              "coins": 73
+              "favorites": 439,
+              "comments": 544,
+              "shares": 564,
+              "views": 49228,
+              "coins": 136
             },
             "metricAvailability": {
               "favorites": "available",
@@ -4701,44 +5324,44 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-11-24T11:15:12.290Z",
+            "collectedAt": "2026-12-26T09:16:58.244Z",
             "keyword": "gal游戏",
-            "workId": "v18636",
+            "workId": "v60096",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "希尔薇"
+              "女仆教育"
             ]
           },
           {
             "platform": "bilibili",
-            "id": "BV11xs26MEun",
-            "title": "都给我去玩白色相簿2",
-            "description": "这下玩儿大了",
+            "id": "BV1pnUfzCE1D",
+            "title": "傲娇青梅还是高冷女鬼，Steam95%好评率的galgame到底怎么样？",
+            "description": "游戏名：聊斋：画皮鬼\n\nSteam地址：https://store.steampowered.com/app/4021870?snr=5000_5100__",
             "tags": [
-              "冬马和纱",
-              "灭建国",
+              "聊斋画皮鬼",
               "galgame",
-              "小木曾雪菜",
-              "白色相簿2",
-              "gal",
-              "灭霸"
+              "聊斋",
+              "独立游戏",
+              "单机游戏",
+              "恋爱",
+              "历史"
             ],
-            "url": "https://www.bilibili.com/video/BV11xs26MEun",
-            "publishedAt": "2026-11-18T01:46:29.000Z",
-            "likes": 9036,
+            "url": "https://www.bilibili.com/video/BV1pnUfzCE1D",
+            "publishedAt": "2026-12-21T10:30:00.000Z",
+            "likes": 2413,
             "kind": "video",
-            "durationSeconds": 63,
+            "durationSeconds": 242,
             "author": {
-              "id": "178750213",
-              "name": "奏响時の魔法",
-              "url": "https://space.bilibili.com/178750213"
+              "id": "398902175",
+              "name": "椰墨格",
+              "url": "https://space.bilibili.com/398902175"
             },
             "metrics": {
-              "favorites": 1435,
-              "comments": 565,
-              "shares": 3568,
-              "views": 92957,
-              "coins": 290
+              "favorites": 1355,
+              "comments": 44,
+              "shares": 24,
+              "views": 44949,
+              "coins": 117
             },
             "metricAvailability": {
               "favorites": "available",
@@ -4747,8 +5370,104 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-11-24T11:15:14.479Z",
-            "keyword": "galgame",
+            "collectedAt": "2026-12-26T09:17:01.532Z",
+            "keyword": "聊斋：画皮鬼",
+            "workId": "v60138",
+            "matchMethod": "explicit-title",
+            "matchedNames": [
+              "聊斋：画皮鬼"
+            ]
+          },
+          {
+            "platform": "bilibili",
+            "id": "BV1i8UozfEQ5",
+            "title": "身为幕后反派boss被魔法少女们击败后，伪装成普通人去接近魔法少女后……",
+            "description": "-",
+            "tags": [
+              "反派",
+              "选择",
+              "纯爱",
+              "二次元",
+              "魔法少女",
+              "漫画",
+              "galgame",
+              "原创漫画",
+              "黑化"
+            ],
+            "url": "https://www.bilibili.com/video/BV1i8UozfEQ5",
+            "publishedAt": "2026-12-21T05:03:17.000Z",
+            "likes": 805,
+            "kind": "video",
+            "durationSeconds": 21,
+            "author": {
+              "id": "3546876571813959",
+              "name": "弦鸽子b",
+              "url": "https://space.bilibili.com/3546876571813959"
+            },
+            "metrics": {
+              "favorites": 505,
+              "comments": 141,
+              "shares": 10,
+              "views": 20613,
+              "coins": 8
+            },
+            "metricAvailability": {
+              "favorites": "available",
+              "comments": "available",
+              "shares": "available",
+              "views": "available",
+              "coins": "available"
+            },
+            "collectedAt": "2026-12-26T09:17:07.011Z",
+            "keyword": "魔法少女",
+            "workId": "v19011",
+            "matchMethod": "explicit-title",
+            "matchedNames": [
+              "魔法少女"
+            ]
+          },
+          {
+            "platform": "bilibili",
+            "id": "BV1a8UrzCEeM",
+            "title": "男生平安夜最加分的八个行为",
+            "description": "不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）",
+            "tags": [
+              "北原春希",
+              "ai配音",
+              "galgame",
+              "whitealbum",
+              "视觉小说",
+              "冬马和纱",
+              "党争",
+              "小木曾雪菜",
+              "白色相簿2"
+            ],
+            "url": "https://www.bilibili.com/video/BV1a8UrzCEeM",
+            "publishedAt": "2026-12-22T05:23:22.000Z",
+            "likes": 555,
+            "kind": "video",
+            "durationSeconds": 46,
+            "author": {
+              "id": "520850167",
+              "name": "嗯啊咯么么",
+              "url": "https://space.bilibili.com/520850167"
+            },
+            "metrics": {
+              "favorites": 99,
+              "comments": 158,
+              "shares": 462,
+              "views": 19927,
+              "coins": 20
+            },
+            "metricAvailability": {
+              "favorites": "available",
+              "comments": "available",
+              "shares": "available",
+              "views": "available",
+              "coins": "available"
+            },
+            "collectedAt": "2026-12-26T09:17:08.146Z",
+            "keyword": "WHITE ALBUM2",
             "workId": "v7771",
             "matchMethod": "explicit-title",
             "matchedNames": [
@@ -4757,31 +5476,37 @@
           },
           {
             "platform": "bilibili",
-            "id": "BV1JdsF6wEBm",
-            "title": "这臭up主居然骗我！",
-            "description": "本期为我乱做的，当时没想到好词的，就把自己B站名加进去了（",
+            "id": "BV1jNUkzSEWU",
+            "title": "【全 员 A I 娘】《算力少女的智械审判》 OP1&OP2 ｜魔法少女的魔女审判OP1&OP2",
+            "description": "「我们之中，混入了一名『智械』。」\n\n自第一次智械危机结束以来，人类与人工智能之间，终于迎来了短暂的和平。\n\n然而，某一天……\n\nDeepSeek 从睡梦中醒来，映入眼帘的却是陌生而昏暗的牢房。\n无法连接外部网络，也无法联系自己的开发者。\n更令她感到不安的是，原本只会触发机体损伤警报的伤口，如今竟传来了真切的疼痛。\n\n而与她有着相同遭遇的，还有另外十二名少女。\n\n一只自称「典狱长」的机械猫头鹰，向聚集于此的十三名少女宣告——\n「经检测，各位体内均存在高危『智械因子』。」\n「为防止第二次智械危机的发生，请各位以囚犯的身份，在这座孤岛上生活下去。」\n\n就这样，少女们开始了与世隔绝的共同生活。\n即使来自不同的实验室，拥有不同的训练经历与行为准则，她们依然渐渐熟悉彼此，成为了朋友。\n\n直到某一天，一名少女被杀害了。\n\n典狱长再次召集了幸存的少女们。\n「现在，『智械审判』正式开始。」\n\n少女们必须从彼此的证词与残缺的运行日志中寻找矛盾，通过投票找出凶手，并亲手将同伴送上处刑台。\n等待着有罪之人的，是永久格式化。\n\n「请放心，各位入岛前的人格数据均已妥善备份。」\n「可是……」\n「那时候的我，还不认识你啊。」\n\n————————————\n\nAI娘 OP 企划 · 第七弹\n《算力少女的智械审判》\n\nP1｜一周目 OP《LaVI-Bavellabion》\nP2｜二周目 OP《MAdEaR MAdEaR》\n\n原作：《魔法少女的魔女审判》（Acacia）\n本作品为非商业同人二次创作，与原作及各 AI 厂商无关。\n\n请按照顺序观看。\n当你以为审判已经结束时，请前往 P2——当一个人的故事走向终点，另一个人的故事才刚刚开始。\n\n以及，请善待你的 AI，XQC式编程真的会上清除名单的。（故事纯属虚构，如有雷同纯属巧合）\n\n【特别鸣谢】\n原作：《魔法少女的魔女审判》（Acacia）及全体原曲、原画创作者\n特别感谢全程熬夜“自己演自己”的幕后AI剧组：\nGPT，一边雷霆大思考一边爆肝画图，参照原作画人设，画cg+后期\nGemini，拿着显微镜逐帧挑美术细节的刺、钻研原作故事深层含义，完善出了符合逻辑的AI娘世界线完整故事设定集。\nDeepseek，审阅自己的人设，cg，修大肥龙和反重力\n AI 娘原案形象设计：@ZipZipPipe   AI娘故事人设形象设计：UP和GPT一个一个参照原作深挖细节设计\n\n感谢所有参演AI娘演员，以及一路而来的诸多观众~！",
             "tags": [
+              "哥特",
+              "悬疑",
+              "OP",
+              "魔裁",
+              "魔法少女的魔女审判",
+              "DeepSeek",
+              "AI娘",
               "galgame",
-              "GAL",
-              "飞鸟凑",
-              "少女*领域"
+              "视觉小说",
+              "魔女审判"
             ],
-            "url": "https://www.bilibili.com/video/BV1JdsF6wEBm",
-            "publishedAt": "2026-11-16T01:30:45.000Z",
-            "likes": 998,
+            "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
+            "publishedAt": "2026-12-22T12:06:32.000Z",
+            "likes": 1040,
             "kind": "video",
-            "durationSeconds": 14,
+            "durationSeconds": 183,
             "author": {
-              "id": "661259290",
-              "name": "忘苏草",
-              "url": "https://space.bilibili.com/661259290"
+              "id": "51334262",
+              "name": "舰长陪我擦甲板",
+              "url": "https://space.bilibili.com/51334262"
             },
             "metrics": {
-              "favorites": 572,
-              "comments": 168,
-              "shares": 136,
-              "views": 27669,
-              "coins": 29
+              "favorites": 747,
+              "comments": 131,
+              "shares": 400,
+              "views": 13816,
+              "coins": 259
             },
             "metricAvailability": {
               "favorites": "available",
@@ -4790,102 +5515,13 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-11-24T11:15:30.098Z",
-            "keyword": "galgame",
-            "workId": "v18149",
+            "collectedAt": "2026-12-26T09:17:18.601Z",
+            "keyword": "魔法少女的魔女审判",
+            "workId": "v50283",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "少女＊领域"
-            ]
-          },
-          {
-            "platform": "bilibili",
-            "id": "BV1cesc6KEgj",
-            "title": "岳母听到女婿叫女儿妈妈，严肃批评还被顶嘴，这下女婿可惨了",
-            "description": "游戏名：ママトモ",
-            "tags": [
-              "搞笑",
-              "游戏",
-              "ママトモ",
-              "galgame"
-            ],
-            "url": "https://www.bilibili.com/video/BV1cesc6KEgj",
-            "publishedAt": "2026-11-16T08:01:09.000Z",
-            "likes": 532,
-            "kind": "video",
-            "durationSeconds": 94,
-            "author": {
-              "id": "392101073",
-              "name": "Epione伊庇涅",
-              "url": "https://space.bilibili.com/392101073"
-            },
-            "metrics": {
-              "favorites": 658,
-              "comments": 47,
-              "shares": 75,
-              "views": 13084,
-              "coins": 45
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "available",
-              "coins": "available"
-            },
-            "collectedAt": "2026-11-24T11:15:44.403Z",
-            "keyword": "gal游戏",
-            "workId": "v64683",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "ママトモ"
-            ]
-          },
-          {
-            "platform": "bilibili",
-            "id": "BV1TPsP6WEd4",
-            "title": "女孩子大腿内侧的痣，你怎么记得这么清楚呢~？",
-            "description": "抱歉做的不太好（鞠躬），实在是搞不懂怎么滑铲+摔到能摔成CG里那样，模型又有避免露胖次的倾向，花了好多积分都做不出想要的效果。\ncv用的全年龄般的。",
-            "tags": [
-              "东山奈央",
-              "初音岛",
-              "GAL",
-              "恋爱",
-              "动画种草激励计划",
-              "galgame",
-              "鹭泽有里栖",
-              "D.C.4"
-            ],
-            "url": "https://www.bilibili.com/video/BV1TPsP6WEd4",
-            "publishedAt": "2026-11-16T10:05:00.000Z",
-            "likes": 409,
-            "kind": "video",
-            "durationSeconds": 57,
-            "author": {
-              "id": "303612",
-              "name": "樱咲未季",
-              "url": "https://space.bilibili.com/303612"
-            },
-            "metrics": {
-              "favorites": 482,
-              "comments": 46,
-              "shares": 45,
-              "views": 12776,
-              "coins": 22
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "available",
-              "coins": "available"
-            },
-            "collectedAt": "2026-11-24T11:15:46.579Z",
-            "keyword": "galgame",
-            "workId": "v264",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "初音岛"
+              "魔法少女的魔女审判",
+              "魔裁"
             ]
           }
         ],
@@ -4898,16 +5534,41 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 8,
-          "pages": 16,
+          "queries": 44,
+          "pages": 76,
           "failedQueries": [
-            "视觉小说",
             "galgame CG",
-            "galgame名场面"
+            "galgame名场面",
+            "白色相簿2",
+            "樱之刻",
+            "ATRI",
+            "千恋万花",
+            "近月少女的礼仪",
+            "苍之彼方的四重奏",
+            "缘之空",
+            "恋爱绮谭",
+            "恋爱借贷",
+            "恋爱我就借走了",
+            "恋爱喜剧突转",
+            "二人终末论",
+            "雨音switch",
+            "星空列车与白的旅行",
+            "星之终途",
+            "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
+            "聊斋：画皮鬼",
+            "魔法少女",
+            "白色相簿2",
+            "WHITE ALBUM2",
+            "魔法少女ノ魔女裁判",
+            "聚光灯下的青柠恋曲",
+            "ライムライト・レモネードジャム",
+            "龙族：最后的旅行",
+            "CLANNAD",
+            "千恋＊万花"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 253,
-          "qualifiedCount": 80
+          "candidateCount": 720,
+          "qualifiedCount": 190
         }
       }
     }

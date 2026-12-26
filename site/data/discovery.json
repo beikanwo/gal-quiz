@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T06:53:19.945Z",
+  "updatedAt": "2026-12-26T09:45:41.586Z",
   "entries": [
     {
       "id": "v69315",
@@ -406,8 +406,8 @@
         "喫茶ステラと死神の蝶",
         "Café Stella to Shinigami no Chou",
         "Café Stella and the Reapers' Butterflies",
-        "카페 스텔라와 사신의 나비",
         "星光咖啡館與死神之蝶",
+        "카페 스텔라와 사신의 나비",
         "Kissa Stella to Shinigami no Chou",
         "Café Stella and the Death Goddess' Butterfly"
       ],
@@ -1365,7 +1365,7 @@
         "Kunado Chronicles",
         "久那土國記"
       ],
-      "image": "https://t.vndb.org/cv/60/79760.jpg",
+      "image": "https://t.vndb.org/cv/44/78244.jpg",
       "subtitle": "パープルソフトウェア",
       "path": "works/v32021/"
     },
@@ -1550,7 +1550,7 @@
         "ラブリークエスト",
         "ラブクエ"
       ],
-      "image": "https://t.vndb.org/cv/30/26230.jpg",
+      "image": null,
       "subtitle": "HOOKSOFT",
       "path": "works/v10341/"
     },
@@ -7319,7 +7319,7 @@
         "Lip lipples",
         "Lip monster"
       ],
-      "image": "https://t.vndb.org/cv/69/93169.jpg",
+      "image": "https://t.vndb.org/cv/19/100419.jpg",
       "subtitle": "パープルソフトウェア",
       "path": "works/v51922/"
     },
@@ -7331,13 +7331,12 @@
         "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
         "メイド教育ー没落貴族・瑠璃川椿とメイドたちー",
         "Maid Kyouiku -Botsuraku Kizoku Rurikawa Tsubaki to Maid-tachi-",
-        "メイド教育",
         "Maid Kyouiku",
         "女仆教育",
         "女僕教育"
       ],
-      "image": null,
-      "subtitle": "パープルソフトウェア",
+      "image": "https://t.vndb.org/cv/98/159098.jpg",
+      "subtitle": "パープルソフトウェア / きょくちょ局",
       "path": "works/v60096/"
     },
     {
@@ -9200,7 +9199,7 @@
         "STEINS;GATE: Linear Bounded Phenogram",
         "命运石之门：线形拘束的表征图"
       ],
-      "image": "https://t.vndb.org/cv/30/75830.jpg",
+      "image": "https://t.vndb.org/cv/31/75831.jpg",
       "subtitle": "ニトロプラス / MAGES.",
       "path": "works/v11660/"
     },
@@ -9840,7 +9839,7 @@
         "Airebo ~IDOL☆REVOLUTION~",
         "IRevo ~IDOL☆REVOLUTION~"
       ],
-      "image": "https://t.vndb.org/cv/66/30066.jpg",
+      "image": "https://t.vndb.org/cv/86/156086.jpg",
       "subtitle": "Siesta",
       "path": "works/v1031/"
     },
@@ -16096,7 +16095,7 @@
         "ゴアスク",
         "ゴア・スクリーーミング・ショウ"
       ],
-      "image": "https://t.vndb.org/cv/87/75687.jpg",
+      "image": "https://t.vndb.org/cv/73/78073.jpg",
       "subtitle": "Black Cyc",
       "path": "works/v933/"
     },
@@ -16270,7 +16269,7 @@
         "Doujinshi Sokubaikai o Yarou!",
         "来办同人志即卖会吧！"
       ],
-      "image": "https://t.vndb.org/cv/06/17806.jpg",
+      "image": null,
       "subtitle": "Cyc",
       "path": "works/v2279/"
     },
@@ -16653,7 +16652,7 @@
         "欲望的牢狱"
       ],
       "image": null,
-      "subtitle": "PUZZLEBOX / 有限会社スノーフレイク",
+      "subtitle": "有限会社スノーフレイク / 有限会社アールピーエム / 有限会社アンスピーカブル",
       "path": "works/v6396/"
     },
     {
@@ -17362,7 +17361,7 @@
         "渡り鳥のソムニウ"
       ],
       "image": "https://t.vndb.org/cv/79/90779.jpg",
-      "subtitle": "ワールプール",
+      "subtitle": "ワールプール / Denpasoft",
       "path": "works/v23732/"
     },
     {
@@ -17449,7 +17448,7 @@
         "Pregnant Ogre",
         "孕鬼～被鬼畜异形蹂躏的巨乳鬼娘～"
       ],
-      "image": "https://t.vndb.org/cv/29/126629.jpg",
+      "image": null,
       "subtitle": "POISON",
       "path": "works/v26547/"
     },
@@ -17590,7 +17589,7 @@
         "Welcome to AnzU!",
         "欢迎来到AnzU！"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/18/75718.jpg",
       "subtitle": "Black Cyc",
       "path": "works/v29313/"
     },
@@ -17793,11 +17792,14 @@
     {
       "id": "v55886",
       "type": "work",
-      "name": "エルフ姫回顧録～娼婦姫と亡国の夢～",
+      "name": "精灵公主回忆录 ～公主与亡国之梦～",
       "aliases": [
         "エルフ姫回顧録～娼婦姫と亡国の夢～",
+        "精灵公主回忆录 ～公主与亡国之梦～",
         "エルフ姫回顧録～娼婦姫と亡国の夢～",
         "Elf Hime Kaikoroku ~Shoufu Hime to Boukoku no Yume~",
+        "Memoirs of an Elven Princess ~A Fallen Kingdom's Dream~",
+        "精靈公主回憶錄 ～公主與亡國之夢～",
         "精灵公主回顾录～娼妇公主与亡国之梦～"
       ],
       "image": null,
@@ -18676,7 +18678,7 @@
         "ふぁいなる・あぷろーち",
         "爱情泡泡糖"
       ],
-      "image": "https://t.vndb.org/cv/50/96650.jpg",
+      "image": "https://t.vndb.org/cv/51/96651.jpg",
       "subtitle": "プリンセスソフト",
       "path": "works/v755/"
     },
@@ -19873,7 +19875,7 @@
         "NEKOPARA Vol.3 Aromatiser des filles-chats",
         "Cats Paradise 3"
       ],
-      "image": "https://t.vndb.org/cv/09/77409.jpg",
+      "image": "https://t.vndb.org/cv/02/79002.jpg",
       "subtitle": "NEKO WORKs",
       "path": "works/v19385/"
     },
@@ -20182,7 +20184,7 @@
         "Nie No Hakoniwa - Кукольный домик подношений",
         "贄之匣庭"
       ],
-      "image": "https://t.vndb.org/cv/98/77398.jpg",
+      "image": "https://t.vndb.org/cv/97/77397.jpg",
       "subtitle": "Chatte Noire",
       "path": "works/v26344/"
     },
@@ -20326,7 +20328,7 @@
         "enking",
         "延期ＮＧ"
       ],
-      "image": "https://t.vndb.org/cv/19/114919.jpg",
+      "image": "https://t.vndb.org/cv/46/137746.jpg",
       "subtitle": "ソノラ",
       "path": "works/v31740/"
     },
@@ -20829,7 +20831,7 @@
         "バルドハート",
         "巴德尔之心"
       ],
-      "image": "https://t.vndb.org/cv/04/123604.jpg",
+      "image": "https://t.vndb.org/cv/02/123602.jpg",
       "subtitle": "Team Baldrhead",
       "path": "works/v18783/"
     },
@@ -24543,7 +24545,7 @@
         "Negai",
         "愿望"
       ],
-      "image": "https://t.vndb.org/cv/82/62382.jpg",
+      "image": "https://t.vndb.org/cv/92/156092.jpg",
       "subtitle": "RAM",
       "path": "works/v650/"
     },
@@ -24559,7 +24561,7 @@
         "恋ごころSE",
         "恋心"
       ],
-      "image": "https://t.vndb.org/cv/83/63083.jpg",
+      "image": "https://t.vndb.org/cv/78/156678.jpg",
       "subtitle": "RAM",
       "path": "works/v651/"
     },
@@ -24575,7 +24577,7 @@
         "-Five-",
         "-5-"
       ],
-      "image": "https://t.vndb.org/cv/60/51660.jpg",
+      "image": "https://t.vndb.org/cv/98/156698.jpg",
       "subtitle": "RAM",
       "path": "works/v834/"
     },
@@ -24631,6 +24633,7 @@
         "CLANNAD - Hikari Mimamoru Sakamichi de",
         "CLANNAD Side Stories",
         "Klanad Yan Hikâyeleri",
+        "CLANNAD - Trên ngọn đồi có ánh sáng chở che",
         "Clannad: On the Hillside Path that Light Watches Over"
       ],
       "image": "https://t.vndb.org/cv/04/75904.jpg",
@@ -24663,7 +24666,7 @@
         "まもりびと",
         "护人"
       ],
-      "image": "https://t.vndb.org/cv/22/7622.jpg",
+      "image": "https://t.vndb.org/cv/85/158585.jpg",
       "subtitle": "ボンびいボンボン！",
       "path": "works/v6091/"
     },
@@ -24919,7 +24922,7 @@
         "MajoNikki",
         "魔女戀愛日記"
       ],
-      "image": "https://t.vndb.org/cv/84/79784.jpg",
+      "image": "https://t.vndb.org/cv/36/76836.jpg",
       "subtitle": "Qoobrand",
       "path": "works/v14062/"
     },
@@ -25556,6 +25559,7 @@
         "虹彩都市",
         "虹彩都市",
         "Kousai Toshi",
+        "KOUSAI TOSHI",
         "augment protocol",
         "Iris City"
       ],
@@ -27502,6 +27506,7 @@
         "Epiao: Ming Mo Qianli Xing",
         "The Hungry Lamb: Traveling in the Late Ming Dynasty",
         "飢えた子羊",
+        "Ngạ quỷ: Minh Mạt Thiên Lý Hành",
         "餓殍：明末千里行"
       ],
       "image": "https://t.vndb.org/cv/45/80945.jpg",
@@ -29954,7 +29959,7 @@
         "Uta3",
         "传颂之物-二人之白皇"
       ],
-      "image": "https://t.vndb.org/cv/64/85164.jpg",
+      "image": "https://t.vndb.org/cv/65/85165.jpg",
       "subtitle": "Leaf / AQUAPLUS / 株式会社スティング",
       "path": "works/v18717/"
     },
@@ -30124,8 +30129,8 @@
         "トゥハート",
         "To Heart PSE"
       ],
-      "image": "https://t.vndb.org/cv/37/111637.jpg",
-      "subtitle": "AQUAPLUS / 株式会社タムソフト / 株式会社スティング",
+      "image": "https://t.vndb.org/cv/87/89487.jpg",
+      "subtitle": "AQUAPLUS / 株式会社タムソフト",
       "path": "works/v30616/"
     },
     {
@@ -30490,7 +30495,7 @@
         "RUN",
         "ラン"
       ],
-      "image": "https://t.vndb.org/cv/43/7543.jpg",
+      "image": null,
       "subtitle": "Lip²",
       "path": "works/v6016/"
     },
@@ -30663,7 +30668,7 @@
         "PENDULUM",
         "PENDULUM"
       ],
-      "image": "https://t.vndb.org/cv/16/151116.jpg",
+      "image": null,
       "subtitle": "KAI",
       "path": "works/v15226/"
     },
@@ -31203,7 +31208,7 @@
         "老师！"
       ],
       "image": null,
-      "subtitle": "Score",
+      "subtitle": "SCORE",
       "path": "works/v285/"
     },
     {
@@ -31407,7 +31412,7 @@
         "姦禁"
       ],
       "image": null,
-      "subtitle": "クラインシロップ",
+      "subtitle": "KLEINシロップ",
       "path": "works/v4325/"
     },
     {
@@ -31521,7 +31526,7 @@
         "Fukushuu ~Ryoujoku no Yaiba~",
         "复仇～凌辱之刃～"
       ],
-      "image": "https://t.vndb.org/cv/44/51244.jpg",
+      "image": "https://t.vndb.org/cv/74/158874.jpg",
       "subtitle": "クラウド",
       "path": "works/v9810/"
     },
@@ -40382,8 +40387,8 @@
         "Tounosawa Majutsu Kenkyuukai",
         "塔之泽魔术研究会"
       ],
-      "image": "https://t.vndb.org/cv/92/29892.jpg",
-      "subtitle": "NOA",
+      "image": "https://t.vndb.org/cv/74/129774.jpg",
+      "subtitle": "ASTRO",
       "path": "works/v614/"
     },
     {
@@ -41329,7 +41334,7 @@
         "もっと 姉、ちゃんとしようよっ！ アフターストーリー",
         "Motto Nee, Chanto Shiyou yo! Afterstory"
       ],
-      "image": "https://t.vndb.org/cv/23/28423.jpg",
+      "image": "https://t.vndb.org/cv/19/157819.jpg",
       "subtitle": "きゃんでぃそふと",
       "path": "works/v7332/"
     },
@@ -41343,7 +41348,7 @@
         "Gun Knight Girl",
         "枪骑士少女"
       ],
-      "image": "https://t.vndb.org/cv/44/89244.jpg",
+      "image": "https://t.vndb.org/cv/87/157787.jpg",
       "subtitle": "きゃんでぃそふと",
       "path": "works/v10614/"
     },
@@ -46162,7 +46167,7 @@
         "カオスQ遼子シナリオ1　西宮美衣",
         "混沌女王辽子 二宫美依篇"
       ],
-      "image": "https://t.vndb.org/cv/31/156931.jpg",
+      "image": null,
       "subtitle": "ScooP",
       "path": "works/v2128/"
     },
@@ -53950,6 +53955,1179 @@
       "path": "works/v53175/"
     },
     {
+      "id": "v71808",
+      "type": "work",
+      "name": "山賊物語",
+      "aliases": [
+        "山賊物語",
+        "山賊物語",
+        "Sanzoku Monogatari"
+      ],
+      "image": "https://t.vndb.org/cv/06/158206.jpg",
+      "subtitle": "ウラコロソフト",
+      "path": "works/v71808/"
+    },
+    {
+      "id": "v578",
+      "type": "work",
+      "name": "ちょこっと☆ばんぱいあ！",
+      "aliases": [
+        "ちょこっと☆ばんぱいあ！",
+        "ちょこっと☆ばんぱいあ！",
+        "Chokotto☆Vampire!",
+        "Choco-Pie"
+      ],
+      "image": "https://t.vndb.org/cv/27/99727.jpg",
+      "subtitle": "メテオ",
+      "path": "works/v578/"
+    },
+    {
+      "id": "v1288",
+      "type": "work",
+      "name": "オト☆プリ～恋せよ！乙女王子様♪ドキドキウェディングベル～",
+      "aliases": [
+        "オト☆プリ～恋せよ！乙女王子様♪ドキドキウェディングベル～",
+        "オト☆プリ～恋せよ！乙女王子様♪ドキドキウェディングベル～",
+        "Oto☆Puri ~Koiseyo! Otome Ouji-sama♪ Dokidoki Wedding Bell~",
+        "otopuri",
+        "Otome Prince"
+      ],
+      "image": "https://t.vndb.org/cv/97/109297.jpg",
+      "subtitle": "しゃくなげ",
+      "path": "works/v1288/"
+    },
+    {
+      "id": "v1745",
+      "type": "work",
+      "name": "&LOVE",
+      "aliases": [
+        "&LOVE",
+        "&LOVE",
+        "＆LOVE（アンドラブ）",
+        "and love"
+      ],
+      "image": null,
+      "subtitle": "Comet",
+      "path": "works/v1745/"
+    },
+    {
+      "id": "v2434",
+      "type": "work",
+      "name": "恋Q！～恋とHの乱れ射ち～",
+      "aliases": [
+        "恋Q！～恋とHの乱れ射ち～",
+        "恋Q！～恋とHの乱れ射ち～",
+        "Koi Q! ~Koi to H no Midareuchi~"
+      ],
+      "image": null,
+      "subtitle": "メテオ",
+      "path": "works/v2434/"
+    },
+    {
+      "id": "v3766",
+      "type": "work",
+      "name": "おあずけフェティッシュ！",
+      "aliases": [
+        "おあずけフェティッシュ！",
+        "おあずけフェティッシュ！",
+        "Oazuke Fetish!"
+      ],
+      "image": null,
+      "subtitle": "Exa",
+      "path": "works/v3766/"
+    },
+    {
+      "id": "v6947",
+      "type": "work",
+      "name": "ゆ・め・く・み！～訳あり物件、妖精つき～",
+      "aliases": [
+        "ゆ・め・く・み！～訳あり物件、妖精つき～",
+        "ゆ・め・く・み！～訳あり物件、妖精つき～",
+        "Yu-me-ku-mi! ~Wake Ari Bukken, Yousei Tsuki~",
+        "Yumekumi"
+      ],
+      "image": null,
+      "subtitle": "メテオ",
+      "path": "works/v6947/"
+    },
+    {
+      "id": "v8183",
+      "type": "work",
+      "name": "すたどる！",
+      "aliases": [
+        "すたどる！",
+        "すたどる！",
+        "Sutadoru!",
+        "Stardol!",
+        "Star Idol",
+        "STAR←IDOL"
+      ],
+      "image": "https://t.vndb.org/cv/06/130506.jpg",
+      "subtitle": "アベリア",
+      "path": "works/v8183/"
+    },
+    {
+      "id": "v20159",
+      "type": "work",
+      "name": "タンテイセブン",
+      "aliases": [
+        "タンテイセブン",
+        "タンテイセブン",
+        "Tantei Seven",
+        "Detective Seven"
+      ],
+      "image": null,
+      "subtitle": "Digital Cute",
+      "path": "works/v20159/"
+    },
+    {
+      "id": "v24418",
+      "type": "work",
+      "name": "崩壊天使アストレイア",
+      "aliases": [
+        "崩壊天使アストレイア",
+        "崩壊天使アストレイア",
+        "Houkai Tenshi Astraea",
+        "Star Cards Battle Arena"
+      ],
+      "image": null,
+      "subtitle": "Digital Cute",
+      "path": "works/v24418/"
+    },
+    {
+      "id": "v25143",
+      "type": "work",
+      "name": "恋嵐スピリッチュ",
+      "aliases": [
+        "恋嵐スピリッチュ",
+        "恋嵐スピリッチュ",
+        "Renran Spirichu"
+      ],
+      "image": "https://t.vndb.org/cv/51/148151.jpg",
+      "subtitle": "Parasol",
+      "path": "works/v25143/"
+    },
+    {
+      "id": "v67903",
+      "type": "work",
+      "name": "あなたのたましいにやすらぎあれ",
+      "aliases": [
+        "あなたのたましいにやすらぎあれ",
+        "あなたのたましいにやすらぎあれ",
+        "Anata no Tamashii ni Yasuragi Are"
+      ],
+      "image": "https://t.vndb.org/cv/85/141485.jpg",
+      "subtitle": "101号室",
+      "path": "works/v67903/"
+    },
+    {
+      "id": "v87",
+      "type": "work",
+      "name": "FORTUNE ARTERIAL",
+      "aliases": [
+        "FORTUNE ARTERIAL",
+        "FORTUNE ARTERIAL",
+        "fa",
+        "フォアテリ",
+        "フォーチュンアテリアル",
+        "命运动脉",
+        "赤之约定",
+        "赤色的约定"
+      ],
+      "image": "https://t.vndb.org/cv/25/50725.jpg",
+      "subtitle": "オーガスト",
+      "path": "works/v87/"
+    },
+    {
+      "id": "v1445",
+      "type": "work",
+      "name": "Aster",
+      "aliases": [
+        "Aster",
+        "Aster"
+      ],
+      "image": "https://t.vndb.org/cv/26/119626.jpg",
+      "subtitle": "RusK",
+      "path": "works/v1445/"
+    },
+    {
+      "id": "v2187",
+      "type": "work",
+      "name": "ひなたると～ひなたぼっこファンディスク～",
+      "aliases": [
+        "ひなたると～ひなたぼっこファンディスク～",
+        "ひなたると～ひなたぼっこファンディスク～",
+        "Hinatarte ~Hinatabokko Fandisc~",
+        "Hinataruto"
+      ],
+      "image": "https://t.vndb.org/cv/11/112111.jpg",
+      "subtitle": "Tarte",
+      "path": "works/v2187/"
+    },
+    {
+      "id": "v23736",
+      "type": "work",
+      "name": "ガールズ・ブック・メイカー -幸せのリブレット-",
+      "aliases": [
+        "ガールズ・ブック・メイカー -幸せのリブレット-",
+        "ガールズ・ブック・メイカー -幸せのリブレット-",
+        "Girls Book Maker -Shiawase no Libretto-",
+        "GBM"
+      ],
+      "image": "https://t.vndb.org/cv/68/37868.jpg",
+      "subtitle": "ユメミル",
+      "path": "works/v23736/"
+    },
+    {
+      "id": "v25999",
+      "type": "work",
+      "name": "你喜欢的是哪个我呢?",
+      "aliases": [
+        "どっちのiが好きですか？",
+        "你喜欢的是哪个我呢?",
+        "どっちのiが好きですか？",
+        "Docchi no i ga Suki Desu ka?",
+        "Lead or Leash: Which Me Would You Like?",
+        "アイスキ",
+        "Aisuki",
+        "Isuki"
+      ],
+      "image": "https://t.vndb.org/cv/81/109181.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v25999/"
+    },
+    {
+      "id": "v26307",
+      "type": "work",
+      "name": "甜蜜女友2",
+      "aliases": [
+        "アマカノ２",
+        "甜蜜女友2",
+        "アマカノ２",
+        "Amakano 2"
+      ],
+      "image": "https://t.vndb.org/cv/18/96618.jpg",
+      "subtitle": "あざらしそふと",
+      "path": "works/v26307/"
+    },
+    {
+      "id": "v26537",
+      "type": "work",
+      "name": "密语",
+      "aliases": [
+        "アイコトバ",
+        "密语",
+        "アイコトバ",
+        "Aikotoba",
+        "Secret word"
+      ],
+      "image": "https://t.vndb.org/cv/23/89223.jpg",
+      "subtitle": "あざらしそふと+1",
+      "path": "works/v26537/"
+    },
+    {
+      "id": "v26837",
+      "type": "work",
+      "name": "1room -家出少女-",
+      "aliases": [
+        "1room -家出少女-",
+        "1room -家出少女-",
+        "1room -Iede Shoujo-",
+        "1room -Runaway Girl-",
+        "-1room-",
+        "One Room -家出少女-",
+        "One Room -Iede Shoujo-",
+        "1room -离家出走的少女-"
+      ],
+      "image": null,
+      "subtitle": "パルティア教団",
+      "path": "works/v26837/"
+    },
+    {
+      "id": "v29884",
+      "type": "work",
+      "name": "Happy Live, Show Up!",
+      "aliases": [
+        "ハッピーライヴ ショウアップ！",
+        "Happy Live, Show Up!",
+        "ハッピーライヴ ショウアップ！",
+        "ハラショウ！",
+        "Harashow!",
+        "harashou",
+        "HLSU"
+      ],
+      "image": "https://t.vndb.org/cv/02/92102.jpg",
+      "subtitle": "FAVORITE",
+      "path": "works/v29884/"
+    },
+    {
+      "id": "v46547",
+      "type": "work",
+      "name": "つばめの世代",
+      "aliases": [
+        "つばめの世代",
+        "つばめの世代",
+        "Tsubame no Sedai"
+      ],
+      "image": "https://t.vndb.org/cv/89/92089.jpg",
+      "subtitle": "PECOLIEN",
+      "path": "works/v46547/"
+    },
+    {
+      "id": "v47551",
+      "type": "work",
+      "name": "甜蜜夏日+",
+      "aliases": [
+        "アマナツ＋",
+        "甜蜜夏日+",
+        "アマナツ＋",
+        "Amanatsu+"
+      ],
+      "image": null,
+      "subtitle": "あざらしそふと",
+      "path": "works/v47551/"
+    },
+    {
+      "id": "v48419",
+      "type": "work",
+      "name": "小恶魔的诱惑！",
+      "aliases": [
+        "こあくまちゃんの誘惑っ！",
+        "小恶魔的诱惑！",
+        "こあくまちゃんの誘惑っ！",
+        "Koakuma-chan no Yuuwaku!"
+      ],
+      "image": null,
+      "subtitle": "CloverGAME",
+      "path": "works/v48419/"
+    },
+    {
+      "id": "v51477",
+      "type": "work",
+      "name": "梦幻的提尔纳诺",
+      "aliases": [
+        "夢幻のティル・ナ・ノーグ",
+        "梦幻的提尔纳诺",
+        "夢幻のティル・ナ・ノーグ",
+        "Mugen no Tír na nÓg"
+      ],
+      "image": "https://t.vndb.org/cv/63/96063.jpg",
+      "subtitle": "CUFFS / あざらしそふと+1",
+      "path": "works/v51477/"
+    },
+    {
+      "id": "v54776",
+      "type": "work",
+      "name": "すれ違う兄妹の壊れる倫理観",
+      "aliases": [
+        "すれ違う兄妹の壊れる倫理観",
+        "すれ違う兄妹の壊れる倫理観",
+        "Surechigau Kyoudai no Kowareru Rinrikan"
+      ],
+      "image": "https://t.vndb.org/cv/35/122635.jpg",
+      "subtitle": "CloverGAME",
+      "path": "works/v54776/"
+    },
+    {
+      "id": "v55899",
+      "type": "work",
+      "name": "メイドちゃんは迷途ちゅう",
+      "aliases": [
+        "メイドちゃんは迷途ちゅう",
+        "メイドちゃんは迷途ちゅう",
+        "Maid-chan wa Meido-chuu",
+        "meido chan ha meido chuu"
+      ],
+      "image": null,
+      "subtitle": "CloverGAME",
+      "path": "works/v55899/"
+    },
+    {
+      "id": "v59027",
+      "type": "work",
+      "name": "青春Encore",
+      "aliases": [
+        "やりなおしクランクイン",
+        "青春Encore",
+        "やりなおしクランクイン",
+        "Yarinaoshi Crank-In",
+        "Re:Crank-In"
+      ],
+      "image": "https://t.vndb.org/cv/10/118610.jpg",
+      "subtitle": "CloverGAME",
+      "path": "works/v59027/"
+    },
+    {
+      "id": "v60462",
+      "type": "work",
+      "name": "ダウニャーさんと飼い主くん",
+      "aliases": [
+        "ダウニャーさんと飼い主くん",
+        "ダウニャーさんと飼い主くん",
+        "Daunya-san to Kainushi-kun",
+        "Downyer-san to Kainushi-kun"
+      ],
+      "image": "https://t.vndb.org/cv/64/141864.jpg",
+      "subtitle": "CloverGAME",
+      "path": "works/v60462/"
+    },
+    {
+      "id": "v61224",
+      "type": "work",
+      "name": "ぼっちな魔王と俺の塔",
+      "aliases": [
+        "ぼっちな魔王と俺の塔",
+        "ぼっちな魔王と俺の塔",
+        "Bocchi na Maou to Ore no Tou",
+        "ぼっち魔王",
+        "Bocchi Maou"
+      ],
+      "image": null,
+      "subtitle": "KarinProject",
+      "path": "works/v61224/"
+    },
+    {
+      "id": "v62758",
+      "type": "work",
+      "name": "飛べない蝶のバレンタイン",
+      "aliases": [
+        "飛べない蝶のバレンタイン",
+        "飛べない蝶のバレンタイン",
+        "Tobenai Chou no Valentine"
+      ],
+      "image": "https://t.vndb.org/cv/63/142563.jpg",
+      "subtitle": "CloverGAME",
+      "path": "works/v62758/"
+    },
+    {
+      "id": "v67585",
+      "type": "work",
+      "name": "おしかけ奥様と、キミの嘘",
+      "aliases": [
+        "おしかけ奥様と、キミの嘘",
+        "おしかけ奥様と、キミの嘘",
+        "Oshikake Oku-sama to, Kimi no Uso",
+        "The Wife Who Moved In, and Your Lie"
+      ],
+      "image": null,
+      "subtitle": "CloverGAME",
+      "path": "works/v67585/"
+    },
+    {
+      "id": "v71106",
+      "type": "work",
+      "name": "アクアチャイム -Aqua Chime-",
+      "aliases": [
+        "アクアチャイム -Aqua Chime-",
+        "アクアチャイム -Aqua Chime-",
+        "Aqua Chime"
+      ],
+      "image": "https://t.vndb.org/cv/77/159077.jpg",
+      "subtitle": "CUBE",
+      "path": "works/v71106/"
+    },
+    {
+      "id": "v25813",
+      "type": "work",
+      "name": "Sugar*Style 恋人以上夫婦未満アフターストーリー！！",
+      "aliases": [
+        "Sugar*Style 恋人以上夫婦未満アフターストーリー！！",
+        "Sugar*Style 恋人以上夫婦未満アフターストーリー！！",
+        "Sugar*Style Koibito Ijou Fuufu Miman After Story!!"
+      ],
+      "image": "https://t.vndb.org/cv/66/110166.jpg",
+      "subtitle": "SMEE",
+      "path": "works/v25813/"
+    },
+    {
+      "id": "v28283",
+      "type": "work",
+      "name": "放学后的灰姑娘",
+      "aliases": [
+        "放課後シンデレラ",
+        "放学后的灰姑娘",
+        "放課後シンデレラ",
+        "Houkago Cinderella"
+      ],
+      "image": "https://t.vndb.org/cv/88/93288.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v28283/"
+    },
+    {
+      "id": "v29667",
+      "type": "work",
+      "name": "ゆびさきコネクション",
+      "aliases": [
+        "ゆびさきコネクション",
+        "ゆびさきコネクション",
+        "Yubisaki Connection",
+        "Yubisaki Connection ~ Love At Your Fingertips"
+      ],
+      "image": "https://t.vndb.org/cv/91/93291.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v29667/"
+    },
+    {
+      "id": "v32655",
+      "type": "work",
+      "name": "１／１情绊・你我",
+      "aliases": [
+        "１／１彼氏彼女",
+        "１／１情绊・你我",
+        "１／１彼氏彼女",
+        "1/1 Kareshi Kanojo",
+        "1/1 boyfriend & girlfriend",
+        "KareKano"
+      ],
+      "image": "https://t.vndb.org/cv/04/94604.jpg",
+      "subtitle": "SMEE",
+      "path": "works/v32655/"
+    },
+    {
+      "id": "v32868",
+      "type": "work",
+      "name": "放学后的灰姑娘 ～与你所走的最后一次放学路～",
+      "aliases": [
+        "放課後シンデレラ ミニファンディスク ～あなたと帰る最後の下校道～",
+        "放学后的灰姑娘 ～与你所走的最后一次放学路～",
+        "放課後シンデレラ ミニファンディスク ～あなたと帰る最後の下校道～",
+        "Houkago Cinderella Mini Fandisk ~Anata to Kaeru Saigo no Gekoudou~"
+      ],
+      "image": "https://t.vndb.org/cv/89/93289.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v32868/"
+    },
+    {
+      "id": "v36131",
+      "type": "work",
+      "name": "放学后的灰姑娘2",
+      "aliases": [
+        "放課後シンデレラ２",
+        "放学后的灰姑娘2",
+        "放課後シンデレラ２",
+        "Houkago Cinderella 2",
+        "放學後的灰姑娘2"
+      ],
+      "image": "https://t.vndb.org/cv/94/101694.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v36131/"
+    },
+    {
+      "id": "v39928",
+      "type": "work",
+      "name": "１／１彼氏彼女 Mini Fandisc",
+      "aliases": [
+        "１／１彼氏彼女 Mini Fandisc",
+        "１／１彼氏彼女 Mini Fandisc",
+        "1/1 Kareshi Kanojo Mini Fandisc",
+        "Ichi bunno Ichi Kareshi Kanojo Mini Fandisc"
+      ],
+      "image": "https://t.vndb.org/cv/89/61589.jpg",
+      "subtitle": "SMEE",
+      "path": "works/v39928/"
+    },
+    {
+      "id": "v44190",
+      "type": "work",
+      "name": "放課後シンデレラ２ ミニファンディスク ～君と踊る初めてのハッピーハロウィン～",
+      "aliases": [
+        "放課後シンデレラ２ ミニファンディスク ～君と踊る初めてのハッピーハロウィン～",
+        "放課後シンデレラ２ ミニファンディスク ～君と踊る初めてのハッピーハロウィン～",
+        "Houkago Cinderella 2 Mini Fandisk ~Kimi to Odoru Hajimete no Happy Halloween~"
+      ],
+      "image": "https://t.vndb.org/cv/47/113847.jpg",
+      "subtitle": "HOOKSOFT",
+      "path": "works/v44190/"
+    },
+    {
+      "id": "v46602",
+      "type": "work",
+      "name": "祈りまつるほど愛してる",
+      "aliases": [
+        "祈りまつるほど愛してる",
+        "祈りまつるほど愛してる",
+        "Inori Matsuru Hodo Aishiteru"
+      ],
+      "image": "https://t.vndb.org/cv/75/70075.jpg",
+      "subtitle": "FortunesFreak",
+      "path": "works/v46602/"
+    },
+    {
+      "id": "v60138",
+      "type": "work",
+      "name": "聊斋：画皮鬼",
+      "aliases": [
+        "聊斋：画皮鬼",
+        "聊斋：画皮鬼",
+        "Liaozhai: Hua Pi Gui",
+        "Under the River",
+        "聊斎：水底の乙女",
+        "聊齋：畫皮鬼"
+      ],
+      "image": "https://t.vndb.org/cv/84/118884.jpg",
+      "subtitle": "夜火游戏",
+      "path": "works/v60138/"
+    },
+    {
+      "id": "v69116",
+      "type": "work",
+      "name": "聊斋恋：婴宁",
+      "aliases": [
+        "聊斋恋：婴宁",
+        "聊斋恋：婴宁",
+        "Liaozhai Lian: Yingning",
+        "Strange Tales from a Chinese Studio 2: Fox Sister"
+      ],
+      "image": null,
+      "subtitle": "夜火游戏",
+      "path": "works/v69116/"
+    },
+    {
+      "id": "v2603",
+      "type": "work",
+      "name": "After...",
+      "aliases": [
+        "After...",
+        "After...",
+        "アフター"
+      ],
+      "image": "https://t.vndb.org/cv/39/97739.jpg",
+      "subtitle": "Ciel / 有限会社アールピーエム",
+      "path": "works/v2603/"
+    },
+    {
+      "id": "v19027",
+      "type": "work",
+      "name": "えるまに",
+      "aliases": [
+        "えるまに",
+        "えるまに",
+        "Erumani"
+      ],
+      "image": "https://t.vndb.org/cv/59/27959.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v19027/"
+    },
+    {
+      "id": "v19028",
+      "type": "work",
+      "name": "OtoZ",
+      "aliases": [
+        "OtoZ",
+        "OtoZ"
+      ],
+      "image": "https://t.vndb.org/cv/85/29685.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v19028/"
+    },
+    {
+      "id": "v19029",
+      "type": "work",
+      "name": "昴の騎士",
+      "aliases": [
+        "昴の騎士",
+        "昴の騎士",
+        "Subaru no Kishi"
+      ],
+      "image": null,
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v19029/"
+    },
+    {
+      "id": "v19030",
+      "type": "work",
+      "name": "闇鍋企画",
+      "aliases": [
+        "闇鍋企画",
+        "闇鍋企画",
+        "Yaminabe Kikaku"
+      ],
+      "image": null,
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v19030/"
+    },
+    {
+      "id": "v23104",
+      "type": "work",
+      "name": "Heartium",
+      "aliases": [
+        "Heartium",
+        "Heartium"
+      ],
+      "image": "https://t.vndb.org/cv/19/35319.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v23104/"
+    },
+    {
+      "id": "v25849",
+      "type": "work",
+      "name": "餓猫伝",
+      "aliases": [
+        "餓猫伝",
+        "餓猫伝",
+        "Gabyouden"
+      ],
+      "image": "https://t.vndb.org/cv/84/38984.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v25849/"
+    },
+    {
+      "id": "v31812",
+      "type": "work",
+      "name": "久遠の彼方",
+      "aliases": [
+        "久遠の彼方",
+        "久遠の彼方",
+        "Kuon no Kanata",
+        "kuokana",
+        "くおかな"
+      ],
+      "image": "https://t.vndb.org/cv/90/55890.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v31812/"
+    },
+    {
+      "id": "v25848",
+      "type": "work",
+      "name": "えるまにーに",
+      "aliases": [
+        "えるまにーに",
+        "えるまにーに",
+        "Erumani 2"
+      ],
+      "image": "https://t.vndb.org/cv/83/38983.jpg",
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v25848/"
+    },
+    {
+      "id": "v53406",
+      "type": "work",
+      "name": "終末ブロッサム",
+      "aliases": [
+        "終末ブロッサム",
+        "終末ブロッサム",
+        "Shuumatsu Blossom"
+      ],
+      "image": null,
+      "subtitle": "信じた馬鹿が俺だった",
+      "path": "works/v53406/"
+    },
+    {
+      "id": "v3687",
+      "type": "work",
+      "name": "With You ～みつめていたい～",
+      "aliases": [
+        "With You ～みつめていたい～",
+        "With You ～みつめていたい～",
+        "With You ~Mitsumeteitai~"
+      ],
+      "image": "https://t.vndb.org/cv/71/88471.jpg",
+      "subtitle": "カクテル・ソフト / F&C",
+      "path": "works/v3687/"
+    },
+    {
+      "id": "v71075",
+      "type": "work",
+      "name": "MARI・UN・ZERO",
+      "aliases": [
+        "MARI・UN・ZERO",
+        "MARI・UN・ZERO"
+      ],
+      "image": "https://t.vndb.org/cv/21/154921.jpg",
+      "subtitle": "マリみてオールスターズ",
+      "path": "works/v71075/"
+    },
+    {
+      "id": "v63446",
+      "type": "work",
+      "name": "ユークリッド・スペース",
+      "aliases": [
+        "ユークリッド・スペース",
+        "ユークリッド・スペース",
+        "Euclid Space"
+      ],
+      "image": "https://t.vndb.org/cv/10/128910.jpg",
+      "subtitle": "株式会社イメージサーカス",
+      "path": "works/v63446/"
+    },
+    {
+      "id": "v30970",
+      "type": "work",
+      "name": "瑠璃樱",
+      "aliases": [
+        "瑠璃櫻",
+        "瑠璃樱",
+        "瑠璃櫻",
+        "Rurizakura",
+        "The Story of Defined Life"
+      ],
+      "image": "https://t.vndb.org/cv/80/87980.jpg",
+      "subtitle": "ランプオブシュガー / スミレ / CANDY VIOLET",
+      "path": "works/v30970/"
+    },
+    {
+      "id": "v2045",
+      "type": "work",
+      "name": "鬼畜王蘭斯",
+      "aliases": [
+        "鬼畜王ランス",
+        "鬼畜王蘭斯",
+        "鬼畜王ランス",
+        "Kichikuou Rance",
+        "Brutal King Rance",
+        "鬼畜王 兰斯"
+      ],
+      "image": "https://t.vndb.org/cv/51/91051.jpg",
+      "subtitle": "アリスソフト",
+      "path": "works/v2045/"
+    },
+    {
+      "id": "v56862",
+      "type": "work",
+      "name": "魔法少女ノ因習村",
+      "aliases": [
+        "魔法少女ノ因習村",
+        "魔法少女ノ因習村",
+        "Mahou Shoujo no Inshuu Mura",
+        "Magical Girl Taboo Village",
+        "まのむら",
+        "Mahoumura",
+        "Manomura",
+        "魔法少女的因习村"
+      ],
+      "image": null,
+      "subtitle": "Acacia",
+      "path": "works/v56862/"
+    },
+    {
+      "id": "v60213",
+      "type": "work",
+      "name": "主播少女的秘密账号迷宫",
+      "aliases": [
+        "配信少女ノ裏垢迷宮",
+        "主播少女的秘密账号迷宫",
+        "配信少女ノ裏垢迷宮",
+        "Haishin Shoujo no Uraaka Meikyuu",
+        "The Streamer's Alt Account Labyrinth",
+        "主播少女的秘密帳號迷宮",
+        "Streamer Girl's Private Account Maze",
+        "はのうら",
+        "Hanoura Maze"
+      ],
+      "image": "https://t.vndb.org/cv/43/119543.jpg",
+      "subtitle": "合同会社Re,AER / Acacia",
+      "path": "works/v60213/"
+    },
+    {
+      "id": "v38068",
+      "type": "work",
+      "name": "9 R.I.P.",
+      "aliases": [
+        "9 R.I.P.",
+        "9 R.I.P.",
+        "九人安息"
+      ],
+      "image": "https://t.vndb.org/cv/99/87199.jpg",
+      "subtitle": "オトメイト / デザインファクトリー株式会社",
+      "path": "works/v38068/"
+    },
+    {
+      "id": "v49600",
+      "type": "work",
+      "name": "Honey Vibes",
+      "aliases": [
+        "Honey Vibes",
+        "Honey Vibes",
+        "ハニヴ"
+      ],
+      "image": "https://t.vndb.org/cv/02/91702.jpg",
+      "subtitle": "アイディアファクトリー株式会社 / オトメイト",
+      "path": "works/v49600/"
+    },
+    {
+      "id": "v49601",
+      "type": "work",
+      "name": "冬園的祭奠",
+      "aliases": [
+        "冬園サクリフィス",
+        "冬園的祭奠",
+        "冬園サクリフィス",
+        "Fuyuzono Sacrifice",
+        "ふゆサク",
+        "冬サク",
+        "Sacrifice of the Winter Garden"
+      ],
+      "image": "https://t.vndb.org/cv/58/103058.jpg",
+      "subtitle": "アイディアファクトリー株式会社 / オトメイト / デザインファクトリー株式会社",
+      "path": "works/v49601/"
+    },
+    {
+      "id": "v52276",
+      "type": "work",
+      "name": "9 R.I.P. sequel",
+      "aliases": [
+        "9 R.I.P. sequel",
+        "9 R.I.P. sequel",
+        "9rip FD"
+      ],
+      "image": "https://t.vndb.org/cv/48/115248.jpg",
+      "subtitle": "アイディアファクトリー株式会社 / オトメイト / デザインファクトリー株式会社",
+      "path": "works/v52276/"
+    },
+    {
+      "id": "v59534",
+      "type": "work",
+      "name": "お家で甘える社会人彼女の恋愛模様",
+      "aliases": [
+        "お家で甘える社会人彼女の恋愛模様",
+        "お家で甘える社会人彼女の恋愛模様",
+        "Ouchi de Amaeru Shakaijin Kanojo no Ren'ai Moyou",
+        "OL Kanojo"
+      ],
+      "image": "https://t.vndb.org/cv/11/117211.jpg",
+      "subtitle": "株式会社エンターグラム",
+      "path": "works/v59534/"
+    },
+    {
+      "id": "v60966",
+      "type": "work",
+      "name": "君に惑い、君に溺れる。",
+      "aliases": [
+        "君に惑い、君に溺れる。",
+        "君に惑い、君に溺れる。",
+        "Kimi ni Madoi, Kimi ni Oboreru.",
+        "オトメイト・バースプロジェクト",
+        "Otomate Verse Project",
+        "わくでき",
+        "Wakudeki"
+      ],
+      "image": "https://t.vndb.org/cv/26/135226.jpg",
+      "subtitle": "オトメイト / デザインファクトリー株式会社",
+      "path": "works/v60966/"
+    },
+    {
+      "id": "v52275",
+      "type": "work",
+      "name": "BYAKKO ～四神部隊炎恋記～",
+      "aliases": [
+        "BYAKKO ～四神部隊炎恋記～",
+        "BYAKKO ～四神部隊炎恋記～",
+        "BYAKKO ~Shijin Butai Enrenki~"
+      ],
+      "image": "https://t.vndb.org/cv/66/109566.jpg",
+      "subtitle": "オトメイト",
+      "path": "works/v52275/"
+    },
+    {
+      "id": "v54155",
+      "type": "work",
+      "name": "ウインディー・ワンダー・ガール",
+      "aliases": [
+        "ウインディー・ワンダー・ガール",
+        "ウインディー・ワンダー・ガール",
+        "Windy Wonder Girl"
+      ],
+      "image": "https://t.vndb.org/cv/86/101486.jpg",
+      "subtitle": "CURARE",
+      "path": "works/v54155/"
+    },
+    {
+      "id": "v6173",
+      "type": "work",
+      "name": "つよきす３学期",
+      "aliases": [
+        "つよきす３学期",
+        "つよきす３学期",
+        "Tsuyokiss 3gakki",
+        "Tsuyokiss San Gakki"
+      ],
+      "image": "https://t.vndb.org/cv/95/111395.jpg",
+      "subtitle": "きゃんでぃそふと",
+      "path": "works/v6173/"
+    },
+    {
+      "id": "v12481",
+      "type": "work",
+      "name": "つよきす NEXT",
+      "aliases": [
+        "つよきす NEXT",
+        "つよきす NEXT",
+        "Tsuyokiss NEXT"
+      ],
+      "image": "https://t.vndb.org/cv/82/97682.jpg",
+      "subtitle": "きゃんでぃそふと",
+      "path": "works/v12481/"
+    },
+    {
+      "id": "v13711",
+      "type": "work",
+      "name": "航迹云的彼方",
+      "aliases": [
+        "ひこうき雲の向こう側",
+        "航迹云的彼方",
+        "ひこうき雲の向こう側",
+        "Hikoukigumo no Mukougawa",
+        "飛機雲的彼端"
+      ],
+      "image": null,
+      "subtitle": "FLAT",
+      "path": "works/v13711/"
+    },
+    {
+      "id": "v18005",
+      "type": "work",
+      "name": "つよきすFESTIVAL",
+      "aliases": [
+        "つよきすFESTIVAL",
+        "つよきすFESTIVAL",
+        "Tsuyokiss FESTIVAL"
+      ],
+      "image": null,
+      "subtitle": "きゃんでぃそふと",
+      "path": "works/v18005/"
+    },
+    {
+      "id": "v21279",
+      "type": "work",
+      "name": "まおてん",
+      "aliases": [
+        "まおてん",
+        "まおてん",
+        "Maoten"
+      ],
+      "image": null,
+      "subtitle": "きゃんでぃそふと",
+      "path": "works/v21279/"
+    },
+    {
+      "id": "v24717",
+      "type": "work",
+      "name": "金辉恋曲四重奏 -Golden Time-",
+      "aliases": [
+        "金色ラブリッチェ-Golden Time-",
+        "金辉恋曲四重奏 -Golden Time-",
+        "金色ラブリッチェ-Golden Time-",
+        "Kin'iro Loveriche -Golden Time-",
+        "Kinkoi: Golden Time",
+        "金輝戀曲四重奏 -Golden Time-",
+        "金恋GT",
+        "KinkoiGT"
+      ],
+      "image": "https://t.vndb.org/cv/43/93843.jpg",
+      "subtitle": "SAGA PLANETS",
+      "path": "works/v24717/"
+    },
+    {
+      "id": "v24798",
+      "type": "work",
+      "name": "EVE rebirth terror",
+      "aliases": [
+        "EVE rebirth terror",
+        "EVE rebirth terror"
+      ],
+      "image": "https://t.vndb.org/cv/91/95491.jpg",
+      "subtitle": "El Dia",
+      "path": "works/v24798/"
+    },
+    {
+      "id": "v28124",
+      "type": "work",
+      "name": "きらら★キララNTR 魔法少女は変わっていく…",
+      "aliases": [
+        "きらら★キララNTR 魔法少女は変わっていく…",
+        "きらら★キララNTR 魔法少女は変わっていく…",
+        "Kirara★Kirara NTR -Mahou Shoujo wa Kawatte Iku...-"
+      ],
+      "image": null,
+      "subtitle": "すふれそふと",
+      "path": "works/v28124/"
+    },
+    {
+      "id": "v32893",
+      "type": "work",
+      "name": "EVE ghost enemies",
+      "aliases": [
+        "EVE ghost enemies",
+        "EVE ghost enemies"
+      ],
+      "image": "https://t.vndb.org/cv/30/89930.jpg",
+      "subtitle": "El Dia",
+      "path": "works/v32893/"
+    },
+    {
+      "id": "v23",
+      "type": "work",
+      "name": "终有一日愿遂彼空",
+      "aliases": [
+        "いつか、届く、あの空に。",
+        "终有一日愿遂彼空",
+        "いつか、届く、あの空に。",
+        "Itsuka, Todoku, Ano Sora ni.",
+        "いつ空",
+        "Itsusora"
+      ],
+      "image": "https://t.vndb.org/cv/15/89215.jpg",
+      "subtitle": "ランプオブシュガー",
+      "path": "works/v23/"
+    },
+    {
+      "id": "v9861",
+      "type": "work",
+      "name": "四畳半プリンセス",
+      "aliases": [
+        "四畳半プリンセス",
+        "四畳半プリンセス",
+        "Yojouhan Princess",
+        "Princess of Four and a Half Mats"
+      ],
+      "image": "https://t.vndb.org/cv/46/135846.jpg",
+      "subtitle": "ぱらいそ",
+      "path": "works/v9861/"
+    },
+    {
+      "id": "v20416",
+      "type": "work",
+      "name": "ゴールデンアワー",
+      "aliases": [
+        "ゴールデンアワー",
+        "ゴールデンアワー",
+        "Golden Hour"
+      ],
+      "image": "https://t.vndb.org/cv/02/103302.jpg",
+      "subtitle": "Niko",
+      "path": "works/v20416/"
+    },
+    {
+      "id": "v7343",
+      "type": "work",
+      "name": "娼姫レティシア～今宵、王女は春を売る～",
+      "aliases": [
+        "娼姫レティシア～今宵、王女は春を売る～",
+        "娼姫レティシア～今宵、王女は春を売る～",
+        "Shouki Letitia ~Koyoi, Oujo wa Haru o Uru~",
+        "娼姫（しょうき）レティシア～今宵、王女は春を売る",
+        "Shouki Laetitia",
+        "Shouki Leticia"
+      ],
+      "image": null,
+      "subtitle": "キャットウォーク・ネロ",
+      "path": "works/v7343/"
+    },
+    {
+      "id": "v28736",
+      "type": "work",
+      "name": "パパ活あやちゃんと種付けおじさん",
+      "aliases": [
+        "パパ活あやちゃんと種付けおじさん",
+        "パパ活あやちゃんと種付けおじさん",
+        "Papakatsu Aya-chan to Tanetsuke Oji-san",
+        "You're paying me money just for having a meal with you?"
+      ],
+      "image": null,
+      "subtitle": "Frill",
+      "path": "works/v28736/"
+    },
+    {
       "id": "s722",
       "type": "staff",
       "name": "こぶいち",
@@ -55347,10 +56525,10 @@
     {
       "id": "s412",
       "type": "staff",
-      "name": "なかむら たけし",
+      "name": "中村 剛",
       "aliases": [
         "Nakamura Takeshi",
-        "なかむら たけし"
+        "中村 剛"
       ],
       "subtitle": "剧本作者 / 原画师",
       "path": "staff/s412/"
@@ -55501,10 +56679,10 @@
     {
       "id": "s44175",
       "type": "staff",
-      "name": "藤沢 町",
+      "name": "藤沢 CHO",
       "aliases": [
-        "Fujisawa Chou",
-        "藤沢 町"
+        "Fujisawa CHO",
+        "藤沢 CHO"
       ],
       "subtitle": "剧本作者 / 原画师",
       "path": "staff/s44175/"
@@ -56827,6 +58005,309 @@
       "path": "staff/s2819/"
     },
     {
+      "id": "s2190",
+      "type": "staff",
+      "name": "沢 柾機",
+      "aliases": [
+        "Sawa Masaki",
+        "沢 柾機"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s2190/"
+    },
+    {
+      "id": "s11345",
+      "type": "staff",
+      "name": "パープルソフトウェア",
+      "aliases": [
+        "Purple Software",
+        "パープルソフトウェア"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s11345/"
+    },
+    {
+      "id": "s14304",
+      "type": "staff",
+      "name": "わいっしゅ",
+      "aliases": [
+        "y.ish",
+        "わいっしゅ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s14304/"
+    },
+    {
+      "id": "s16186",
+      "type": "staff",
+      "name": "此ノ花 しな",
+      "aliases": [
+        "Konohana Shina",
+        "此ノ花 しな"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s16186/"
+    },
+    {
+      "id": "s58812",
+      "type": "staff",
+      "name": "朔 すもも",
+      "aliases": [
+        "Hajime Sumomo",
+        "朔 すもも"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s58812/"
+    },
+    {
+      "id": "s21719",
+      "type": "staff",
+      "name": "TS",
+      "aliases": [
+        "TS"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s21719/"
+    },
+    {
+      "id": "s37243",
+      "type": "staff",
+      "name": "梅まろ",
+      "aliases": [
+        "Umemaro",
+        "梅まろ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37243/"
+    },
+    {
+      "id": "s37245",
+      "type": "staff",
+      "name": "喜多 南",
+      "aliases": [
+        "Kita Minami",
+        "喜多 南"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37245/"
+    },
+    {
+      "id": "s37246",
+      "type": "staff",
+      "name": "滝口",
+      "aliases": [
+        "Takiguchi",
+        "滝口"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37246/"
+    },
+    {
+      "id": "s37247",
+      "type": "staff",
+      "name": "すがわら おむ",
+      "aliases": [
+        "Sugawara Omu",
+        "すがわら おむ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37247/"
+    },
+    {
+      "id": "s37248",
+      "type": "staff",
+      "name": "ナナホシコウ",
+      "aliases": [
+        "Nanahoshi Kou",
+        "ナナホシコウ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37248/"
+    },
+    {
+      "id": "s37249",
+      "type": "staff",
+      "name": "フキタ",
+      "aliases": [
+        "Fukita",
+        "フキタ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37249/"
+    },
+    {
+      "id": "s37250",
+      "type": "staff",
+      "name": "Taurus Global Studio",
+      "aliases": [
+        "Taurus Global Studio"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37250/"
+    },
+    {
+      "id": "s37261",
+      "type": "staff",
+      "name": "海野 凛久",
+      "aliases": [
+        "Umino Riku",
+        "海野 凛久"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37261/"
+    },
+    {
+      "id": "s37264",
+      "type": "staff",
+      "name": "畑 俊行",
+      "aliases": [
+        "Hata Toshiyuki",
+        "畑 俊行"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s37264/"
+    },
+    {
+      "id": "s40080",
+      "type": "staff",
+      "name": "彩月レイ",
+      "aliases": [
+        "Ayatsuki Rei",
+        "彩月レイ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s40080/"
+    },
+    {
+      "id": "s45727",
+      "type": "staff",
+      "name": "景山 千博",
+      "aliases": [
+        "Kageyama Chihiro",
+        "景山 千博"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45727/"
+    },
+    {
+      "id": "s45728",
+      "type": "staff",
+      "name": "深浦 佑太",
+      "aliases": [
+        "Fukaura Yuuta",
+        "深浦 佑太"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45728/"
+    },
+    {
+      "id": "s45729",
+      "type": "staff",
+      "name": "我孫子 ユウジ",
+      "aliases": [
+        "Abiko Yuuji",
+        "我孫子 ユウジ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45729/"
+    },
+    {
+      "id": "s45731",
+      "type": "staff",
+      "name": "maruchi",
+      "aliases": [
+        "maruchi"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45731/"
+    },
+    {
+      "id": "s45732",
+      "type": "staff",
+      "name": "中野 ニン",
+      "aliases": [
+        "Nakano NiN",
+        "中野 ニン"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45732/"
+    },
+    {
+      "id": "s45733",
+      "type": "staff",
+      "name": "しょしょこいち",
+      "aliases": [
+        "syosyoko1",
+        "しょしょこいち"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45733/"
+    },
+    {
+      "id": "s45734",
+      "type": "staff",
+      "name": "shiohana",
+      "aliases": [
+        "shiohana"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45734/"
+    },
+    {
+      "id": "s45735",
+      "type": "staff",
+      "name": "レノン",
+      "aliases": [
+        "Lennon",
+        "レノン"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45735/"
+    },
+    {
+      "id": "s45736",
+      "type": "staff",
+      "name": "ぐりしゃれ",
+      "aliases": [
+        "GRISHARE",
+        "ぐりしゃれ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s45736/"
+    },
+    {
+      "id": "s2768",
+      "type": "staff",
+      "name": "さかき 傘",
+      "aliases": [
+        "Sakaki Kasa",
+        "さかき 傘"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s2768/"
+    },
+    {
+      "id": "s4155",
+      "type": "staff",
+      "name": "ろど",
+      "aliases": [
+        "Rodo",
+        "ろど"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s4155/"
+    },
+    {
+      "id": "s32968",
+      "type": "staff",
+      "name": "Ryouma",
+      "aliases": [
+        "Ryouma"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s32968/"
+    },
+    {
       "id": "p31674",
       "type": "producer",
       "name": "C#4R4CT3R",
@@ -57481,6 +58962,60 @@
       ],
       "subtitle": "制作商",
       "path": "producers/p21866/"
+    },
+    {
+      "id": "p32863",
+      "type": "producer",
+      "name": "きょくちょ局",
+      "aliases": [
+        "Kyockcho-kyoku",
+        "きょくちょ局"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p32863/"
+    },
+    {
+      "id": "p28227",
+      "type": "producer",
+      "name": "夜火游戏",
+      "aliases": [
+        "Ye Huo Youxi",
+        "夜火游戏"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p28227/"
+    },
+    {
+      "id": "p5960",
+      "type": "producer",
+      "name": "信じた馬鹿が俺だった",
+      "aliases": [
+        "Shinjita Baka ga Ore Datta",
+        "信じた馬鹿が俺だった"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p5960/"
+    },
+    {
+      "id": "p21517",
+      "type": "producer",
+      "name": "合同会社Re,AER",
+      "aliases": [
+        "Re,AER LLC.",
+        "合同会社Re,AER"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p21517/"
+    },
+    {
+      "id": "p21619",
+      "type": "producer",
+      "name": "Acacia",
+      "aliases": [
+        "Acacia"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p21619/"
     }
   ]
 }
