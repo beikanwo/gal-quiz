@@ -44,6 +44,10 @@
     "bilibili:BV1J5UXzWEXA": {
       "exclude": true,
       "note": "视频是植物大战僵尸2杂谈，“魔法少女”是形容角色的标签，不是同名作品。"
+    },
+    "bilibili:BV1GSSAzgEJL": {
+      "exclude": true,
+      "note": "视频介绍的是《我在地府打麻将》（Demonic Mahjong），因英文名含Mahjong误认成同名旧作《麻雀》。"
     }
   },
   "works": {
