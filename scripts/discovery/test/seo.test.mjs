@@ -13,7 +13,7 @@ test('作品元数据使用真实名称和简介；不伪造评分，分页具�
 test('站内搜索与尚未形成期次的调试页不进入索引；正式资料可索引',()=>{
   assert.equal(metadata('search/','','',catalog,config).indexable,false);
   assert.equal(metadata('signals/','','',catalog,config).indexable,false);
-  assert.equal(metadata('signals/','','',catalog,config,{hasReports:true}).indexable,true);
+  assert.equal(metadata('signals/2026-11-11/','','',catalog,config).indexable,true);
 });
 test('内容未变化时保持lastmod；变更时更新；站点地图不包含noindex页',()=>{
   const meta=metadata('works/v1/','','',catalog,config),first={};recordPage({},first,meta,'正文','2026-11-05T00:00:00Z');

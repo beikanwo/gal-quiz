@@ -1,11 +1,11 @@
 import { createHash } from 'node:crypto';
 const sectionNames={works:'Galgame作品库',writers:'Galgame剧本家',artists:'Galgame原画师',producers:'Galgame制作商'};
 export const textSummary=s=>String(s??'').replace(/<[^>]*>/g,' ').replace(/\[\/?(?:url|b|i|quote|spoiler)[^\]]*\]/gi,'').replace(/\s+/g,' ').trim();
-export function metadata(route,title,description,catalog,config,{hasReports=false}={}) {
+export function metadata(route,title,description,catalog,config) {
   const url=`${config.origin}/${route}`,parts=route.split('/').filter(Boolean),id=parts[1];
   const work=parts[0]==='works'?catalog.works[id]:null;
   const person=parts[0]==='staff'?catalog.staff[id]:null,producer=parts[0]==='producers'?catalog.producers[id]:null;
-  let entity=null,indexable=route!=='search/'&&!(route==='signals/'&&!hasReports);
+  let entity=null,indexable=!['search/','signals/'].includes(route);
   if(!route){title='Galgame推荐与热门作品｜抖音、B站片段找游戏';description='从抖音、B站热门片段发现Galgame与视觉小说。查看作品中文简介、评分、游戏画面，沿着剧本家、原画师和制作商寻找下一部作品，也可做Galgame推荐测试。';}
   else if(work){
     title=`${work.title}｜故事简介、评分与制作资料`;
