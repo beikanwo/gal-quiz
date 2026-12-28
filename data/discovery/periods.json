@@ -1032,62 +1032,6 @@
               ]
             },
             {
-              "workId": "v1509",
-              "maxLikes": 1174,
-              "count": 1,
-              "evidence": [
-                {
-                  "platform": "bilibili",
-                  "id": "BV1GSSAzgEJL",
-                  "title": "Epic第六款神秘游戏《我在地府打麻将》(Demonic Mahjong)！地府美少女麻将肉鸽爽游神作\"我地麻\"！",
-                  "description": "Epic神秘游戏第六款《我在地府打麻将》\nhttps://store.epicgames.com/p/demonic-mahjong-b2778d\n\n第一款《碧海黑帆豪华版》\n第二款《沙石镇时光》\n第三款《速速上菜》\n第四款《1000X抵抗》\n第五款《守墓人》\n\n喜欢本期视频的小伙伴快快点下关注吧！(｡>∀<｡) 新的一年！冲70万粉！",
-                  "tags": [
-                    "独立游戏",
-                    "单机游戏",
-                    "STEAM",
-                    "《我在地府打麻将》",
-                    "我地麻",
-                    "免费领取",
-                    "Epic",
-                    "肉鸽",
-                    "卡牌游戏",
-                    "游戏推荐"
-                  ],
-                  "url": "https://www.bilibili.com/video/BV1GSSAzgEJL",
-                  "publishedAt": "2026-12-21T15:57:17.000Z",
-                  "likes": 1174,
-                  "kind": "video",
-                  "durationSeconds": 75,
-                  "author": {
-                    "id": "36417437",
-                    "name": "STEAM特惠资讯",
-                    "url": "https://space.bilibili.com/36417437"
-                  },
-                  "metrics": {
-                    "favorites": 209,
-                    "comments": 375,
-                    "shares": 534,
-                    "views": 57734,
-                    "coins": 76
-                  },
-                  "metricAvailability": {
-                    "favorites": "available",
-                    "comments": "available",
-                    "shares": "available",
-                    "views": "available",
-                    "coins": "available"
-                  },
-                  "collectedAt": "2026-12-28T08:21:57.141Z",
-                  "keyword": "美少女游戏",
-                  "workId": "v1509",
-                  "matchMethod": "explicit-title",
-                  "matchedNames": [
-                    "Mahjong"
-                  ]
-                }
-              ]
-            },
-            {
               "workId": "v69324",
               "maxLikes": 744,
               "count": 1,
@@ -1247,7 +1191,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "identityReviewedAt": "2026-12-28T09:15:07.414Z"
         }
       }
     },
