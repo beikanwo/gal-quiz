@@ -15,9 +15,9 @@
           "start": "2026-12-20T16:00:00.000Z",
           "end": "2026-12-25T16:00:00.000Z",
           "minLikes": 500,
-          "collectedAt": "2026-12-28T08:19:54.443Z",
+          "collectedAt": "2026-12-29T08:31:12.094Z",
           "lastSuccessAt": null,
-          "error": "作品名称补搜未完成，已注明本轮搜索范围。",
+          "error": "抖音采集失败，可能需要有效 Cookie；请检查固定版本依赖与登录状态。",
           "coverage": {
             "keywords": [
               "galgame",
@@ -27,31 +27,17 @@
               "galgame CG",
               "galgame名场面"
             ],
-            "queries": 26,
-            "pages": 62,
+            "queries": 11,
+            "pages": 27,
             "failedQueries": [
               "美少女游戏",
               "白色相簿2",
               "命运石之门",
-              "CLANNAD",
-              "美好的每一天",
-              "缘之空",
-              "恋爱绮谭",
-              "恋爱借贷",
-              "月姬",
-              "夏之雨",
-              "夏ノ雨",
-              "若能与你再次相见",
-              "できない私が、くり返す。",
-              "穢翼のユースティア",
-              "死に逝く君、館に芽吹く憎悪",
-              "ATRI -My Dear Moments-",
-              "月に寄りそう乙女の作法",
-              "魔法使いの夜"
+              "CLANNAD"
             ],
             "maxPagesPerQuery": 3,
-            "candidateCount": 355,
-            "qualifiedCount": 29
+            "candidateCount": 211,
+            "qualifiedCount": 34
           },
           "ranking": [
             {
@@ -99,6 +85,58 @@
                   "matchMethod": "explicit-title",
                   "matchedNames": [
                     "死馆"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v19073",
+              "maxLikes": 9835,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7721987206315083643",
+                  "title": "只要和你在一起 我就觉得自己变成了女主角一样\n#常陆茉子 #千恋万花 #gal #galgame #茉子",
+                  "description": "",
+                  "tags": [
+                    "常陆茉子",
+                    "千恋万花",
+                    "gal",
+                    "galgame",
+                    "茉子"
+                  ],
+                  "kind": "image",
+                  "url": "https://www.douyin.com/note/7721987206315083643",
+                  "publishedAt": "2026-12-22T04:54:27+00:00",
+                  "likes": 9835,
+                  "author": {
+                    "id": "1175792291153835",
+                    "name": "企鹅在北极可不好混混混呀",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAFS9n8kA1JPgba7aXLnSit8Wp-NFXkXNeo75wA_ZuvvvifA_NXvcfyOR8isALelMR"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 2184,
+                    "comments": 97,
+                    "shares": 553,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-29T08:30:44.347747+00:00",
+                  "keyword": "千恋万花",
+                  "workId": "v19073",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "千恋＊万花",
+                    "千恋万花"
                   ]
                 }
               ]
@@ -153,8 +191,8 @@
             },
             {
               "workId": "v27448",
-              "maxLikes": 6085,
-              "count": 1,
+              "maxLikes": 6251,
+              "count": 2,
               "evidence": [
                 {
                   "platform": "douyin",
@@ -170,7 +208,7 @@
                   "kind": "video",
                   "url": "https://www.douyin.com/video/7722016961383902312",
                   "publishedAt": "2026-12-22T06:49:42+00:00",
-                  "likes": 6085,
+                  "likes": 6251,
                   "author": {
                     "id": "4129389166200253",
                     "name": "妃妃妃爱大王",
@@ -178,9 +216,9 @@
                   },
                   "durationSeconds": null,
                   "metrics": {
-                    "favorites": 1219,
-                    "comments": 344,
-                    "shares": 1619,
+                    "favorites": 1256,
+                    "comments": 347,
+                    "shares": 1667,
                     "views": null,
                     "coins": null
                   },
@@ -191,11 +229,55 @@
                     "views": "unsupported",
                     "coins": "unsupported"
                   },
-                  "collectedAt": "2026-12-28T08:05:01.773036+00:00",
+                  "collectedAt": "2026-12-29T08:30:04.829701+00:00",
                   "keyword": "ATRI",
                   "workId": "v27448",
                   "matchMethod": "explicit-title",
                   "matchedNames": [
+                    "亚托莉"
+                  ]
+                },
+                {
+                  "platform": "douyin",
+                  "id": "7722668050243319370",
+                  "title": "你说拯救地球 也包括我吗\n#亚托莉 #亚托莉我挚爱的时光 #ATRI #galgame",
+                  "description": "",
+                  "tags": [
+                    "亚托莉",
+                    "亚托莉我挚爱的时光",
+                    "atri",
+                    "galgame"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7722668050243319370",
+                  "publishedAt": "2026-12-24T00:56:24+00:00",
+                  "likes": 4599,
+                  "author": {
+                    "id": "2889994628763752",
+                    "name": "ni",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAA-w1eyL0eQs1JGeaITgY7L_mod-sprDRN-rn_a8vmE0s1-r7H8epvOezM7i5V8y2S"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 526,
+                    "comments": 73,
+                    "shares": 574,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-29T08:30:04.829694+00:00",
+                  "keyword": "ATRI",
+                  "workId": "v27448",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "亚托莉 -我挚爱的时光-",
                     "亚托莉"
                   ]
                 }
@@ -296,6 +378,109 @@
               ]
             },
             {
+              "workId": "v24803",
+              "maxLikes": 3294,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7722184489318024265",
+                  "title": "纯爱galgame推荐《在月之彼岸邂逅》#galgame #galgame推荐 #纯爱 #在月之彼岸邂逅 #相逢在明月映照的彼岸",
+                  "description": "",
+                  "tags": [
+                    "",
+                    "galgame",
+                    "galgame推荐",
+                    "纯爱",
+                    "在月之彼岸邂逅",
+                    "相逢在明月映照的彼岸"
+                  ],
+                  "kind": "image",
+                  "url": "https://www.douyin.com/note/7722184489318024265",
+                  "publishedAt": "2026-12-22T17:39:50+00:00",
+                  "likes": 3294,
+                  "author": {
+                    "id": "991108473292200",
+                    "name": "文文",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAINA0jNbyRcxbiAU7me7RPDuqzmgFwuLBgF2EgM7pR5c"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 1340,
+                    "comments": 85,
+                    "shares": 239,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-29T08:22:10.492781+00:00",
+                  "keyword": "gal游戏",
+                  "workId": "v24803",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "在月之彼岸邂逅"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v61460",
+              "maxLikes": 2454,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7716018351230766351",
+                  "title": "世界只剩下你我，便没有苦痛《二人终末论》 #游戏实况 汉化作者：蓝色沸点康主义#实况解说 #视觉小说 #AVG #致郁",
+                  "description": "",
+                  "tags": [
+                    "游戏实况",
+                    "实况解说",
+                    "视觉小说",
+                    "AVG",
+                    "致郁"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7716018351230766351",
+                  "publishedAt": "2026-12-23T07:25:00+00:00",
+                  "likes": 2454,
+                  "author": {
+                    "id": "1848746360963803",
+                    "name": "Pilokio",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAACKpBGk8siixEBvlyxztXiNegluh4f5oKLQt1jhBxcUxjBWNdg7E-AXT6jIYvHQwr"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 770,
+                    "comments": 22,
+                    "shares": 330,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-28T08:13:00.013658+00:00",
+                  "keyword": "二人终末论",
+                  "workId": "v61460",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "二人终末论"
+                  ]
+                }
+              ]
+            },
+            {
               "workId": "v777",
               "maxLikes": 982,
               "count": 1,
@@ -347,58 +532,8 @@
               ]
             },
             {
-              "workId": "v15166",
-              "maxLikes": 895,
-              "count": 1,
-              "evidence": [
-                {
-                  "platform": "douyin",
-                  "id": "7722050607813114831",
-                  "title": "AB2——若能与你再次相见\n“当未来无法被改变，那么活出无悔的人生就是最好的选择”……\n#galgame #若能与你再次相见 #galgame推荐 #轮回",
-                  "description": "",
-                  "tags": [
-                    "galgame",
-                    "若能与你再次相见",
-                    "galgame推荐",
-                    "轮回"
-                  ],
-                  "kind": "video",
-                  "url": "https://www.douyin.com/video/7722050607813114831",
-                  "publishedAt": "2026-12-22T09:00:15+00:00",
-                  "likes": 895,
-                  "author": {
-                    "id": "418231766228782",
-                    "name": "996打工宁",
-                    "url": "https://www.douyin.com/user/MS4wLjABAAAAQxNPUVDAKvOVzGlQTkjOVwJwBaXRMg2NetzaA8metxw"
-                  },
-                  "durationSeconds": null,
-                  "metrics": {
-                    "favorites": 209,
-                    "comments": 26,
-                    "shares": 121,
-                    "views": null,
-                    "coins": null
-                  },
-                  "metricAvailability": {
-                    "favorites": "available",
-                    "comments": "available",
-                    "shares": "available",
-                    "views": "unsupported",
-                    "coins": "unsupported"
-                  },
-                  "collectedAt": "2026-12-28T08:00:47.585973+00:00",
-                  "keyword": "galgame CG",
-                  "workId": "v15166",
-                  "matchMethod": "explicit-title",
-                  "matchedNames": [
-                    "若能与你再次相见"
-                  ]
-                }
-              ]
-            },
-            {
               "workId": "v3770",
-              "maxLikes": 881,
+              "maxLikes": 918,
               "count": 1,
               "evidence": [
                 {
@@ -415,7 +550,7 @@
                   "kind": "video",
                   "url": "https://www.douyin.com/video/7722514440851248229",
                   "publishedAt": "2026-12-23T15:00:19+00:00",
-                  "likes": 881,
+                  "likes": 918,
                   "author": {
                     "id": "101798387825",
                     "name": "修奈尔",
@@ -423,9 +558,9 @@
                   },
                   "durationSeconds": null,
                   "metrics": {
-                    "favorites": 126,
-                    "comments": 50,
-                    "shares": 154,
+                    "favorites": 134,
+                    "comments": 51,
+                    "shares": 156,
                     "views": null,
                     "coins": null
                   },
@@ -436,13 +571,63 @@
                     "views": "unsupported",
                     "coins": "unsupported"
                   },
-                  "collectedAt": "2026-12-28T08:16:13.750661+00:00",
-                  "keyword": "秽翼的尤斯蒂娅",
+                  "collectedAt": "2026-12-29T08:23:35.046048+00:00",
+                  "keyword": "galgame名场面",
                   "workId": "v3770",
                   "matchMethod": "explicit-title",
                   "matchedNames": [
                     "秽翼的尤斯蒂娅",
                     "脏翅膀"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v15166",
+              "maxLikes": 910,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7722050607813114831",
+                  "title": "AB2——若能与你再次相见\n“当未来无法被改变，那么活出无悔的人生就是最好的选择”……\n#galgame #若能与你再次相见 #galgame推荐 #轮回",
+                  "description": "",
+                  "tags": [
+                    "galgame",
+                    "若能与你再次相见",
+                    "galgame推荐",
+                    "轮回"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7722050607813114831",
+                  "publishedAt": "2026-12-22T09:00:15+00:00",
+                  "likes": 910,
+                  "author": {
+                    "id": "418231766228782",
+                    "name": "996打工宁",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAQxNPUVDAKvOVzGlQTkjOVwJwBaXRMg2NetzaA8metxw"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 215,
+                    "comments": 26,
+                    "shares": 126,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-29T08:23:09.192822+00:00",
+                  "keyword": "galgame CG",
+                  "workId": "v15166",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "若能与你再次相见"
                   ]
                 }
               ]
@@ -455,9 +640,9 @@
           "start": "2026-12-20T16:00:00.000Z",
           "end": "2026-12-25T16:00:00.000Z",
           "minLikes": 350,
-          "collectedAt": "2026-12-28T08:33:56.620Z",
+          "collectedAt": "2026-12-29T08:45:49.704Z",
           "lastSuccessAt": null,
-          "error": "补充搜索达到本轮时间预算，留待下次重试。",
+          "error": "B站有 2 条视频详情未通过核对。",
           "coverage": {
             "keywords": [
               "galgame",
@@ -467,20 +652,23 @@
               "galgame CG",
               "galgame名场面"
             ],
-            "queries": 8,
-            "pages": 16,
+            "queries": 13,
+            "pages": 25,
             "failedQueries": [
+              "视觉小说",
               "galgame CG",
-              "galgame名场面"
+              "galgame名场面",
+              "白色相簿2",
+              "樱之刻"
             ],
             "maxPagesPerQuery": 3,
-            "candidateCount": 380,
-            "qualifiedCount": 227
+            "candidateCount": 488,
+            "qualifiedCount": 240
           },
           "ranking": [
             {
               "workId": "v60668",
-              "maxLikes": 5358,
+              "maxLikes": 5472,
               "count": 2,
               "evidence": [
                 {
@@ -500,7 +688,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1cmSpzVExm",
                   "publishedAt": "2026-12-25T04:00:00.000Z",
-                  "likes": 5358,
+                  "likes": 5472,
                   "kind": "video",
                   "durationSeconds": 41,
                   "author": {
@@ -509,11 +697,11 @@
                     "url": "https://space.bilibili.com/8663303"
                   },
                   "metrics": {
-                    "favorites": 1784,
-                    "comments": 741,
-                    "shares": 2330,
-                    "views": 66294,
-                    "coins": 806
+                    "favorites": 1831,
+                    "comments": 787,
+                    "shares": 2435,
+                    "views": 70369,
+                    "coins": 828
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -522,7 +710,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:22:58.874Z",
+                  "collectedAt": "2026-12-29T08:34:23.228Z",
                   "keyword": "视觉小说",
                   "workId": "v60668",
                   "matchMethod": "explicit-title",
@@ -575,7 +763,7 @@
             },
             {
               "workId": "v60138",
-              "maxLikes": 2638,
+              "maxLikes": 2699,
               "count": 2,
               "evidence": [
                 {
@@ -594,7 +782,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1pnUfzCE1D",
                   "publishedAt": "2026-12-21T10:30:00.000Z",
-                  "likes": 2638,
+                  "likes": 2699,
                   "kind": "video",
                   "durationSeconds": 242,
                   "author": {
@@ -603,11 +791,11 @@
                     "url": "https://space.bilibili.com/398902175"
                   },
                   "metrics": {
-                    "favorites": 1498,
-                    "comments": 50,
-                    "shares": 24,
-                    "views": 55958,
-                    "coins": 121
+                    "favorites": 1547,
+                    "comments": 52,
+                    "shares": 26,
+                    "views": 59399,
+                    "coins": 123
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -616,7 +804,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:02.865Z",
+                  "collectedAt": "2026-12-29T08:31:21.066Z",
                   "keyword": "gal游戏",
                   "workId": "v60138",
                   "matchMethod": "explicit-title",
@@ -640,7 +828,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV12nUQz8E4B",
                   "publishedAt": "2026-12-24T10:00:00.000Z",
-                  "likes": 375,
+                  "likes": 390,
                   "kind": "video",
                   "durationSeconds": 215,
                   "author": {
@@ -649,10 +837,10 @@
                     "url": "https://space.bilibili.com/19325083"
                   },
                   "metrics": {
-                    "favorites": 47,
+                    "favorites": 58,
                     "comments": 2,
                     "shares": 8,
-                    "views": 2598,
+                    "views": 4076,
                     "coins": 12
                   },
                   "metricAvailability": {
@@ -662,7 +850,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:21:27.751Z",
+                  "collectedAt": "2026-12-29T08:32:41.153Z",
                   "keyword": "gal游戏",
                   "workId": "v60138",
                   "matchMethod": "explicit-title",
@@ -674,8 +862,8 @@
             },
             {
               "workId": "v7771",
-              "maxLikes": 1852,
-              "count": 4,
+              "maxLikes": 2304,
+              "count": 5,
               "evidence": [
                 {
                   "platform": "bilibili",
@@ -695,7 +883,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1tuSgzDEoX",
                   "publishedAt": "2026-12-25T10:24:17.000Z",
-                  "likes": 1852,
+                  "likes": 2304,
                   "kind": "video",
                   "durationSeconds": 53,
                   "author": {
@@ -704,11 +892,11 @@
                     "url": "https://space.bilibili.com/92337361"
                   },
                   "metrics": {
-                    "favorites": 201,
-                    "comments": 319,
-                    "shares": 1704,
-                    "views": 24194,
-                    "coins": 159
+                    "favorites": 256,
+                    "comments": 369,
+                    "shares": 2086,
+                    "views": 28281,
+                    "coins": 189
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -717,8 +905,8 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:13.654Z",
-                  "keyword": "gal游戏",
+                  "collectedAt": "2026-12-29T08:31:30.891Z",
+                  "keyword": "白色相簿2",
                   "workId": "v7771",
                   "matchMethod": "explicit-title",
                   "matchedNames": [
@@ -744,7 +932,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1RtS4zkERN",
                   "publishedAt": "2026-12-24T10:55:00.000Z",
-                  "likes": 705,
+                  "likes": 798,
                   "kind": "video",
                   "durationSeconds": 306,
                   "author": {
@@ -753,11 +941,11 @@
                     "url": "https://space.bilibili.com/327901592"
                   },
                   "metrics": {
-                    "favorites": 306,
-                    "comments": 71,
-                    "shares": 119,
-                    "views": 6490,
-                    "coins": 164
+                    "favorites": 351,
+                    "comments": 75,
+                    "shares": 126,
+                    "views": 8168,
+                    "coins": 178
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -766,7 +954,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-26T09:30:43.017Z",
+                  "collectedAt": "2026-12-29T08:43:25.511Z",
                   "keyword": "白色相簿2",
                   "workId": "v7771",
                   "matchMethod": "explicit-title",
@@ -792,7 +980,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1a8UrzCEeM",
                   "publishedAt": "2026-12-22T05:23:22.000Z",
-                  "likes": 597,
+                  "likes": 603,
                   "kind": "video",
                   "durationSeconds": 46,
                   "author": {
@@ -801,10 +989,10 @@
                     "url": "https://space.bilibili.com/520850167"
                   },
                   "metrics": {
-                    "favorites": 111,
+                    "favorites": 112,
                     "comments": 165,
-                    "shares": 476,
-                    "views": 21109,
+                    "shares": 478,
+                    "views": 21296,
                     "coins": 26
                   },
                   "metricAvailability": {
@@ -814,8 +1002,8 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:16.897Z",
-                  "keyword": "视觉小说",
+                  "collectedAt": "2026-12-29T08:31:35.270Z",
+                  "keyword": "白色相簿2",
                   "workId": "v7771",
                   "matchMethod": "explicit-title",
                   "matchedNames": [
@@ -839,7 +1027,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1FvUkzFEQx",
                   "publishedAt": "2026-12-22T10:47:22.000Z",
-                  "likes": 402,
+                  "likes": 411,
                   "kind": "video",
                   "durationSeconds": 30,
                   "author": {
@@ -848,10 +1036,10 @@
                     "url": "https://space.bilibili.com/323534258"
                   },
                   "metrics": {
-                    "favorites": 232,
-                    "comments": 262,
-                    "shares": 669,
-                    "views": 20366,
+                    "favorites": 234,
+                    "comments": 265,
+                    "shares": 672,
+                    "views": 20714,
                     "coins": 50
                   },
                   "metricAvailability": {
@@ -861,7 +1049,52 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-26T09:30:35.336Z",
+                  "collectedAt": "2026-12-29T08:43:20.058Z",
+                  "keyword": "白色相簿2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1oAStzmEYs",
+                  "title": "雪菜来给你送圣诞礼物喽૮₍◜ෆ◝.₎ა",
+                  "description": "雪菜牌圣诞老人",
+                  "tags": [
+                    "小木曾雪菜",
+                    "白色相簿2",
+                    "圣诞节",
+                    "gal",
+                    "galgame",
+                    "雪菜"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1oAStzmEYs",
+                  "publishedAt": "2026-12-24T15:47:45.000Z",
+                  "likes": 358,
+                  "kind": "video",
+                  "durationSeconds": 16,
+                  "author": {
+                    "id": "178750213",
+                    "name": "奏响時の魔法",
+                    "url": "https://space.bilibili.com/178750213"
+                  },
+                  "metrics": {
+                    "favorites": 43,
+                    "comments": 30,
+                    "shares": 35,
+                    "views": 2063,
+                    "coins": 22
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-29T08:43:50.800Z",
                   "keyword": "白色相簿2",
                   "workId": "v7771",
                   "matchMethod": "explicit-title",
@@ -873,7 +1106,7 @@
             },
             {
               "workId": "v50283",
-              "maxLikes": 1465,
+              "maxLikes": 1616,
               "count": 2,
               "evidence": [
                 {
@@ -895,7 +1128,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
                   "publishedAt": "2026-12-22T12:06:32.000Z",
-                  "likes": 1465,
+                  "likes": 1616,
                   "kind": "video",
                   "durationSeconds": 183,
                   "author": {
@@ -904,11 +1137,11 @@
                     "url": "https://space.bilibili.com/51334262"
                   },
                   "metrics": {
-                    "favorites": 1049,
-                    "comments": 158,
-                    "shares": 568,
-                    "views": 19113,
-                    "coins": 314
+                    "favorites": 1164,
+                    "comments": 166,
+                    "shares": 646,
+                    "views": 21228,
+                    "coins": 323
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -917,7 +1150,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:20.621Z",
+                  "collectedAt": "2026-12-29T08:31:38.192Z",
                   "keyword": "视觉小说",
                   "workId": "v50283",
                   "matchMethod": "explicit-title",
@@ -978,7 +1211,7 @@
             },
             {
               "workId": "v60096",
-              "maxLikes": 1344,
+              "maxLikes": 1353,
               "count": 1,
               "evidence": [
                 {
@@ -999,7 +1232,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1hzS4zNEwc",
                   "publishedAt": "2026-12-24T10:00:00.000Z",
-                  "likes": 1344,
+                  "likes": 1353,
                   "kind": "video",
                   "durationSeconds": 145,
                   "author": {
@@ -1008,11 +1241,11 @@
                     "url": "https://space.bilibili.com/3546880644483627"
                   },
                   "metrics": {
-                    "favorites": 473,
-                    "comments": 450,
-                    "shares": 577,
-                    "views": 52581,
-                    "coins": 145
+                    "favorites": 476,
+                    "comments": 455,
+                    "shares": 579,
+                    "views": 53293,
+                    "coins": 146
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -1021,7 +1254,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:05.098Z",
+                  "collectedAt": "2026-12-29T08:31:24.327Z",
                   "keyword": "gal游戏",
                   "workId": "v60096",
                   "matchMethod": "explicit-title",
@@ -1033,7 +1266,7 @@
             },
             {
               "workId": "v69324",
-              "maxLikes": 744,
+              "maxLikes": 755,
               "count": 1,
               "evidence": [
                 {
@@ -1055,7 +1288,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1cPSFz5EXF",
                   "publishedAt": "2026-12-21T10:00:00.000Z",
-                  "likes": 744,
+                  "likes": 755,
                   "kind": "video",
                   "durationSeconds": 945,
                   "author": {
@@ -1064,10 +1297,10 @@
                     "url": "https://space.bilibili.com/2072586344"
                   },
                   "metrics": {
-                    "favorites": 166,
+                    "favorites": 168,
                     "comments": 42,
-                    "shares": 25,
-                    "views": 6463,
+                    "shares": 27,
+                    "views": 6638,
                     "coins": 165
                   },
                   "metricAvailability": {
@@ -1077,8 +1310,8 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:21:02.351Z",
-                  "keyword": "galgame",
+                  "collectedAt": "2026-12-29T08:32:22.829Z",
+                  "keyword": "樱之诗",
                   "workId": "v69324",
                   "matchMethod": "explicit-title",
                   "matchedNames": [
@@ -1089,7 +1322,7 @@
             },
             {
               "workId": "v26414",
-              "maxLikes": 447,
+              "maxLikes": 467,
               "count": 1,
               "evidence": [
                 {
@@ -1105,7 +1338,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV18RSxzNEfV",
                   "publishedAt": "2026-12-24T09:51:53.000Z",
-                  "likes": 447,
+                  "likes": 467,
                   "kind": "video",
                   "durationSeconds": 381,
                   "author": {
@@ -1114,11 +1347,11 @@
                     "url": "https://space.bilibili.com/295669033"
                   },
                   "metrics": {
-                    "favorites": 332,
-                    "comments": 53,
-                    "shares": 20,
-                    "views": 7181,
-                    "coins": 69
+                    "favorites": 345,
+                    "comments": 54,
+                    "shares": 23,
+                    "views": 7634,
+                    "coins": 70
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -1127,7 +1360,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:52.346Z",
+                  "collectedAt": "2026-12-29T08:32:12.290Z",
                   "keyword": "galgame",
                   "workId": "v26414",
                   "matchMethod": "explicit-title",
@@ -1138,8 +1371,60 @@
               ]
             },
             {
+              "workId": "v16044",
+              "maxLikes": 434,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1sNUXz8EJL",
+                  "title": "好哥们和奏",
+                  "description": "-",
+                  "tags": [
+                    "galgame",
+                    "仮屋和奏",
+                    "魔女的夜宴",
+                    "柚子社",
+                    "サノバウィッチ"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1sNUXz8EJL",
+                  "publishedAt": "2026-12-23T16:00:22.000Z",
+                  "likes": 434,
+                  "kind": "video",
+                  "durationSeconds": 33,
+                  "author": {
+                    "id": "11328034",
+                    "name": "宫坂永遠",
+                    "url": "https://space.bilibili.com/11328034"
+                  },
+                  "metrics": {
+                    "favorites": 116,
+                    "comments": 30,
+                    "shares": 7,
+                    "views": 1732,
+                    "coins": 8
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-29T08:42:44.827Z",
+                  "keyword": "魔女的夜宴",
+                  "workId": "v16044",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔女的夜宴",
+                    "サノバウィッチ"
+                  ]
+                }
+              ]
+            },
+            {
               "workId": "v56650",
-              "maxLikes": 392,
+              "maxLikes": 406,
               "count": 1,
               "evidence": [
                 {
@@ -1159,7 +1444,7 @@
                   ],
                   "url": "https://www.bilibili.com/video/BV1fRUDz7EV3",
                   "publishedAt": "2026-12-23T09:54:00.000Z",
-                  "likes": 392,
+                  "likes": 406,
                   "kind": "video",
                   "durationSeconds": 822,
                   "author": {
@@ -1168,11 +1453,11 @@
                     "url": "https://space.bilibili.com/3546632524138553"
                   },
                   "metrics": {
-                    "favorites": 236,
+                    "favorites": 252,
                     "comments": 72,
                     "shares": 9,
-                    "views": 7118,
-                    "coins": 110
+                    "views": 7519,
+                    "coins": 112
                   },
                   "metricAvailability": {
                     "favorites": "available",
@@ -1181,7 +1466,7 @@
                     "views": "available",
                     "coins": "available"
                   },
-                  "collectedAt": "2026-12-28T08:20:53.418Z",
+                  "collectedAt": "2026-12-29T08:32:14.496Z",
                   "keyword": "galgame",
                   "workId": "v56650",
                   "matchMethod": "explicit-title",
@@ -1190,9 +1475,64 @@
                   ]
                 }
               ]
+            },
+            {
+              "workId": "v2002",
+              "maxLikes": 371,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1e2Sxz6EdD",
+                  "title": "小平板真给我玩爽了！荣耀WIN平板使用体验！",
+                  "description": "-",
+                  "tags": [
+                    "平板",
+                    "体验",
+                    "荣耀WIN平板",
+                    "丝之歌",
+                    "Steam",
+                    "空洞骑士",
+                    "荣耀",
+                    "平板电脑",
+                    "命运石之门",
+                    "游戏"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1e2Sxz6EdD",
+                  "publishedAt": "2026-12-24T10:04:56.000Z",
+                  "likes": 371,
+                  "kind": "video",
+                  "durationSeconds": 173,
+                  "author": {
+                    "id": "396981801",
+                    "name": "大甲虫先生腿很多",
+                    "url": "https://space.bilibili.com/396981801"
+                  },
+                  "metrics": {
+                    "favorites": 40,
+                    "comments": 559,
+                    "shares": 51,
+                    "views": 5795,
+                    "coins": 46
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-29T08:44:33.665Z",
+                  "keyword": "命运石之门",
+                  "workId": "v2002",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "命运石之门"
+                  ]
+                }
+              ]
             }
-          ],
-          "identityReviewedAt": "2026-12-28T09:15:07.414Z"
+          ]
         }
       }
     },
@@ -5588,16 +5928,16 @@
     }
   ],
   "lastAttempt": {
-    "at": "2026-12-28T08:33:56.626Z",
+    "at": "2026-12-29T08:45:49.709Z",
     "periodId": "2026-12-26",
     "platforms": {
       "douyin": {
         "status": "partial",
-        "error": "作品名称补搜未完成，已注明本轮搜索范围。",
-        "collectedAt": "2026-12-28T08:19:54.443Z",
-        "fetched": 355,
-        "qualified": 29,
-        "matched": 8,
+        "error": "抖音采集失败，可能需要有效 Cookie；请检查固定版本依赖与登录状态。",
+        "collectedAt": "2026-12-29T08:31:12.094Z",
+        "fetched": 211,
+        "qualified": 34,
+        "matched": 12,
         "sample": [
           {
             "platform": "douyin",
@@ -5654,7 +5994,7 @@
             "kind": "video",
             "url": "https://www.douyin.com/video/7722050607813114831",
             "publishedAt": "2026-12-22T09:00:15+00:00",
-            "likes": 895,
+            "likes": 910,
             "author": {
               "id": "418231766228782",
               "name": "996打工宁",
@@ -5662,9 +6002,9 @@
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 209,
+              "favorites": 215,
               "comments": 26,
-              "shares": 121,
+              "shares": 126,
               "views": null,
               "coins": null
             },
@@ -5675,7 +6015,7 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-28T08:00:47.585973+00:00",
+            "collectedAt": "2026-12-29T08:23:09.192822+00:00",
             "keyword": "galgame CG",
             "workId": "v15166",
             "matchMethod": "explicit-title",
@@ -5697,7 +6037,7 @@
             "kind": "video",
             "url": "https://www.douyin.com/video/7722514440851248229",
             "publishedAt": "2026-12-23T15:00:19+00:00",
-            "likes": 881,
+            "likes": 918,
             "author": {
               "id": "101798387825",
               "name": "修奈尔",
@@ -5705,9 +6045,9 @@
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 126,
-              "comments": 50,
-              "shares": 154,
+              "favorites": 134,
+              "comments": 51,
+              "shares": 156,
               "views": null,
               "coins": null
             },
@@ -5718,8 +6058,8 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-28T08:16:13.750661+00:00",
-            "keyword": "秽翼的尤斯蒂娅",
+            "collectedAt": "2026-12-29T08:23:35.046048+00:00",
+            "keyword": "galgame名场面",
             "workId": "v3770",
             "matchMethod": "explicit-title",
             "matchedNames": [
@@ -5783,7 +6123,7 @@
             "kind": "video",
             "url": "https://www.douyin.com/video/7722016961383902312",
             "publishedAt": "2026-12-22T06:49:42+00:00",
-            "likes": 6085,
+            "likes": 6251,
             "author": {
               "id": "4129389166200253",
               "name": "妃妃妃爱大王",
@@ -5791,9 +6131,9 @@
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 1219,
-              "comments": 344,
-              "shares": 1619,
+              "favorites": 1256,
+              "comments": 347,
+              "shares": 1667,
               "views": null,
               "coins": null
             },
@@ -5804,7 +6144,7 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-28T08:05:01.773036+00:00",
+            "collectedAt": "2026-12-29T08:30:04.829701+00:00",
             "keyword": "ATRI",
             "workId": "v27448",
             "matchMethod": "explicit-title",
@@ -5822,40 +6162,26 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 26,
-          "pages": 62,
+          "queries": 11,
+          "pages": 27,
           "failedQueries": [
             "美少女游戏",
             "白色相簿2",
             "命运石之门",
-            "CLANNAD",
-            "美好的每一天",
-            "缘之空",
-            "恋爱绮谭",
-            "恋爱借贷",
-            "月姬",
-            "夏之雨",
-            "夏ノ雨",
-            "若能与你再次相见",
-            "できない私が、くり返す。",
-            "穢翼のユースティア",
-            "死に逝く君、館に芽吹く憎悪",
-            "ATRI -My Dear Moments-",
-            "月に寄りそう乙女の作法",
-            "魔法使いの夜"
+            "CLANNAD"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 355,
-          "qualifiedCount": 29
+          "candidateCount": 211,
+          "qualifiedCount": 34
         }
       },
       "bilibili": {
         "status": "partial",
-        "error": "补充搜索达到本轮时间预算，留待下次重试。",
-        "collectedAt": "2026-12-28T08:33:56.620Z",
-        "fetched": 380,
-        "qualified": 227,
-        "matched": 15,
+        "error": "B站有 2 条视频详情未通过核对。",
+        "collectedAt": "2026-12-29T08:45:49.704Z",
+        "fetched": 488,
+        "qualified": 240,
+        "matched": 17,
         "sample": [
           {
             "platform": "bilibili",
@@ -5875,7 +6201,7 @@
             ],
             "url": "https://www.bilibili.com/video/BV1hzS4zNEwc",
             "publishedAt": "2026-12-24T10:00:00.000Z",
-            "likes": 1344,
+            "likes": 1353,
             "kind": "video",
             "durationSeconds": 145,
             "author": {
@@ -5884,11 +6210,11 @@
               "url": "https://space.bilibili.com/3546880644483627"
             },
             "metrics": {
-              "favorites": 473,
-              "comments": 450,
-              "shares": 577,
-              "views": 52581,
-              "coins": 145
+              "favorites": 476,
+              "comments": 455,
+              "shares": 579,
+              "views": 53293,
+              "coins": 146
             },
             "metricAvailability": {
               "favorites": "available",
@@ -5897,7 +6223,7 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-28T08:20:05.098Z",
+            "collectedAt": "2026-12-29T08:31:24.327Z",
             "keyword": "gal游戏",
             "workId": "v60096",
             "matchMethod": "explicit-title",
@@ -5921,7 +6247,7 @@
             ],
             "url": "https://www.bilibili.com/video/BV1pnUfzCE1D",
             "publishedAt": "2026-12-21T10:30:00.000Z",
-            "likes": 2638,
+            "likes": 2699,
             "kind": "video",
             "durationSeconds": 242,
             "author": {
@@ -5930,11 +6256,11 @@
               "url": "https://space.bilibili.com/398902175"
             },
             "metrics": {
-              "favorites": 1498,
-              "comments": 50,
-              "shares": 24,
-              "views": 55958,
-              "coins": 121
+              "favorites": 1547,
+              "comments": 52,
+              "shares": 26,
+              "views": 59399,
+              "coins": 123
             },
             "metricAvailability": {
               "favorites": "available",
@@ -5943,7 +6269,7 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-28T08:20:02.865Z",
+            "collectedAt": "2026-12-29T08:31:21.066Z",
             "keyword": "gal游戏",
             "workId": "v60138",
             "matchMethod": "explicit-title",
@@ -5969,7 +6295,7 @@
             ],
             "url": "https://www.bilibili.com/video/BV1a8UrzCEeM",
             "publishedAt": "2026-12-22T05:23:22.000Z",
-            "likes": 597,
+            "likes": 603,
             "kind": "video",
             "durationSeconds": 46,
             "author": {
@@ -5978,10 +6304,10 @@
               "url": "https://space.bilibili.com/520850167"
             },
             "metrics": {
-              "favorites": 111,
+              "favorites": 112,
               "comments": 165,
-              "shares": 476,
-              "views": 21109,
+              "shares": 478,
+              "views": 21296,
               "coins": 26
             },
             "metricAvailability": {
@@ -5991,8 +6317,8 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-28T08:20:16.897Z",
-            "keyword": "视觉小说",
+            "collectedAt": "2026-12-29T08:31:35.270Z",
+            "keyword": "白色相簿2",
             "workId": "v7771",
             "matchMethod": "explicit-title",
             "matchedNames": [
@@ -6018,7 +6344,7 @@
             ],
             "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
             "publishedAt": "2026-12-22T12:06:32.000Z",
-            "likes": 1465,
+            "likes": 1616,
             "kind": "video",
             "durationSeconds": 183,
             "author": {
@@ -6027,11 +6353,11 @@
               "url": "https://space.bilibili.com/51334262"
             },
             "metrics": {
-              "favorites": 1049,
-              "comments": 158,
-              "shares": 568,
-              "views": 19113,
-              "coins": 314
+              "favorites": 1164,
+              "comments": 166,
+              "shares": 646,
+              "views": 21228,
+              "coins": 323
             },
             "metricAvailability": {
               "favorites": "available",
@@ -6040,7 +6366,7 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-28T08:20:20.621Z",
+            "collectedAt": "2026-12-29T08:31:38.192Z",
             "keyword": "视觉小说",
             "workId": "v50283",
             "matchMethod": "explicit-title",
@@ -6067,7 +6393,7 @@
             ],
             "url": "https://www.bilibili.com/video/BV1tuSgzDEoX",
             "publishedAt": "2026-12-25T10:24:17.000Z",
-            "likes": 1852,
+            "likes": 2304,
             "kind": "video",
             "durationSeconds": 53,
             "author": {
@@ -6076,11 +6402,11 @@
               "url": "https://space.bilibili.com/92337361"
             },
             "metrics": {
-              "favorites": 201,
-              "comments": 319,
-              "shares": 1704,
-              "views": 24194,
-              "coins": 159
+              "favorites": 256,
+              "comments": 369,
+              "shares": 2086,
+              "views": 28281,
+              "coins": 189
             },
             "metricAvailability": {
               "favorites": "available",
@@ -6089,8 +6415,8 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-28T08:20:13.654Z",
-            "keyword": "gal游戏",
+            "collectedAt": "2026-12-29T08:31:30.891Z",
+            "keyword": "白色相簿2",
             "workId": "v7771",
             "matchMethod": "explicit-title",
             "matchedNames": [
@@ -6107,15 +6433,18 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 8,
-          "pages": 16,
+          "queries": 13,
+          "pages": 25,
           "failedQueries": [
+            "视觉小说",
             "galgame CG",
-            "galgame名场面"
+            "galgame名场面",
+            "白色相簿2",
+            "樱之刻"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 380,
-          "qualifiedCount": 227
+          "candidateCount": 488,
+          "qualifiedCount": 240
         }
       }
     }
