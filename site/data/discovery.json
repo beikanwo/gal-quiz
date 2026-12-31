@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:33:24.311Z",
+  "updatedAt": "2026-12-31T08:33:16.390Z",
   "entries": [
     {
       "id": "v69315",
@@ -406,8 +406,8 @@
         "喫茶ステラと死神の蝶",
         "Café Stella to Shinigami no Chou",
         "Café Stella and the Reapers' Butterflies",
-        "카페 스텔라와 사신의 나비",
         "星光咖啡館與死神之蝶",
+        "카페 스텔라와 사신의 나비",
         "Kissa Stella to Shinigami no Chou",
         "Café Stella and the Death Goddess' Butterfly"
       ],
@@ -19800,7 +19800,7 @@
         "ZomOre",
         "In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked"
       ],
-      "image": "https://t.vndb.org/cv/15/76915.jpg",
+      "image": "https://t.vndb.org/cv/28/79028.jpg",
       "subtitle": "SEACOXX / 株式会社フォーナイン",
       "path": "works/v16802/"
     },
@@ -19884,7 +19884,7 @@
         "NEKOPARA Vol.3 Aromatiser des filles-chats",
         "Cats Paradise 3"
       ],
-      "image": "https://t.vndb.org/cv/02/79002.jpg",
+      "image": "https://t.vndb.org/cv/09/77409.jpg",
       "subtitle": "NEKO WORKs",
       "path": "works/v19385/"
     },
@@ -30141,7 +30141,7 @@
         "トゥハート",
         "To Heart PSE"
       ],
-      "image": "https://t.vndb.org/cv/37/111637.jpg",
+      "image": "https://t.vndb.org/cv/87/89487.jpg",
       "subtitle": "AQUAPLUS / 株式会社タムソフト",
       "path": "works/v30616/"
     },
@@ -30995,6 +30995,7 @@
         "同級生2",
         "同級生2",
         "Doukyuusei 2",
+        "Dōkyūsei 2: Winter Heat",
         "동급생 2",
         "Classmates 2",
         "Nanpa 2",
@@ -58400,6 +58401,964 @@
       "path": "works/v13355/"
     },
     {
+      "id": "v2099",
+      "type": "work",
+      "name": "爱相随",
+      "aliases": [
+        "ラブプラス",
+        "爱相随",
+        "ラブプラス",
+        "Love Plus"
+      ],
+      "image": "https://t.vndb.org/cv/95/90895.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v2099/"
+    },
+    {
+      "id": "v857",
+      "type": "work",
+      "name": "心跳回忆 女生版",
+      "aliases": [
+        "ときめきメモリアル Girl's Side",
+        "心跳回忆 女生版",
+        "ときめきメモリアル Girl's Side",
+        "Tokimeki Memorial Girl's Side",
+        "ときメモGS",
+        "TMGS"
+      ],
+      "image": "https://t.vndb.org/cv/32/98132.jpg",
+      "subtitle": "コナミ / 有限会社テンキー",
+      "path": "works/v857/"
+    },
+    {
+      "id": "v858",
+      "type": "work",
+      "name": "心跳回忆 Girl’s Side 2nd Kiss",
+      "aliases": [
+        "ときめきメモリアル Girl’s Side 2nd Kiss",
+        "心跳回忆 Girl’s Side 2nd Kiss",
+        "ときめきメモリアル Girl’s Side 2nd Kiss",
+        "Tokimeki Memorial Girl's Side: 2nd Kiss",
+        "ときメモGS2",
+        "TMGS2"
+      ],
+      "image": "https://t.vndb.org/cv/33/98133.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v858/"
+    },
+    {
+      "id": "v18644",
+      "type": "work",
+      "name": "√Letter-方根書簡-",
+      "aliases": [
+        "√Letter ルートレター",
+        "√Letter-方根書簡-",
+        "√Letter ルートレター",
+        "√Letter -Root Letter-",
+        "√Letter-Root Letter-",
+        "r-letter",
+        "since 1999 from Shimane",
+        "方根书简"
+      ],
+      "image": "https://t.vndb.org/cv/20/80120.jpg",
+      "subtitle": "角川ゲームス",
+      "path": "works/v18644/"
+    },
+    {
+      "id": "v24515",
+      "type": "work",
+      "name": "LoveR 捕捉心动",
+      "aliases": [
+        "LoveR（ラヴアール）",
+        "LoveR 捕捉心动",
+        "LoveR（ラヴアール）",
+        "LoveR",
+        "LoveR Kiss",
+        "LoveR (러브알)",
+        "LoveR 捕捉心動"
+      ],
+      "image": "https://t.vndb.org/cv/79/116979.jpg",
+      "subtitle": "角川ゲームス / 株式会社DRAGAMI GAMES",
+      "path": "works/v24515/"
+    },
+    {
+      "id": "v26763",
+      "type": "work",
+      "name": "方根膠捲",
+      "aliases": [
+        "ルートフィルム",
+        "方根膠捲",
+        "ルートフィルム",
+        "Root Film"
+      ],
+      "image": "https://t.vndb.org/cv/61/91461.jpg",
+      "subtitle": "角川ゲームス",
+      "path": "works/v26763/"
+    },
+    {
+      "id": "v55956",
+      "type": "work",
+      "name": "シブヤスクランブルストーリーズ",
+      "aliases": [
+        "シブヤスクランブルストーリーズ",
+        "シブヤスクランブルストーリーズ",
+        "Shibuya Scramble Stories",
+        "Shibuya Live-Action Adventure Project",
+        "Shibuya ADV"
+      ],
+      "image": "https://t.vndb.org/cv/83/132083.jpg",
+      "subtitle": "",
+      "path": "works/v55956/"
+    },
+    {
+      "id": "v2956",
+      "type": "work",
+      "name": "心跳回忆 Girl's Side 3rd Story",
+      "aliases": [
+        "ときめきメモリアル Girl's Side 3rd Story",
+        "心跳回忆 Girl's Side 3rd Story",
+        "ときめきメモリアル Girl's Side 3rd Story",
+        "Tokimeki Memorial Girl's Side: 3rd Story",
+        "TMGS3"
+      ],
+      "image": "https://t.vndb.org/cv/60/87460.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v2956/"
+    },
+    {
+      "id": "v5256",
+      "type": "work",
+      "name": "Canvas4 アクロウムエチュード",
+      "aliases": [
+        "Canvas4 アクロウムエチュード",
+        "Canvas4 アクロウムエチュード",
+        "Canvas 4 ~Achrome Etude~",
+        "Canvas 4 ~Achrome Étude~"
+      ],
+      "image": "https://t.vndb.org/cv/46/26546.jpg",
+      "subtitle": "F&C・FC01",
+      "path": "works/v5256/"
+    },
+    {
+      "id": "v15640",
+      "type": "work",
+      "name": "プリズム・プリンセス ～ふたりの姫騎士と股間の紋章～",
+      "aliases": [
+        "プリズム・プリンセス ～ふたりの姫騎士と股間の紋章～",
+        "プリズム・プリンセス ～ふたりの姫騎士と股間の紋章～",
+        "Prism Princess ~Futari no Himekishi to Kokan no Monshou~"
+      ],
+      "image": null,
+      "subtitle": "ぱじゃまソフト",
+      "path": "works/v15640/"
+    },
+    {
+      "id": "v19",
+      "type": "work",
+      "name": "心跳回忆",
+      "aliases": [
+        "ときめきメモリアル",
+        "心跳回忆",
+        "ときめきメモリアル",
+        "Tokimeki Memorial",
+        "Heartthrob Memorial",
+        "純愛手札",
+        "ときメモ",
+        "tokimemo"
+      ],
+      "image": "https://t.vndb.org/cv/10/88510.jpg",
+      "subtitle": "コナミ / KCET / バーチャルキッスプロダクション",
+      "path": "works/v19/"
+    },
+    {
+      "id": "v1305",
+      "type": "work",
+      "name": "SNATCHER",
+      "aliases": [
+        "SNATCHER",
+        "SNATCHER",
+        "Snatcher",
+        "スナッチャー",
+        "サイバーパンクアドベンチャー・スナッチャー"
+      ],
+      "image": "https://t.vndb.org/cv/23/88223.jpg",
+      "subtitle": "コナミ / KCET",
+      "path": "works/v1305/"
+    },
+    {
+      "id": "v1383",
+      "type": "work",
+      "name": "ラブひな ごーじゃす ～チラっとハプニング!!～",
+      "aliases": [
+        "ラブひな ごーじゃす ～チラっとハプニング!!～",
+        "ラブひな ごーじゃす ～チラっとハプニング!!～",
+        "Love Hina Gorgeous ~Chiratto Happening!!~"
+      ],
+      "image": "https://t.vndb.org/cv/81/98681.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v1383/"
+    },
+    {
+      "id": "v2528",
+      "type": "work",
+      "name": "ポリスノーツ",
+      "aliases": [
+        "ポリスノーツ",
+        "ポリスノーツ",
+        "Policenauts"
+      ],
+      "image": "https://t.vndb.org/cv/24/88224.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v2528/"
+    },
+    {
+      "id": "v3360",
+      "type": "work",
+      "name": "心跳回忆4",
+      "aliases": [
+        "ときめきメモリアル4",
+        "心跳回忆4",
+        "ときめきメモリアル4",
+        "Tokimeki Memorial 4",
+        "두근두근메모리얼 4",
+        "ときメモラー4",
+        "メモラー4",
+        "ときメモ4",
+        "tokimemo4"
+      ],
+      "image": "https://t.vndb.org/cv/92/99392.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v3360/"
+    },
+    {
+      "id": "v3995",
+      "type": "work",
+      "name": "耽美夢想マイネリーベ",
+      "aliases": [
+        "耽美夢想マイネリーベ",
+        "耽美夢想マイネリーベ",
+        "Tanbi Musou Meine Liebe"
+      ],
+      "image": "https://t.vndb.org/cv/50/96950.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v3995/"
+    },
+    {
+      "id": "v3996",
+      "type": "work",
+      "name": "マイネリーベII ~誇りと正義と愛~",
+      "aliases": [
+        "マイネリーベII ~誇りと正義と愛~",
+        "マイネリーベII ~誇りと正義と愛~",
+        "Meine Liebe II ~Hokori to Seigi to Ai~"
+      ],
+      "image": "https://t.vndb.org/cv/90/28190.jpg",
+      "subtitle": "コナミ / 有限会社テンキー",
+      "path": "works/v3996/"
+    },
+    {
+      "id": "v4006",
+      "type": "work",
+      "name": "NEWラブプラス",
+      "aliases": [
+        "NEWラブプラス",
+        "NEWラブプラス",
+        "New Love Plus"
+      ],
+      "image": "https://t.vndb.org/cv/16/46116.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v4006/"
+    },
+    {
+      "id": "v4470",
+      "type": "work",
+      "name": "あいたくて… 〜your smiles in my heart〜",
+      "aliases": [
+        "あいたくて… 〜your smiles in my heart〜",
+        "あいたくて… 〜your smiles in my heart〜",
+        "Aitakute... ~Your Smiles in My Heart~"
+      ],
+      "image": "https://t.vndb.org/cv/02/99202.jpg",
+      "subtitle": "コナミ / KCET / バーチャルキッスプロダクション",
+      "path": "works/v4470/"
+    },
+    {
+      "id": "v4533",
+      "type": "work",
+      "name": "花より男子 －恋せよ女子（おとめ）!－",
+      "aliases": [
+        "花より男子 －恋せよ女子（おとめ）!－",
+        "花より男子 －恋せよ女子（おとめ）!－",
+        "Hana Yori Dango -Koi Seyo Otome!-",
+        "Boys Over Flowers: A Girl in Love",
+        "Koi Seyo Onago"
+      ],
+      "image": "https://t.vndb.org/cv/94/5594.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v4533/"
+    },
+    {
+      "id": "v4565",
+      "type": "work",
+      "name": "ラブひな～愛は言葉の中に～",
+      "aliases": [
+        "ラブひな～愛は言葉の中に～",
+        "ラブひな～愛は言葉の中に～",
+        "Love Hina ~Ai wa Kotoba no Naka ni~"
+      ],
+      "image": "https://t.vndb.org/cv/65/99065.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v4565/"
+    },
+    {
+      "id": "v5390",
+      "type": "work",
+      "name": "ときめきメモリアル2",
+      "aliases": [
+        "ときめきメモリアル2",
+        "ときめきメモリアル2",
+        "Tokimeki Memorial 2",
+        "Tokimemo 2",
+        "ときメモ２"
+      ],
+      "image": "https://t.vndb.org/cv/64/94664.jpg",
+      "subtitle": "コナミ / KCET",
+      "path": "works/v5390/"
+    },
+    {
+      "id": "v6672",
+      "type": "work",
+      "name": "みつめてナイト",
+      "aliases": [
+        "みつめてナイト",
+        "みつめてナイト",
+        "Mitsumete Knight"
+      ],
+      "image": "https://t.vndb.org/cv/01/99201.jpg",
+      "subtitle": "コナミ / 株式会社レッド・エンタテインメント",
+      "path": "works/v6672/"
+    },
+    {
+      "id": "v10044",
+      "type": "work",
+      "name": "网球王子 心跳求生 Tie break ♡game",
+      "aliases": [
+        "テニスの王子様 ドキドキサバイバルシリーズ",
+        "网球王子 心跳求生 Tie break ♡game",
+        "テニスの王子様 ドキドキサバイバルシリーズ",
+        "Tennis no Ouji-sama Dokidoki Survival Series",
+        "The Prince of Tennis Doki Doki Survival ~eternal passion! Tie break ♡ game~",
+        "Prince of Tennis"
+      ],
+      "image": "https://t.vndb.org/cv/71/99071.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v10044/"
+    },
+    {
+      "id": "v11599",
+      "type": "work",
+      "name": "NANA -ナナ-",
+      "aliases": [
+        "NANA -ナナ-",
+        "NANA -ナナ-",
+        "Nana"
+      ],
+      "image": "https://t.vndb.org/cv/94/100694.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v11599/"
+    },
+    {
+      "id": "v12610",
+      "type": "work",
+      "name": "テニスの王子様 ダブルスの王子様",
+      "aliases": [
+        "テニスの王子様 ダブルスの王子様",
+        "テニスの王子様 ダブルスの王子様",
+        "Tennis no Ouji-sama: Doubles no Ouji-sama"
+      ],
+      "image": "https://t.vndb.org/cv/03/101003.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v12610/"
+    },
+    {
+      "id": "v13219",
+      "type": "work",
+      "name": "しゅごキャラ！ あむのにじいろキャラチェンジ",
+      "aliases": [
+        "しゅごキャラ！ あむのにじいろキャラチェンジ",
+        "しゅごキャラ！ あむのにじいろキャラチェンジ",
+        "Shugo Chara! Amu no Niji-iro Chara Change",
+        "Shugo Chara! Amu's Rainbow-Colored Character Change!",
+        "Shugo Kyara! Amu no Nijiiro Kyara Change",
+        "Shugo Kyara! Amu no Niji'iro Kyara Change"
+      ],
+      "image": "https://t.vndb.org/cv/93/17193.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v13219/"
+    },
+    {
+      "id": "v14345",
+      "type": "work",
+      "name": "ときめきレストラン☆☆☆",
+      "aliases": [
+        "ときめきレストラン☆☆☆",
+        "ときめきレストラン☆☆☆",
+        "Tokimeki Restaurant ☆☆☆",
+        "TokiRes"
+      ],
+      "image": null,
+      "subtitle": "コナミ",
+      "path": "works/v14345/"
+    },
+    {
+      "id": "v15499",
+      "type": "work",
+      "name": "ニセコイ ヨメイリ!?",
+      "aliases": [
+        "ニセコイ ヨメイリ!?",
+        "ニセコイ ヨメイリ!?",
+        "Nisekoi: Yomeiri!?",
+        "False love: Marriage!?"
+      ],
+      "image": "https://t.vndb.org/cv/84/89184.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v15499/"
+    },
+    {
+      "id": "v16438",
+      "type": "work",
+      "name": "网球王子 学园祭的王子们 ♡-40 and more...",
+      "aliases": [
+        "テニスの王子様 ～学園祭の王子様～",
+        "网球王子 学园祭的王子们 ♡-40 and more...",
+        "テニスの王子様 ～学園祭の王子様～",
+        "Tennis no Ouji-sama ~Gakuensai no Ouji-sama~",
+        "The Prince of Tennis Sweet School Festival 0-40 and more...",
+        "Prince of the School Festival"
+      ],
+      "image": "https://t.vndb.org/cv/28/132328.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v16438/"
+    },
+    {
+      "id": "v21129",
+      "type": "work",
+      "name": "ときめきメモリアルドラマシリーズ Vol.1 虹色の青春",
+      "aliases": [
+        "ときめきメモリアルドラマシリーズ Vol.1 虹色の青春",
+        "ときめきメモリアルドラマシリーズ Vol.1 虹色の青春",
+        "Tokimeki Memorial Drama Series Vol. 1: Nijiiro no Seishun",
+        "Tokimemo Drama Series Vol. 1",
+        "Nijiiro no Seishun"
+      ],
+      "image": "https://t.vndb.org/cv/00/99400.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v21129/"
+    },
+    {
+      "id": "v21130",
+      "type": "work",
+      "name": "ときめきメモリアルドラマシリーズ Vol.2 彩のラブソング",
+      "aliases": [
+        "ときめきメモリアルドラマシリーズ Vol.2 彩のラブソング",
+        "ときめきメモリアルドラマシリーズ Vol.2 彩のラブソング",
+        "Tokimeki Memorial Drama Series Vol. 2: Irodori no Love Song",
+        "Tokimemo Drama Series Vol. 2",
+        "Irodori no Love Song"
+      ],
+      "image": "https://t.vndb.org/cv/01/99401.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v21130/"
+    },
+    {
+      "id": "v21131",
+      "type": "work",
+      "name": "ときめきメモリアルドラマシリーズ Vol.3 旅立ちの詩",
+      "aliases": [
+        "ときめきメモリアルドラマシリーズ Vol.3 旅立ちの詩",
+        "ときめきメモリアルドラマシリーズ Vol.3 旅立ちの詩",
+        "Tokimeki Memorial Drama Series Vol. 3: Tabidachi no Uta",
+        "Tokimemo Drama Series Vol. 3",
+        "Tabidachi no Uta"
+      ],
+      "image": "https://t.vndb.org/cv/03/99403.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v21131/"
+    },
+    {
+      "id": "v22675",
+      "type": "work",
+      "name": "パワプロクンポケット",
+      "aliases": [
+        "パワプロクンポケット",
+        "パワプロクンポケット",
+        "Power Pro Kun Pocket",
+        "Pawapoke"
+      ],
+      "image": "https://t.vndb.org/cv/75/34675.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22675/"
+    },
+    {
+      "id": "v22676",
+      "type": "work",
+      "name": "パワプロクンポケット2",
+      "aliases": [
+        "パワプロクンポケット2",
+        "パワプロクンポケット2",
+        "Power Pro Kun Pocket 2",
+        "Pawapoke 2"
+      ],
+      "image": "https://t.vndb.org/cv/76/34676.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22676/"
+    },
+    {
+      "id": "v22677",
+      "type": "work",
+      "name": "パワプロクンポケット3",
+      "aliases": [
+        "パワプロクンポケット3",
+        "パワプロクンポケット3",
+        "Power Pro Kun Pocket 3",
+        "Pawapoke 3"
+      ],
+      "image": "https://t.vndb.org/cv/77/34677.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22677/"
+    },
+    {
+      "id": "v22678",
+      "type": "work",
+      "name": "パワプロクンポケット4",
+      "aliases": [
+        "パワプロクンポケット4",
+        "パワプロクンポケット4",
+        "Power Pro Kun Pocket 4",
+        "Pawapoke 4"
+      ],
+      "image": "https://t.vndb.org/cv/78/34678.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22678/"
+    },
+    {
+      "id": "v22679",
+      "type": "work",
+      "name": "パワプロクンポケット5",
+      "aliases": [
+        "パワプロクンポケット5",
+        "パワプロクンポケット5",
+        "Power Pro Kun Pocket 5",
+        "Pawapoke 5"
+      ],
+      "image": "https://t.vndb.org/cv/79/34679.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22679/"
+    },
+    {
+      "id": "v22680",
+      "type": "work",
+      "name": "パワプロクンポケット6",
+      "aliases": [
+        "パワプロクンポケット6",
+        "パワプロクンポケット6",
+        "Power Pro Kun Pocket 6",
+        "Pawapoke 6"
+      ],
+      "image": "https://t.vndb.org/cv/80/34680.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22680/"
+    },
+    {
+      "id": "v22681",
+      "type": "work",
+      "name": "パワプロクンポケット7",
+      "aliases": [
+        "パワプロクンポケット7",
+        "パワプロクンポケット7",
+        "Power Pro Kun Pocket 7",
+        "Pawapoke 7"
+      ],
+      "image": "https://t.vndb.org/cv/81/34681.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22681/"
+    },
+    {
+      "id": "v22683",
+      "type": "work",
+      "name": "パワポケダッシュ",
+      "aliases": [
+        "パワポケダッシュ",
+        "パワポケダッシュ",
+        "Pawa Poke Dash",
+        "Pawapoke Dash"
+      ],
+      "image": "https://t.vndb.org/cv/83/34683.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22683/"
+    },
+    {
+      "id": "v22685",
+      "type": "work",
+      "name": "パワプロクンポケット8",
+      "aliases": [
+        "パワプロクンポケット8",
+        "パワプロクンポケット8",
+        "Power Pro Kun Pocket 8",
+        "Pawapoke 8"
+      ],
+      "image": "https://t.vndb.org/cv/85/34685.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22685/"
+    },
+    {
+      "id": "v22686",
+      "type": "work",
+      "name": "パワプロクンポケット9",
+      "aliases": [
+        "パワプロクンポケット9",
+        "パワプロクンポケット9",
+        "Power Pro Kun Pocket 9",
+        "Pawapoke 9"
+      ],
+      "image": "https://t.vndb.org/cv/86/34686.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22686/"
+    },
+    {
+      "id": "v22687",
+      "type": "work",
+      "name": "パワプロクンポケット10",
+      "aliases": [
+        "パワプロクンポケット10",
+        "パワプロクンポケット10",
+        "Power Pro Kun Pocket 10",
+        "Pawapoke 10"
+      ],
+      "image": "https://t.vndb.org/cv/87/34687.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22687/"
+    },
+    {
+      "id": "v22688",
+      "type": "work",
+      "name": "パワプロクンポケット11",
+      "aliases": [
+        "パワプロクンポケット11",
+        "パワプロクンポケット11",
+        "Power Pro Kun Pocket 11",
+        "Pawapoke 11"
+      ],
+      "image": "https://t.vndb.org/cv/88/34688.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22688/"
+    },
+    {
+      "id": "v22689",
+      "type": "work",
+      "name": "パワプロクンポケット12",
+      "aliases": [
+        "パワプロクンポケット12",
+        "パワプロクンポケット12",
+        "Power Pro Kun Pocket 12",
+        "Pawapoke 12"
+      ],
+      "image": "https://t.vndb.org/cv/89/34689.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22689/"
+    },
+    {
+      "id": "v22690",
+      "type": "work",
+      "name": "パワプロクンポケット13",
+      "aliases": [
+        "パワプロクンポケット13",
+        "パワプロクンポケット13",
+        "Power Pro Kun Pocket 13",
+        "Pawapoke 13"
+      ],
+      "image": "https://t.vndb.org/cv/90/34690.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22690/"
+    },
+    {
+      "id": "v22691",
+      "type": "work",
+      "name": "パワプロクンポケット14",
+      "aliases": [
+        "パワプロクンポケット14",
+        "パワプロクンポケット14",
+        "Power Pro Kun Pocket 14",
+        "Pawapoke 14"
+      ],
+      "image": "https://t.vndb.org/cv/91/34691.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v22691/"
+    },
+    {
+      "id": "v26002",
+      "type": "work",
+      "name": "ときめきメモリアル Girl's Side 4th Heart",
+      "aliases": [
+        "ときめきメモリアル Girl's Side 4th Heart",
+        "ときめきメモリアル Girl's Side 4th Heart",
+        "Tokimeki Memorial Girl's Side: 4th Heart",
+        "ときメモGS4",
+        "TMGS4"
+      ],
+      "image": "https://t.vndb.org/cv/95/99395.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v26002/"
+    },
+    {
+      "id": "v26904",
+      "type": "work",
+      "name": "ハーレム ビート you're the one",
+      "aliases": [
+        "ハーレム ビート you're the one",
+        "ハーレム ビート you're the one",
+        "Harlem Beat: You're the One"
+      ],
+      "image": "https://t.vndb.org/cv/70/99770.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v26904/"
+    },
+    {
+      "id": "v27679",
+      "type": "work",
+      "name": "探偵学園Q 名探偵はキミだ!",
+      "aliases": [
+        "探偵学園Q 名探偵はキミだ!",
+        "探偵学園Q 名探偵はキミだ!",
+        "Tantei Gakuen Q: Meitantei wa Kimi Da!"
+      ],
+      "image": "https://t.vndb.org/cv/94/41294.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v27679/"
+    },
+    {
+      "id": "v29637",
+      "type": "work",
+      "name": "TRICK DS版 〜隠し神の棲む館〜",
+      "aliases": [
+        "TRICK DS版 〜隠し神の棲む館〜",
+        "TRICK DS版 〜隠し神の棲む館〜",
+        "Trick DS-ban ~Kakushigami no Sumu Yakata~"
+      ],
+      "image": "https://t.vndb.org/cv/31/44131.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v29637/"
+    },
+    {
+      "id": "v29668",
+      "type": "work",
+      "name": "ときめきメモリアル2 Substories Dancing Summer Vacation",
+      "aliases": [
+        "ときめきメモリアル2 Substories Dancing Summer Vacation",
+        "ときめきメモリアル2 Substories Dancing Summer Vacation",
+        "Tokimeki Memorial 2 Substories Dancing Summer Vacation"
+      ],
+      "image": "https://t.vndb.org/cv/32/99432.jpg",
+      "subtitle": "コナミ / KCET",
+      "path": "works/v29668/"
+    },
+    {
+      "id": "v29670",
+      "type": "work",
+      "name": "ときめきメモリアル2 Substories Memories Ringing On",
+      "aliases": [
+        "ときめきメモリアル2 Substories Memories Ringing On",
+        "ときめきメモリアル2 Substories Memories Ringing On",
+        "Tokimeki Memorial 2 Substories Memories Ringing On"
+      ],
+      "image": "https://t.vndb.org/cv/34/99434.jpg",
+      "subtitle": "コナミ / KCET",
+      "path": "works/v29670/"
+    },
+    {
+      "id": "v29708",
+      "type": "work",
+      "name": "ときめきメモリアルＳｅｌｅｃｔｉｏｎ 藤崎詩織",
+      "aliases": [
+        "ときめきメモリアルＳｅｌｅｃｔｉｏｎ 藤崎詩織",
+        "ときめきメモリアルＳｅｌｅｃｔｉｏｎ 藤崎詩織",
+        "Tokimeki Memorial Selection Fujisaki Shiori"
+      ],
+      "image": "https://t.vndb.org/cv/97/99397.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v29708/"
+    },
+    {
+      "id": "v42135",
+      "type": "work",
+      "name": "ダンキラ!!! - Boys, be DANCING! -",
+      "aliases": [
+        "ダンキラ!!! - Boys, be DANCING! -",
+        "ダンキラ!!! - Boys, be DANCING! -",
+        "Dankira!!! - Boys, be DANCING! -"
+      ],
+      "image": "https://t.vndb.org/cv/32/64232.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v42135/"
+    },
+    {
+      "id": "v49441",
+      "type": "work",
+      "name": "ときめきメモリアル4 mobile",
+      "aliases": [
+        "ときめきメモリアル4 mobile",
+        "ときめきメモリアル4 mobile",
+        "Tokimeki Memorial 4 Mobile"
+      ],
+      "image": "https://t.vndb.org/cv/57/73857.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v49441/"
+    },
+    {
+      "id": "v52429",
+      "type": "work",
+      "name": "テニスの王子様SWEAT & TEARS 2",
+      "aliases": [
+        "テニスの王子様SWEAT & TEARS 2",
+        "テニスの王子様SWEAT & TEARS 2",
+        "Tennis no Ouji-sama SWEAT & TEARS 2"
+      ],
+      "image": "https://t.vndb.org/cv/04/101004.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v52429/"
+    },
+    {
+      "id": "v52431",
+      "type": "work",
+      "name": "テニスの王子様 RUSH & DREAM !",
+      "aliases": [
+        "テニスの王子様 RUSH & DREAM !",
+        "テニスの王子様 RUSH & DREAM !",
+        "Tennis no Ouji-sama RUSH & DREAM !"
+      ],
+      "image": "https://t.vndb.org/cv/97/131197.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v52431/"
+    },
+    {
+      "id": "v52433",
+      "type": "work",
+      "name": "テニスの王子様SWEAT & TEARS",
+      "aliases": [
+        "テニスの王子様SWEAT & TEARS",
+        "テニスの王子様SWEAT & TEARS",
+        "Tennis no Ouji-sama SWEAT & TEARS",
+        "テニスの王子様 汗と涙"
+      ],
+      "image": "https://t.vndb.org/cv/05/101005.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v52433/"
+    },
+    {
+      "id": "v58737",
+      "type": "work",
+      "name": "まほろまてぃっく 萌っと≠きらきらメイドさん",
+      "aliases": [
+        "まほろまてぃっく 萌っと≠きらきらメイドさん",
+        "まほろまてぃっく 萌っと≠きらきらメイドさん",
+        "Mahoromatic Moetto ≠ Kirakira Maid-san"
+      ],
+      "image": "https://t.vndb.org/cv/45/115145.jpg",
+      "subtitle": "コナミ",
+      "path": "works/v58737/"
+    },
+    {
+      "id": "v21314",
+      "type": "work",
+      "name": "Lime Light",
+      "aliases": [
+        "Lime Light",
+        "Lime Light"
+      ],
+      "image": "https://t.vndb.org/cv/14/32714.jpg",
+      "subtitle": "Hypa Soft",
+      "path": "works/v21314/"
+    },
+    {
+      "id": "v60832",
+      "type": "work",
+      "name": "Limelight",
+      "aliases": [
+        "Limelight",
+        "Limelight"
+      ],
+      "image": "https://t.vndb.org/cv/05/121205.jpg",
+      "subtitle": "Rotshild / Rover",
+      "path": "works/v60832/"
+    },
+    {
+      "id": "v34727",
+      "type": "work",
+      "name": "Super-Nova",
+      "aliases": [
+        "Super-Nova",
+        "Super-Nova"
+      ],
+      "image": "https://t.vndb.org/cv/86/58586.jpg",
+      "subtitle": "Rotshild",
+      "path": "works/v34727/"
+    },
+    {
+      "id": "v17391",
+      "type": "work",
+      "name": "ちんくる★ツインクル フェスティバル！",
+      "aliases": [
+        "ちんくる★ツインクル フェスティバル！",
+        "ちんくる★ツインクル フェスティバル！",
+        "Tincle ★ Twinkle Festival!",
+        "ちんこ祭り"
+      ],
+      "image": null,
+      "subtitle": "Digital Cute",
+      "path": "works/v17391/"
+    },
+    {
+      "id": "v69655",
+      "type": "work",
+      "name": "DeepSeek 蓝色大肥鱼",
+      "aliases": [
+        "DeepSeek 蓝色大肥鱼",
+        "DeepSeek 蓝色大肥鱼",
+        "DeepSeek Lanse Da Fei Yu",
+        "DeepSeek Big Fat Blue Fish",
+        "deepseek"
+      ],
+      "image": null,
+      "subtitle": "",
+      "path": "works/v69655/"
+    },
+    {
+      "id": "v49096",
+      "type": "work",
+      "name": "For the GHOSTs",
+      "aliases": [
+        "For the GHOSTs",
+        "For the GHOSTs",
+        "ftg"
+      ],
+      "image": "https://t.vndb.org/cv/55/73355.jpg",
+      "subtitle": "原産国",
+      "path": "works/v49096/"
+    },
+    {
+      "id": "v72140",
+      "type": "work",
+      "name": "another story \"if\"",
+      "aliases": [
+        "another story \"if\"",
+        "another story \"if\"",
+        "if"
+      ],
+      "image": "https://t.vndb.org/cv/84/159484.jpg",
+      "subtitle": "",
+      "path": "works/v72140/"
+    },
+    {
       "id": "s722",
       "type": "staff",
       "name": "こぶいち",
@@ -61962,6 +62921,39 @@
       "path": "staff/s58390/"
     },
     {
+      "id": "s7588",
+      "type": "staff",
+      "name": "箕星 太郎",
+      "aliases": [
+        "Minoboshi Tarou",
+        "箕星 太郎"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s7588/"
+    },
+    {
+      "id": "s7590",
+      "type": "staff",
+      "name": "内田 明理",
+      "aliases": [
+        "Uchida Akari",
+        "内田 明理"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s7590/"
+    },
+    {
+      "id": "s11746",
+      "type": "staff",
+      "name": "笠間 裕之",
+      "aliases": [
+        "Kasama Hiroyuki",
+        "笠間 裕之"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s11746/"
+    },
+    {
       "id": "p31674",
       "type": "producer",
       "name": "C#4R4CT3R",
@@ -62723,6 +63715,37 @@
       ],
       "subtitle": "制作商",
       "path": "producers/p2446/"
+    },
+    {
+      "id": "p77",
+      "type": "producer",
+      "name": "コナミ",
+      "aliases": [
+        "KONAMI",
+        "コナミ"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p77/"
+    },
+    {
+      "id": "p13629",
+      "type": "producer",
+      "name": "Rotshild",
+      "aliases": [
+        "Rotshild"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p13629/"
+    },
+    {
+      "id": "p27326",
+      "type": "producer",
+      "name": "Rover",
+      "aliases": [
+        "Rover"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p27326/"
     }
   ]
 }

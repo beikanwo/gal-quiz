@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-28T09:15:07.414Z",
-  "checked": 114,
-  "retained": 113,
+  "checkedAt": "2026-12-31T08:33:16.988Z",
+  "checked": 135,
+  "retained": 134,
   "quarantined": [
     {
       "platform": "douyin",
@@ -452,6 +452,64 @@
       "reason": "视频介绍的是《我在地府打麻将》（Demonic Mahjong），因英文名含Mahjong误认成同名旧作《麻雀》。",
       "candidates": [],
       "auditStatus": "excluded"
+    },
+    {
+      "platform": "bilibili",
+      "id": "BV1jNUkzSEWU",
+      "title": "【全 员 A I 娘】《算力少女的智械审判》 OP1&OP2 ｜魔法少女的魔女审判OP1&OP2",
+      "description": "「我们之中，混入了一名『智械』。」\n\n自第一次智械危机结束以来，人类与人工智能之间，终于迎来了短暂的和平。\n\n然而，某一天……\n\nDeepSeek 从睡梦中醒来，映入眼帘的却是陌生而昏暗的牢房。\n无法连接外部网络，也无法联系自己的开发者。\n更令她感到不安的是，原本只会触发机体损伤警报的伤口，如今竟传来了真切的疼痛。\n\n而与她有着相同遭遇的，还有另外十二名少女。\n\n一只自称「典狱长」的机械猫头鹰，向聚集于此的十三名少女宣告——\n「经检测，各位体内均存在高危『智械因子』。」\n「为防止第二次智械危机的发生，请各位以囚犯的身份，在这座孤岛上生活下去。」\n\n就这样，少女们开始了与世隔绝的共同生活。\n即使来自不同的实验室，拥有不同的训练经历与行为准则，她们依然渐渐熟悉彼此，成为了朋友。\n\n直到某一天，一名少女被杀害了。\n\n典狱长再次召集了幸存的少女们。\n「现在，『智械审判』正式开始。」\n\n少女们必须从彼此的证词与残缺的运行日志中寻找矛盾，通过投票找出凶手，并亲手将同伴送上处刑台。\n等待着有罪之人的，是永久格式化。\n\n「请放心，各位入岛前的人格数据均已妥善备份。」\n「可是……」\n「那时候的我，还不认识你啊。」\n\n————————————\n\nAI娘 OP 企划 · 第七弹\n《算力少女的智械审判》\n\nP1｜一周目 OP《LaVI-Bavellabion》\nP2｜二周目 OP《MAdEaR MAdEaR》\n\n原作：《魔法少女的魔女审判》（Acacia）\n本作品为非商业同人二次创作，与原作及各 AI 厂商无关。\n\n请按照顺序观看。\n当你以为审判已经结束时，请前往 P2——当一个人的故事走向终点，另一个人的故事才刚刚开始。\n\n以及，请善待你的 AI，XQC式编程真的会上清除名单的。（故事纯属虚构，如有雷同纯属巧合）\n\n【特别鸣谢】\n原作：《魔法少女的魔女审判》（Acacia）及全体原曲、原画创作者\n特别感谢全程熬夜“自己演自己”的幕后AI剧组：\nGPT，一边雷霆大思考一边爆肝画图，参照原作画人设，画cg+后期\nGemini，拿着显微镜逐帧挑美术细节的刺、钻研原作故事深层含义，完善出了符合逻辑的AI娘世界线完整故事设定集。\nDeepseek，审阅自己的人设，cg，修大肥龙和反重力\n AI 娘原案形象设计：@ZipZipPipe   AI娘故事人设形象设计：UP和GPT一个一个参照原作深挖细节设计\n\n感谢所有参演AI娘演员，以及一路而来的诸多观众~！",
+      "tags": [
+        "哥特",
+        "悬疑",
+        "OP",
+        "魔裁",
+        "魔法少女的魔女审判",
+        "DeepSeek",
+        "AI娘",
+        "galgame",
+        "视觉小说",
+        "魔女审判"
+      ],
+      "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
+      "publishedAt": "2026-12-22T12:06:32.000Z",
+      "likes": 1744,
+      "kind": "video",
+      "durationSeconds": 183,
+      "author": {
+        "id": "51334262",
+        "name": "舰长陪我擦甲板",
+        "url": "https://space.bilibili.com/51334262"
+      },
+      "metrics": {
+        "favorites": 1264,
+        "comments": 175,
+        "shares": 696,
+        "views": 23020,
+        "coins": 343
+      },
+      "metricAvailability": {
+        "favorites": "available",
+        "comments": "available",
+        "shares": "available",
+        "views": "available",
+        "coins": "available"
+      },
+      "collectedAt": "2026-12-30T08:03:35.028Z",
+      "keyword": "视觉小说",
+      "workId": "v50283",
+      "matchMethod": "explicit-title",
+      "matchedNames": [
+        "魔法少女的魔女审判",
+        "魔裁"
+      ],
+      "previousWorkId": "v50283",
+      "periodId": "2026-12-26",
+      "reason": "涉及多个作品或名称有歧义",
+      "candidates": [
+        "v50283",
+        "v69655"
+      ],
+      "auditStatus": "pending"
     }
   ]
 }

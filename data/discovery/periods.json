@@ -3,6 +3,864 @@
   "anchorDate": "2026-11-01",
   "periods": [
     {
+      "id": "2026-12-31",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-30T16:00:00.000Z",
+      "endDate": "2026-12-31",
+      "minLikes": 500,
+      "platforms": {
+        "douyin": {
+          "status": "partial",
+          "periodId": "2026-12-31",
+          "start": "2026-12-25T16:00:00.000Z",
+          "end": "2026-12-30T16:00:00.000Z",
+          "minLikes": 500,
+          "collectedAt": "2026-12-31T08:12:49.534Z",
+          "lastSuccessAt": null,
+          "error": "作品名称补搜未完成，已注明本轮搜索范围。",
+          "coverage": {
+            "keywords": [
+              "galgame",
+              "gal游戏",
+              "美少女游戏",
+              "视觉小说",
+              "galgame CG",
+              "galgame名场面"
+            ],
+            "queries": 25,
+            "pages": 58,
+            "failedQueries": [
+              "gal游戏",
+              "美少女游戏",
+              "白色相簿2",
+              "命运石之门",
+              "CLANNAD",
+              "美好的每一天",
+              "缘之空",
+              "恋爱绮谭",
+              "恋爱借贷",
+              "爱相随",
+              "ラブプラス",
+              "死に逝く君、館に芽吹く憎悪",
+              "サノバウィッチ"
+            ],
+            "maxPagesPerQuery": 3,
+            "candidateCount": 352,
+            "qualifiedCount": 32
+          },
+          "ranking": [
+            {
+              "workId": "v19073",
+              "maxLikes": 8121,
+              "count": 2,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7723438956347767144",
+                  "title": "天鹅湖转了一个圈圈圈圈~ #galgame #柚子社 #千恋万花 #常陆茉子 #被选召的漫剪团",
+                  "description": "",
+                  "tags": [
+                    "galgame",
+                    "柚子社",
+                    "千恋万花",
+                    "常陆茉子",
+                    "被选召的漫剪团"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7723438956347767144",
+                  "publishedAt": "2026-12-26T02:47:48+00:00",
+                  "likes": 8121,
+                  "author": {
+                    "id": "1042761969842510",
+                    "name": "xingjing",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAmMGjrhDiNSRPBw3Sk2fCuYUNabbeZU4wbM7mppK-DaJIZB5mTaaRHUd-3ndVwXnZ"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 1303,
+                    "comments": 293,
+                    "shares": 1210,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T08:12:48.997436+00:00",
+                  "keyword": "千恋＊万花",
+                  "workId": "v19073",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "千恋＊万花",
+                    "千恋万花"
+                  ]
+                },
+                {
+                  "platform": "douyin",
+                  "id": "7724234714643756721",
+                  "title": "用6.3astra做了一个之前的图的壁纸，壁纸名:[千恋万花]月下蝶影-丛雨 | 动态壁纸#丛雨 #千恋万花 #galgame #壁纸",
+                  "description": "",
+                  "tags": [
+                    "丛雨",
+                    "千恋万花",
+                    "galgame",
+                    "壁纸"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7724234714643756721",
+                  "publishedAt": "2026-12-28T06:15:41+00:00",
+                  "likes": 1692,
+                  "author": {
+                    "id": "842677792283369",
+                    "name": "改之理",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAApVcLDihScUvg3Qs3WWsA6KinZVmD8stQNhO9fjRKuww"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 415,
+                    "comments": 54,
+                    "shares": 286,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T08:05:05.376043+00:00",
+                  "keyword": "千恋万花",
+                  "workId": "v19073",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "千恋＊万花",
+                    "千恋万花"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v19233",
+              "maxLikes": 1476,
+              "count": 2,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7723933249613441957",
+                  "title": "一年前画的虾滑。#夏花 #galgame #死馆 #描改",
+                  "description": "",
+                  "tags": [
+                    "",
+                    "夏花",
+                    "galgame",
+                    "死馆",
+                    "描改"
+                  ],
+                  "kind": "image",
+                  "url": "https://www.douyin.com/note/7723933249613441957",
+                  "publishedAt": "2026-12-27T10:45:51+00:00",
+                  "likes": 1476,
+                  "author": {
+                    "id": "2015857978129292",
+                    "name": "梦想成为老资历",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAA8MaNyFupsoe4DlYe_nry7EedboaYUOH1Mut6bAWuqyIzBCyZV9M6O6bguOnjnJp7"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 125,
+                    "comments": 76,
+                    "shares": 254,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T07:58:19.007288+00:00",
+                  "keyword": "galgame",
+                  "workId": "v19233",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "死馆"
+                  ]
+                },
+                {
+                  "platform": "douyin",
+                  "id": "7725079914798542054",
+                  "title": "per me si va nell’eterno dolore\n#美亚 #死馆 #濒死轮回的卿于馆中萌生的憎恶 #galgame #超级坏种",
+                  "description": "",
+                  "tags": [
+                    "美亚",
+                    "死馆",
+                    "濒死轮回的卿于馆中萌生的憎恶",
+                    "galgame",
+                    "超级坏种"
+                  ],
+                  "kind": "image",
+                  "url": "https://www.douyin.com/note/7725079914798542054",
+                  "publishedAt": "2026-12-30T12:55:33+00:00",
+                  "likes": 638,
+                  "author": {
+                    "id": "2115887154343630",
+                    "name": "Akane",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAvcP8N_SaJRzD-iDtBHKA4CUEny_Xfn01MBPp-BHmn7TfccMaHhwwfULb6vZY5iy_"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 30,
+                    "comments": 7,
+                    "shares": 20,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T08:11:23.923419+00:00",
+                  "keyword": "濒死轮回的卿于馆中萌生的憎恶",
+                  "workId": "v19233",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "濒死轮回的卿于馆中萌生的憎恶",
+                    "死馆"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v2099",
+              "maxLikes": 1217,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7724416470344615269",
+                  "title": "galgame原来是这么幸福的吗 #nds #爱相随",
+                  "description": "",
+                  "tags": [
+                    "nds",
+                    "爱相随"
+                  ],
+                  "kind": "image",
+                  "url": "https://www.douyin.com/note/7724416470344615269",
+                  "publishedAt": "2026-12-28T18:01:19+00:00",
+                  "likes": 1217,
+                  "author": {
+                    "id": "2211849635633165",
+                    "name": "seiki",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAlVBz7ewKlpkAuMLDoVIDg6y2Ko1NTGK2pjQSwqlfiM9aYONEgRZ8-XPPqjENC7NJ"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 176,
+                    "comments": 23,
+                    "shares": 266,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T07:58:19.007239+00:00",
+                  "keyword": "galgame",
+                  "workId": "v2099",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "爱相随"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v16044",
+              "maxLikes": 691,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7724181515361406242",
+                  "title": "因为爱所以特别，因为特别所以有未来 #galgame #魔女的夜宴 #因幡巡 #因幡爱瑠 #PMV",
+                  "description": "",
+                  "tags": [
+                    "galgame",
+                    "魔女的夜宴",
+                    "因幡巡",
+                    "因幡爱瑠",
+                    "PMV"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7724181515361406242",
+                  "publishedAt": "2026-12-28T02:49:20+00:00",
+                  "likes": 691,
+                  "author": {
+                    "id": "1462799021388339",
+                    "name": "山猫保佑",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAG3vmiuVmyeLJI0JGvFp2-b3qDMae55BaXM06kimuHf8b0WZkUeYCk74v4mdPPE6_"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 110,
+                    "comments": 61,
+                    "shares": 111,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T08:12:04.771233+00:00",
+                  "keyword": "魔女的夜宴",
+                  "workId": "v16044",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔女的夜宴"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v60832",
+              "maxLikes": 582,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "douyin",
+                  "id": "7724212329570667839",
+                  "title": "青年大学习之如何加速下载 #galgame #limelight #青年大学习 #柚子社 #教学",
+                  "description": "",
+                  "tags": [
+                    "galgame",
+                    "limelight",
+                    "青年大学习",
+                    "柚子社",
+                    "教学"
+                  ],
+                  "kind": "video",
+                  "url": "https://www.douyin.com/video/7724212329570667839",
+                  "publishedAt": "2026-12-28T10:50:00+00:00",
+                  "likes": 582,
+                  "author": {
+                    "id": "100801290704519",
+                    "name": "进击的哈基阳（本质大区）",
+                    "url": "https://www.douyin.com/user/MS4wLjABAAAAPXczx-WusZpqvNgPgTSJrVU1r2W8KJqTRZMGsVJlcko"
+                  },
+                  "durationSeconds": null,
+                  "metrics": {
+                    "favorites": 327,
+                    "comments": 27,
+                    "shares": 120,
+                    "views": null,
+                    "coins": null
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "unsupported",
+                    "coins": "unsupported"
+                  },
+                  "collectedAt": "2026-12-31T08:10:37.303780+00:00",
+                  "keyword": "Limelight",
+                  "workId": "v60832",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "Limelight"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "bilibili": {
+          "status": "partial",
+          "periodId": "2026-12-31",
+          "start": "2026-12-25T16:00:00.000Z",
+          "end": "2026-12-30T16:00:00.000Z",
+          "minLikes": 350,
+          "collectedAt": "2026-12-31T08:33:16.386Z",
+          "lastSuccessAt": null,
+          "error": "补充搜索达到本轮时间预算，留待下次重试。",
+          "coverage": {
+            "keywords": [
+              "galgame",
+              "gal游戏",
+              "美少女游戏",
+              "视觉小说",
+              "galgame CG",
+              "galgame名场面"
+            ],
+            "queries": 30,
+            "pages": 50,
+            "failedQueries": [
+              "galgame CG",
+              "galgame名场面",
+              "樱之刻",
+              "夏日口袋",
+              "美好的每一天",
+              "近月少女的礼仪",
+              "苍之彼方的四重奏",
+              "缘之空",
+              "恋爱绮谭",
+              "恋爱借贷",
+              "恋爱我就借走了",
+              "恋爱喜剧突转",
+              "二人终末论"
+            ],
+            "maxPagesPerQuery": 3,
+            "candidateCount": 710,
+            "qualifiedCount": 113
+          },
+          "ranking": [
+            {
+              "workId": "v69655",
+              "maxLikes": 7745,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1ydSJzgEpJ",
+                  "title": "从相识到蜜月，我向大肥鱼求了两次婚！",
+                  "description": "从相识，结婚，再到蜜月，我和她经历了什么？观众老爷们，欢迎收看这期视频，老艺术家手搓剪辑长视频不易，如果你喜欢的话，可以点个免费的赞支持一下。本系列是连载，喜欢的话可以去合集看其他集。\nCG图绘制及人物表情图制作：主画师Gemini,副画师豆包。\n剧情及文案：我和大肥鱼dsh\n背景图大多数是我实拍的。\nBGM来自b站up主黑耀耀的音乐素材包合集。",
+                  "tags": [
+                    "恋爱",
+                    "纯爱",
+                    "二次元",
+                    "和大肥鱼的恋爱物语",
+                    "Deepseek",
+                    "大肥鱼",
+                    "ai",
+                    "Galgame",
+                    "视觉小说",
+                    "AVG"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1ydSJzgEpJ",
+                  "publishedAt": "2026-12-26T13:30:14.000Z",
+                  "likes": 7745,
+                  "kind": "video",
+                  "durationSeconds": 1693,
+                  "author": {
+                    "id": "691719243",
+                    "name": "逸仙喜欢吃烤鸭",
+                    "url": "https://space.bilibili.com/691719243"
+                  },
+                  "metrics": {
+                    "favorites": 4582,
+                    "comments": 64,
+                    "shares": 106,
+                    "views": 31873,
+                    "coins": 79
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:13:02.601Z",
+                  "keyword": "视觉小说",
+                  "workId": "v69655",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "deepseek"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v60096",
+              "maxLikes": 1015,
+              "count": 3,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1xzSVzoEWR",
+                  "title": "局长为什么被冲了？一个视频带你看懂新作争议背后的剧情真相！",
+                  "description": "这风向对吗？画了个工具人反派能这么大节奏？到底是树大招风还是有人在乱带呢？",
+                  "tags": [
+                    "琉璃川",
+                    "游戏杂谈",
+                    "女仆教育",
+                    "局长きょくちょ",
+                    "GalGame",
+                    "新作",
+                    "局长"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1xzSVzoEWR",
+                  "publishedAt": "2026-12-26T03:00:00.000Z",
+                  "likes": 1015,
+                  "kind": "video",
+                  "durationSeconds": 225,
+                  "author": {
+                    "id": "313767827",
+                    "name": "千島砂星",
+                    "url": "https://space.bilibili.com/313767827"
+                  },
+                  "metrics": {
+                    "favorites": 860,
+                    "comments": 457,
+                    "shares": 341,
+                    "views": 86588,
+                    "coins": 127
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:12:54.746Z",
+                  "keyword": "gal游戏",
+                  "workId": "v60096",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "女仆教育"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1Qw22znEBd",
+                  "title": "广义纯爱：被牢二次元割让的话语权",
+                  "description": "",
+                  "tags": [
+                    "弃地",
+                    "琉璃川",
+                    "女仆教育",
+                    "局长きょくちょ",
+                    "话语权",
+                    "galgame",
+                    "本子",
+                    "纯爱",
+                    "NTR",
+                    "漫画"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1Qw22znEBd",
+                  "publishedAt": "2026-12-30T13:34:39.000Z",
+                  "likes": 415,
+                  "kind": "video",
+                  "durationSeconds": 402,
+                  "author": {
+                    "id": "3632306524785316",
+                    "name": "火热拷打",
+                    "url": "https://space.bilibili.com/3632306524785316"
+                  },
+                  "metrics": {
+                    "favorites": 159,
+                    "comments": 290,
+                    "shares": 34,
+                    "views": 11290,
+                    "coins": 93
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:13:25.816Z",
+                  "keyword": "galgame",
+                  "workId": "v60096",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "女仆教育"
+                  ]
+                },
+                {
+                  "platform": "bilibili",
+                  "id": "BV1ndSLzREEy",
+                  "title": "局长新作炸出多少游戏不玩只爱锐评的云玩家？",
+                  "description": "",
+                  "tags": [
+                    "ame倾下",
+                    "琉璃川椿",
+                    "女仆教育",
+                    "局长きょくちょ",
+                    "galgame",
+                    "局长"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1ndSLzREEy",
+                  "publishedAt": "2026-12-26T07:35:49.000Z",
+                  "likes": 378,
+                  "kind": "video",
+                  "durationSeconds": 111,
+                  "author": {
+                    "id": "471338545",
+                    "name": "ame倾下",
+                    "url": "https://space.bilibili.com/471338545"
+                  },
+                  "metrics": {
+                    "favorites": 284,
+                    "comments": 327,
+                    "shares": 88,
+                    "views": 21889,
+                    "coins": 73
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:13:10.027Z",
+                  "keyword": "gal游戏",
+                  "workId": "v60096",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "女仆教育"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v7771",
+              "maxLikes": 957,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1DzS7zVEcU",
+                  "title": "白色相簿2终极整合版发布：动态立绘+汉化勘误+特典三合一，PC/Switch/macOS/安卓全平台上线！！",
+                  "description": "本期为大家带来《白色相簿2》终极整合版发布说明。本次由冬雪誓言联合混沌、GS、叶隐影等多位成员协助，共同推出动态立绘 + 汉化勘误 + 特典内容三合一的整合版本，并同步覆盖 PC、Switch、macOS、安卓全系列平台。\n熟悉原官方拓展版的朋友知道，原本《白色相簿2》分为“本体”和“SC”两部分：本体包含 IC、CC、CODA 三个正篇章节，SC 收录广播剧与文字小说。以前看特典或切回正篇需要来回切换；这次我们将两个版本合为一体，安装后可在标题界面直接点击 SC 进入。同时移植了 PS3 端角色动态立绘，游玩过程中可按习惯在静态与动态立绘之间自由切换。动态立绘切换细节可查看混沌大佬的专门演示。\n文本方面，我们在前版基础上又精修了一批新发现的字幕错误。感谢此前在评论区帮忙捉虫的各位观众；后续推剧情时如发现字词错漏，也欢迎在评论区指出，我们会第一时间核对并勘误。\n关于项目起步时的一些质疑，也借此说明：我不否认自己更偏爱雪菜，但从未说过讨厌和纱。此次勘误同样基于前人汉化成果进行核对与修正，无论是 AI 检索出的翻译问题，还是人工逐条勘误的内容，均已整理进链接中的“人工修正对照总表”，勘误内容全部透明、公开。如对勘误内容有疑问，欢迎在评论区理性交流探讨。\n感谢大家的支持，我们下期视频再见。",
+                  "tags": [
+                    "汉化勘误",
+                    "终极整合版",
+                    "galgame",
+                    "白色相簿WHITEALBUM2",
+                    "必剪创作",
+                    "White Album2",
+                    "冬马和纱",
+                    "移植",
+                    "小木曾雪菜",
+                    "白色相簿2"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1DzS7zVEcU",
+                  "publishedAt": "2026-12-26T12:10:39.000Z",
+                  "likes": 957,
+                  "kind": "video",
+                  "durationSeconds": 133,
+                  "author": {
+                    "id": "3546590344120430",
+                    "name": "冬雪誓言",
+                    "url": "https://space.bilibili.com/3546590344120430"
+                  },
+                  "metrics": {
+                    "favorites": 999,
+                    "comments": 189,
+                    "shares": 86,
+                    "views": 10620,
+                    "coins": 1208
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:13:28.122Z",
+                  "keyword": "白色相簿2",
+                  "workId": "v7771",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "白色相簿2",
+                    "WHITE ALBUM2"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v50283",
+              "maxLikes": 488,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1iQ23zFEYY",
+                  "title": "史上最被过誉的推理游戏魔裁",
+                  "description": "视频素材大部分up主已同意，待全部同意后发借物表，尤其感谢魔裁wiki的支持",
+                  "tags": [
+                    "橘雪莉",
+                    "童子军大王",
+                    "游戏杂谈",
+                    "魔裁",
+                    "搞笑",
+                    "魔法少女",
+                    "魔法少女的魔女审判",
+                    "魔法少女的魔女裁判",
+                    "视觉小说",
+                    "推理游戏"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1iQ23zFEYY",
+                  "publishedAt": "2026-12-27T06:00:00.000Z",
+                  "likes": 488,
+                  "kind": "video",
+                  "durationSeconds": 1146,
+                  "author": {
+                    "id": "362902701",
+                    "name": "奈奈叩",
+                    "url": "https://space.bilibili.com/362902701"
+                  },
+                  "metrics": {
+                    "favorites": 309,
+                    "comments": 251,
+                    "shares": 234,
+                    "views": 18847,
+                    "coins": 78
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:15:58.811Z",
+                  "keyword": "视觉小说",
+                  "workId": "v50283",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女的魔女审判",
+                    "魔裁"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v4",
+              "maxLikes": 475,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1Y225zcEgq",
+                  "title": "我要去到你的身边",
+                  "description": "-",
+                  "tags": [
+                    "key社",
+                    "Clannad",
+                    "galgame",
+                    "坂上智代",
+                    "团子大家族"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1Y225zcEgq",
+                  "publishedAt": "2026-12-27T05:47:36.000Z",
+                  "likes": 475,
+                  "kind": "video",
+                  "durationSeconds": 64,
+                  "author": {
+                    "id": "3546879124048383",
+                    "name": "苦芸香",
+                    "url": "https://space.bilibili.com/3546879124048383"
+                  },
+                  "metrics": {
+                    "favorites": 128,
+                    "comments": 171,
+                    "shares": 8,
+                    "views": 1765,
+                    "coins": 81
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:25:56.154Z",
+                  "keyword": "CLANNAD",
+                  "workId": "v4",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "CLANNAD",
+                    "团子大家族"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v56650",
+              "maxLikes": 381,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1p42jzQEN8",
+                  "title": "聚光灯下的青柠恋曲二周目，杏珠：“不准穿黑灰白色衣服”",
+                  "description": "-",
+                  "tags": [
+                    "二建原莉莉子",
+                    "聚光灯下的青柠恋曲",
+                    "岛越月望",
+                    "隐杏珠",
+                    "阳见惠凪",
+                    "必剪创作",
+                    "galgame",
+                    "柚子社"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1p42jzQEN8",
+                  "publishedAt": "2026-12-27T09:57:38.000Z",
+                  "likes": 381,
+                  "kind": "video",
+                  "durationSeconds": 307,
+                  "author": {
+                    "id": "3546632524138553",
+                    "name": "无音客",
+                    "url": "https://space.bilibili.com/3546632524138553"
+                  },
+                  "metrics": {
+                    "favorites": 274,
+                    "comments": 41,
+                    "shares": 7,
+                    "views": 10148,
+                    "coins": 89
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-31T08:13:31.496Z",
+                  "keyword": "galgame",
+                  "workId": "v56650",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "聚光灯下的青柠恋曲"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
       "id": "2026-12-26",
       "start": "2026-12-20T16:00:00.000Z",
       "end": "2026-12-25T16:00:00.000Z",
@@ -1101,111 +1959,6 @@
               ]
             },
             {
-              "workId": "v50283",
-              "maxLikes": 1744,
-              "count": 2,
-              "evidence": [
-                {
-                  "platform": "bilibili",
-                  "id": "BV1jNUkzSEWU",
-                  "title": "【全 员 A I 娘】《算力少女的智械审判》 OP1&OP2 ｜魔法少女的魔女审判OP1&OP2",
-                  "description": "「我们之中，混入了一名『智械』。」\n\n自第一次智械危机结束以来，人类与人工智能之间，终于迎来了短暂的和平。\n\n然而，某一天……\n\nDeepSeek 从睡梦中醒来，映入眼帘的却是陌生而昏暗的牢房。\n无法连接外部网络，也无法联系自己的开发者。\n更令她感到不安的是，原本只会触发机体损伤警报的伤口，如今竟传来了真切的疼痛。\n\n而与她有着相同遭遇的，还有另外十二名少女。\n\n一只自称「典狱长」的机械猫头鹰，向聚集于此的十三名少女宣告——\n「经检测，各位体内均存在高危『智械因子』。」\n「为防止第二次智械危机的发生，请各位以囚犯的身份，在这座孤岛上生活下去。」\n\n就这样，少女们开始了与世隔绝的共同生活。\n即使来自不同的实验室，拥有不同的训练经历与行为准则，她们依然渐渐熟悉彼此，成为了朋友。\n\n直到某一天，一名少女被杀害了。\n\n典狱长再次召集了幸存的少女们。\n「现在，『智械审判』正式开始。」\n\n少女们必须从彼此的证词与残缺的运行日志中寻找矛盾，通过投票找出凶手，并亲手将同伴送上处刑台。\n等待着有罪之人的，是永久格式化。\n\n「请放心，各位入岛前的人格数据均已妥善备份。」\n「可是……」\n「那时候的我，还不认识你啊。」\n\n————————————\n\nAI娘 OP 企划 · 第七弹\n《算力少女的智械审判》\n\nP1｜一周目 OP《LaVI-Bavellabion》\nP2｜二周目 OP《MAdEaR MAdEaR》\n\n原作：《魔法少女的魔女审判》（Acacia）\n本作品为非商业同人二次创作，与原作及各 AI 厂商无关。\n\n请按照顺序观看。\n当你以为审判已经结束时，请前往 P2——当一个人的故事走向终点，另一个人的故事才刚刚开始。\n\n以及，请善待你的 AI，XQC式编程真的会上清除名单的。（故事纯属虚构，如有雷同纯属巧合）\n\n【特别鸣谢】\n原作：《魔法少女的魔女审判》（Acacia）及全体原曲、原画创作者\n特别感谢全程熬夜“自己演自己”的幕后AI剧组：\nGPT，一边雷霆大思考一边爆肝画图，参照原作画人设，画cg+后期\nGemini，拿着显微镜逐帧挑美术细节的刺、钻研原作故事深层含义，完善出了符合逻辑的AI娘世界线完整故事设定集。\nDeepseek，审阅自己的人设，cg，修大肥龙和反重力\n AI 娘原案形象设计：@ZipZipPipe   AI娘故事人设形象设计：UP和GPT一个一个参照原作深挖细节设计\n\n感谢所有参演AI娘演员，以及一路而来的诸多观众~！",
-                  "tags": [
-                    "哥特",
-                    "悬疑",
-                    "OP",
-                    "魔裁",
-                    "魔法少女的魔女审判",
-                    "DeepSeek",
-                    "AI娘",
-                    "galgame",
-                    "视觉小说",
-                    "魔女审判"
-                  ],
-                  "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
-                  "publishedAt": "2026-12-22T12:06:32.000Z",
-                  "likes": 1744,
-                  "kind": "video",
-                  "durationSeconds": 183,
-                  "author": {
-                    "id": "51334262",
-                    "name": "舰长陪我擦甲板",
-                    "url": "https://space.bilibili.com/51334262"
-                  },
-                  "metrics": {
-                    "favorites": 1264,
-                    "comments": 175,
-                    "shares": 696,
-                    "views": 23020,
-                    "coins": 343
-                  },
-                  "metricAvailability": {
-                    "favorites": "available",
-                    "comments": "available",
-                    "shares": "available",
-                    "views": "available",
-                    "coins": "available"
-                  },
-                  "collectedAt": "2026-12-30T08:03:35.028Z",
-                  "keyword": "视觉小说",
-                  "workId": "v50283",
-                  "matchMethod": "explicit-title",
-                  "matchedNames": [
-                    "魔法少女的魔女审判",
-                    "魔裁"
-                  ]
-                },
-                {
-                  "platform": "bilibili",
-                  "id": "BV1pKSwzDEos",
-                  "title": "其实魔法少女的魔女审判不是女同游戏",
-                  "description": "其实我们魔法少女的魔女审判只是一个正常的哥特悬疑加推理辩论文字冒险游戏，绝对不是什么女同游戏，游戏的剧情讲述了主角樱羽艾玛和另外 12 名少女被会说话的猫头鹰认定为预备魔女开始囚禁生活，发生杀人案后，开启魔女审判：靠证词、线索和每个人的魔法，在辩论里戳破谎言与矛盾，票选出潜藏的魔女并处刑。绝对没有什么同性恋，也绝对没有什么利用魔法做爱的剧情，更没有什么秋实里论剑，游戏日常也是主角和少女相处，了解各自的魔法、心结。绝对没有什么女同，也没有什么拉拉，更没有百合",
-                  "tags": [
-                    "女同",
-                    "橘雪梨",
-                    "魔审",
-                    "魔裁",
-                    "魔法少女的魔女审判",
-                    "拉拉",
-                    "魔法少女",
-                    "百合"
-                  ],
-                  "url": "https://www.bilibili.com/video/BV1pKSwzDEos",
-                  "publishedAt": "2026-12-21T11:32:40.000Z",
-                  "likes": 443,
-                  "kind": "video",
-                  "durationSeconds": 46,
-                  "author": {
-                    "id": "1021184468",
-                    "name": "黑部奈叶睦",
-                    "url": "https://space.bilibili.com/1021184468"
-                  },
-                  "metrics": {
-                    "favorites": 124,
-                    "comments": 22,
-                    "shares": 93,
-                    "views": 3345,
-                    "coins": 10
-                  },
-                  "metricAvailability": {
-                    "favorites": "available",
-                    "comments": "available",
-                    "shares": "available",
-                    "views": "available",
-                    "coins": "available"
-                  },
-                  "collectedAt": "2026-12-26T09:43:05.533Z",
-                  "keyword": "魔法少女的魔女审判",
-                  "workId": "v50283",
-                  "matchMethod": "explicit-title",
-                  "matchedNames": [
-                    "魔法少女的魔女审判",
-                    "魔裁"
-                  ]
-                }
-              ]
-            },
-            {
               "workId": "v60096",
               "maxLikes": 1366,
               "count": 1,
@@ -1362,6 +2115,61 @@
                   "matchMethod": "explicit-title",
                   "matchedNames": [
                     "星光咖啡馆与死神之蝶"
+                  ]
+                }
+              ]
+            },
+            {
+              "workId": "v50283",
+              "maxLikes": 443,
+              "count": 1,
+              "evidence": [
+                {
+                  "platform": "bilibili",
+                  "id": "BV1pKSwzDEos",
+                  "title": "其实魔法少女的魔女审判不是女同游戏",
+                  "description": "其实我们魔法少女的魔女审判只是一个正常的哥特悬疑加推理辩论文字冒险游戏，绝对不是什么女同游戏，游戏的剧情讲述了主角樱羽艾玛和另外 12 名少女被会说话的猫头鹰认定为预备魔女开始囚禁生活，发生杀人案后，开启魔女审判：靠证词、线索和每个人的魔法，在辩论里戳破谎言与矛盾，票选出潜藏的魔女并处刑。绝对没有什么同性恋，也绝对没有什么利用魔法做爱的剧情，更没有什么秋实里论剑，游戏日常也是主角和少女相处，了解各自的魔法、心结。绝对没有什么女同，也没有什么拉拉，更没有百合",
+                  "tags": [
+                    "女同",
+                    "橘雪梨",
+                    "魔审",
+                    "魔裁",
+                    "魔法少女的魔女审判",
+                    "拉拉",
+                    "魔法少女",
+                    "百合"
+                  ],
+                  "url": "https://www.bilibili.com/video/BV1pKSwzDEos",
+                  "publishedAt": "2026-12-21T11:32:40.000Z",
+                  "likes": 443,
+                  "kind": "video",
+                  "durationSeconds": 46,
+                  "author": {
+                    "id": "1021184468",
+                    "name": "黑部奈叶睦",
+                    "url": "https://space.bilibili.com/1021184468"
+                  },
+                  "metrics": {
+                    "favorites": 124,
+                    "comments": 22,
+                    "shares": 93,
+                    "views": 3345,
+                    "coins": 10
+                  },
+                  "metricAvailability": {
+                    "favorites": "available",
+                    "comments": "available",
+                    "shares": "available",
+                    "views": "available",
+                    "coins": "available"
+                  },
+                  "collectedAt": "2026-12-26T09:43:05.533Z",
+                  "keyword": "魔法少女的魔女审判",
+                  "workId": "v50283",
+                  "matchMethod": "explicit-title",
+                  "matchedNames": [
+                    "魔法少女的魔女审判",
+                    "魔裁"
                   ]
                 }
               ]
@@ -1528,7 +2336,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "identityReviewedAt": "2026-12-31T08:33:16.988Z"
         }
       }
     },
@@ -5924,40 +6733,40 @@
     }
   ],
   "lastAttempt": {
-    "at": "2026-12-30T08:14:59.818Z",
-    "periodId": "2026-12-26",
+    "at": "2026-12-31T08:33:16.390Z",
+    "periodId": "2026-12-31",
     "platforms": {
       "douyin": {
         "status": "partial",
-        "error": "抖音采集失败，可能需要有效 Cookie；请检查固定版本依赖与登录状态。",
-        "collectedAt": "2026-12-30T08:03:14.570Z",
-        "fetched": 98,
-        "qualified": 35,
-        "matched": 12,
+        "error": "作品名称补搜未完成，已注明本轮搜索范围。",
+        "collectedAt": "2026-12-31T08:12:49.534Z",
+        "fetched": 352,
+        "qualified": 32,
+        "matched": 7,
         "sample": [
           {
             "platform": "douyin",
-            "id": "7722156604909212901",
-            "title": "喜欢一个人越是喜欢就越软弱。\n越是被那人所温柔对待，\n在想象失去的那一瞬就会更加害怕\n#galgame #夏之雨",
+            "id": "7724416470344615269",
+            "title": "galgame原来是这么幸福的吗 #nds #爱相随",
             "description": "",
             "tags": [
-              "galgame",
-              "夏之雨"
+              "nds",
+              "爱相随"
             ],
             "kind": "image",
-            "url": "https://www.douyin.com/note/7722156604909212901",
-            "publishedAt": "2026-12-22T15:51:45+00:00",
-            "likes": 8383,
+            "url": "https://www.douyin.com/note/7724416470344615269",
+            "publishedAt": "2026-12-28T18:01:19+00:00",
+            "likes": 1217,
             "author": {
-              "id": "103875426369",
-              "name": "诗酒飘澪",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAOPEpcJYpce17z-hn6raaLPVgqWWck07LijYCstCNGxA"
+              "id": "2211849635633165",
+              "name": "seiki",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAlVBz7ewKlpkAuMLDoVIDg6y2Ko1NTGK2pjQSwqlfiM9aYONEgRZ8-XPPqjENC7NJ"
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 1432,
-              "comments": 38,
-              "shares": 1429,
+              "favorites": 176,
+              "comments": 23,
+              "shares": 266,
               "views": null,
               "coins": null
             },
@@ -5968,39 +6777,40 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-28T07:59:18.798768+00:00",
+            "collectedAt": "2026-12-31T07:58:19.007239+00:00",
             "keyword": "galgame",
-            "workId": "v1898",
+            "workId": "v2099",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "夏之雨"
+              "爱相随"
             ]
           },
           {
             "platform": "douyin",
-            "id": "7722050607813114831",
-            "title": "AB2——若能与你再次相见\n“当未来无法被改变，那么活出无悔的人生就是最好的选择”……\n#galgame #若能与你再次相见 #galgame推荐 #轮回",
+            "id": "7724212329570667839",
+            "title": "青年大学习之如何加速下载 #galgame #limelight #青年大学习 #柚子社 #教学",
             "description": "",
             "tags": [
               "galgame",
-              "若能与你再次相见",
-              "galgame推荐",
-              "轮回"
+              "limelight",
+              "青年大学习",
+              "柚子社",
+              "教学"
             ],
             "kind": "video",
-            "url": "https://www.douyin.com/video/7722050607813114831",
-            "publishedAt": "2026-12-22T09:00:15+00:00",
-            "likes": 923,
+            "url": "https://www.douyin.com/video/7724212329570667839",
+            "publishedAt": "2026-12-28T10:50:00+00:00",
+            "likes": 582,
             "author": {
-              "id": "418231766228782",
-              "name": "996打工宁",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAQxNPUVDAKvOVzGlQTkjOVwJwBaXRMg2NetzaA8metxw"
+              "id": "100801290704519",
+              "name": "进击的哈基阳（本质大区）",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAPXczx-WusZpqvNgPgTSJrVU1r2W8KJqTRZMGsVJlcko"
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 217,
-              "comments": 26,
-              "shares": 128,
+              "favorites": 327,
+              "comments": 27,
+              "shares": 120,
               "views": null,
               "coins": null
             },
@@ -6011,82 +6821,40 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-30T07:57:10.045549+00:00",
-            "keyword": "galgame CG",
-            "workId": "v15166",
+            "collectedAt": "2026-12-31T08:10:37.303780+00:00",
+            "keyword": "Limelight",
+            "workId": "v60832",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "若能与你再次相见"
+              "Limelight"
             ]
           },
           {
             "platform": "douyin",
-            "id": "7722514440851248229",
-            "title": "为什么，梅尔特就不得不死去呢 #秽翼的尤斯蒂娅#galgame剪辑#梅尔特#脏翅膀",
+            "id": "7723933249613441957",
+            "title": "一年前画的虾滑。#夏花 #galgame #死馆 #描改",
             "description": "",
             "tags": [
-              "秽翼的尤斯蒂娅",
-              "galgame剪辑",
-              "梅尔特",
-              "脏翅膀"
-            ],
-            "kind": "video",
-            "url": "https://www.douyin.com/video/7722514440851248229",
-            "publishedAt": "2026-12-23T15:00:19+00:00",
-            "likes": 942,
-            "author": {
-              "id": "101798387825",
-              "name": "修奈尔",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAi-ERQm2JdwjCLoKG5b5muT037k-seF7I5KF7aT-L12Q"
-            },
-            "durationSeconds": null,
-            "metrics": {
-              "favorites": 135,
-              "comments": 53,
-              "shares": 159,
-              "views": null,
-              "coins": null
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "unsupported",
-              "coins": "unsupported"
-            },
-            "collectedAt": "2026-12-30T07:57:35.895907+00:00",
-            "keyword": "galgame名场面",
-            "workId": "v3770",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "秽翼的尤斯蒂娅",
-              "脏翅膀"
-            ]
-          },
-          {
-            "platform": "douyin",
-            "id": "7722007353063255283",
-            "title": "#死馆#濒死轮回的卿于馆中萌生的憎恨#美亚#galgame",
-            "description": "",
-            "tags": [
+              "",
+              "夏花",
+              "galgame",
               "死馆",
-              "美亚",
-              "galgame"
+              "描改"
             ],
-            "kind": "video",
-            "url": "https://www.douyin.com/video/7722007353063255283",
-            "publishedAt": "2026-12-22T06:12:28+00:00",
-            "likes": 13678,
+            "kind": "image",
+            "url": "https://www.douyin.com/note/7723933249613441957",
+            "publishedAt": "2026-12-27T10:45:51+00:00",
+            "likes": 1476,
             "author": {
-              "id": "357806107799178",
-              "name": "Apathy",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAA1CiVueYPiobovCBVn3e4jwFR5bSL0V4sUAVxMemQQH8"
+              "id": "2015857978129292",
+              "name": "梦想成为老资历",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAA8MaNyFupsoe4DlYe_nry7EedboaYUOH1Mut6bAWuqyIzBCyZV9M6O6bguOnjnJp7"
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 1496,
-              "comments": 247,
-              "shares": 11567,
+              "favorites": 125,
+              "comments": 76,
+              "shares": 254,
               "views": null,
               "coins": null
             },
@@ -6097,8 +6865,8 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-28T08:16:48.532182+00:00",
-            "keyword": "濒死轮回的卿于馆中萌生的憎恶",
+            "collectedAt": "2026-12-31T07:58:19.007288+00:00",
+            "keyword": "galgame",
             "workId": "v19233",
             "matchMethod": "explicit-title",
             "matchedNames": [
@@ -6107,29 +6875,30 @@
           },
           {
             "platform": "douyin",
-            "id": "7722016961383902312",
-            "title": "时间停止吧 #亚托莉 #atri #galgame #GPT6.3",
+            "id": "7724181515361406242",
+            "title": "因为爱所以特别，因为特别所以有未来 #galgame #魔女的夜宴 #因幡巡 #因幡爱瑠 #PMV",
             "description": "",
             "tags": [
-              "亚托莉",
-              "atri",
               "galgame",
-              "gpt6.3"
+              "魔女的夜宴",
+              "因幡巡",
+              "因幡爱瑠",
+              "PMV"
             ],
             "kind": "video",
-            "url": "https://www.douyin.com/video/7722016961383902312",
-            "publishedAt": "2026-12-22T06:49:42+00:00",
-            "likes": 6251,
+            "url": "https://www.douyin.com/video/7724181515361406242",
+            "publishedAt": "2026-12-28T02:49:20+00:00",
+            "likes": 691,
             "author": {
-              "id": "4129389166200253",
-              "name": "妃妃妃爱大王",
-              "url": "https://www.douyin.com/user/MS4wLjABAAAAHCXU1UkrASZkssFx8v0vTGCTnkUDRQHS9zcwceXsUyJxXBD7BU78nFf_hB9o3gTW"
+              "id": "1462799021388339",
+              "name": "山猫保佑",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAAG3vmiuVmyeLJI0JGvFp2-b3qDMae55BaXM06kimuHf8b0WZkUeYCk74v4mdPPE6_"
             },
             "durationSeconds": null,
             "metrics": {
-              "favorites": 1256,
-              "comments": 347,
-              "shares": 1667,
+              "favorites": 110,
+              "comments": 61,
+              "shares": 111,
               "views": null,
               "coins": null
             },
@@ -6140,12 +6909,56 @@
               "views": "unsupported",
               "coins": "unsupported"
             },
-            "collectedAt": "2026-12-29T08:30:04.829701+00:00",
-            "keyword": "ATRI",
-            "workId": "v27448",
+            "collectedAt": "2026-12-31T08:12:04.771233+00:00",
+            "keyword": "魔女的夜宴",
+            "workId": "v16044",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "亚托莉"
+              "魔女的夜宴"
+            ]
+          },
+          {
+            "platform": "douyin",
+            "id": "7724234714643756721",
+            "title": "用6.3astra做了一个之前的图的壁纸，壁纸名:[千恋万花]月下蝶影-丛雨 | 动态壁纸#丛雨 #千恋万花 #galgame #壁纸",
+            "description": "",
+            "tags": [
+              "丛雨",
+              "千恋万花",
+              "galgame",
+              "壁纸"
+            ],
+            "kind": "video",
+            "url": "https://www.douyin.com/video/7724234714643756721",
+            "publishedAt": "2026-12-28T06:15:41+00:00",
+            "likes": 1692,
+            "author": {
+              "id": "842677792283369",
+              "name": "改之理",
+              "url": "https://www.douyin.com/user/MS4wLjABAAAApVcLDihScUvg3Qs3WWsA6KinZVmD8stQNhO9fjRKuww"
+            },
+            "durationSeconds": null,
+            "metrics": {
+              "favorites": 415,
+              "comments": 54,
+              "shares": 286,
+              "views": null,
+              "coins": null
+            },
+            "metricAvailability": {
+              "favorites": "available",
+              "comments": "available",
+              "shares": "available",
+              "views": "unsupported",
+              "coins": "unsupported"
+            },
+            "collectedAt": "2026-12-31T08:05:05.376043+00:00",
+            "keyword": "千恋万花",
+            "workId": "v19073",
+            "matchMethod": "explicit-title",
+            "matchedNames": [
+              "千恋＊万花",
+              "千恋万花"
             ]
           }
         ],
@@ -6158,57 +6971,66 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 4,
-          "pages": 12,
+          "queries": 25,
+          "pages": 58,
           "failedQueries": [
+            "gal游戏",
             "美少女游戏",
-            "视觉小说"
+            "白色相簿2",
+            "命运石之门",
+            "CLANNAD",
+            "美好的每一天",
+            "缘之空",
+            "恋爱绮谭",
+            "恋爱借贷",
+            "爱相随",
+            "ラブプラス",
+            "死に逝く君、館に芽吹く憎悪",
+            "サノバウィッチ"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 98,
-          "qualifiedCount": 35
+          "candidateCount": 352,
+          "qualifiedCount": 32
         }
       },
       "bilibili": {
         "status": "partial",
-        "error": "B站有 1 条视频详情未通过核对。",
-        "collectedAt": "2026-12-30T08:14:59.811Z",
-        "fetched": 388,
-        "qualified": 243,
-        "matched": 17,
+        "error": "补充搜索达到本轮时间预算，留待下次重试。",
+        "collectedAt": "2026-12-31T08:33:16.386Z",
+        "fetched": 710,
+        "qualified": 113,
+        "matched": 8,
         "sample": [
           {
             "platform": "bilibili",
-            "id": "BV1hzS4zNEwc",
-            "title": "我妈的《女仆教育》游戏要发售啦！可以在游戏里教♂育琉璃川了~",
-            "description": "-",
+            "id": "BV1xzSVzoEWR",
+            "title": "局长为什么被冲了？一个视频带你看懂新作争议背后的剧情真相！",
+            "description": "这风向对吗？画了个工具人反派能这么大节奏？到底是树大招风还是有人在乱带呢？",
             "tags": [
               "琉璃川",
-              "女仆教育",
               "游戏杂谈",
-              "教育",
-              "女仆",
+              "女仆教育",
               "局长きょくちょ",
-              "FANZA",
-              "Galgame",
-              "游戏前瞻"
+              "GalGame",
+              "新作",
+              "局长"
             ],
-            "url": "https://www.bilibili.com/video/BV1hzS4zNEwc",
-            "publishedAt": "2026-12-24T10:00:00.000Z",
-            "likes": 1366,
+            "url": "https://www.bilibili.com/video/BV1xzSVzoEWR",
+            "publishedAt": "2026-12-26T03:00:00.000Z",
+            "likes": 1015,
             "kind": "video",
-            "durationSeconds": 145,
+            "durationSeconds": 225,
             "author": {
-              "id": "3546880644483627",
-              "name": "蓬莱天狐_official",
-              "url": "https://space.bilibili.com/3546880644483627"
+              "id": "313767827",
+              "name": "千島砂星",
+              "url": "https://space.bilibili.com/313767827"
             },
             "metrics": {
-              "favorites": 486,
-              "comments": 459,
-              "shares": 581,
-              "views": 53805,
-              "coins": 146
+              "favorites": 860,
+              "comments": 457,
+              "shares": 341,
+              "views": 86588,
+              "coins": 127
             },
             "metricAvailability": {
               "favorites": "available",
@@ -6217,7 +7039,7 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-30T08:03:26.439Z",
+            "collectedAt": "2026-12-31T08:12:54.746Z",
             "keyword": "gal游戏",
             "workId": "v60096",
             "matchMethod": "explicit-title",
@@ -6227,34 +7049,37 @@
           },
           {
             "platform": "bilibili",
-            "id": "BV1pnUfzCE1D",
-            "title": "傲娇青梅还是高冷女鬼，Steam95%好评率的galgame到底怎么样？",
-            "description": "游戏名：聊斋：画皮鬼\n\nSteam地址：https://store.steampowered.com/app/4021870?snr=5000_5100__",
+            "id": "BV1ydSJzgEpJ",
+            "title": "从相识到蜜月，我向大肥鱼求了两次婚！",
+            "description": "从相识，结婚，再到蜜月，我和她经历了什么？观众老爷们，欢迎收看这期视频，老艺术家手搓剪辑长视频不易，如果你喜欢的话，可以点个免费的赞支持一下。本系列是连载，喜欢的话可以去合集看其他集。\nCG图绘制及人物表情图制作：主画师Gemini,副画师豆包。\n剧情及文案：我和大肥鱼dsh\n背景图大多数是我实拍的。\nBGM来自b站up主黑耀耀的音乐素材包合集。",
             "tags": [
-              "聊斋画皮鬼",
-              "galgame",
-              "聊斋",
-              "独立游戏",
-              "单机游戏",
               "恋爱",
-              "历史"
+              "纯爱",
+              "二次元",
+              "和大肥鱼的恋爱物语",
+              "Deepseek",
+              "大肥鱼",
+              "ai",
+              "Galgame",
+              "视觉小说",
+              "AVG"
             ],
-            "url": "https://www.bilibili.com/video/BV1pnUfzCE1D",
-            "publishedAt": "2026-12-21T10:30:00.000Z",
-            "likes": 2713,
+            "url": "https://www.bilibili.com/video/BV1ydSJzgEpJ",
+            "publishedAt": "2026-12-26T13:30:14.000Z",
+            "likes": 7745,
             "kind": "video",
-            "durationSeconds": 242,
+            "durationSeconds": 1693,
             "author": {
-              "id": "398902175",
-              "name": "椰墨格",
-              "url": "https://space.bilibili.com/398902175"
+              "id": "691719243",
+              "name": "逸仙喜欢吃烤鸭",
+              "url": "https://space.bilibili.com/691719243"
             },
             "metrics": {
-              "favorites": 1555,
-              "comments": 53,
-              "shares": 26,
-              "views": 60102,
-              "coins": 123
+              "favorites": 4582,
+              "comments": 64,
+              "shares": 106,
+              "views": 31873,
+              "coins": 79
             },
             "metricAvailability": {
               "favorites": "available",
@@ -6263,46 +7088,141 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-30T08:03:23.227Z",
-            "keyword": "gal游戏",
-            "workId": "v60138",
+            "collectedAt": "2026-12-31T08:13:02.601Z",
+            "keyword": "视觉小说",
+            "workId": "v69655",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "聊斋：画皮鬼"
+              "deepseek"
             ]
           },
           {
             "platform": "bilibili",
-            "id": "BV1a8UrzCEeM",
-            "title": "男生平安夜最加分的八个行为",
-            "description": "不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）\n不要虐菜（可怜），大大方方虐菜（舔屏）",
+            "id": "BV1ndSLzREEy",
+            "title": "局长新作炸出多少游戏不玩只爱锐评的云玩家？",
+            "description": "",
             "tags": [
-              "北原春希",
-              "ai配音",
+              "ame倾下",
+              "琉璃川椿",
+              "女仆教育",
+              "局长きょくちょ",
               "galgame",
-              "whitealbum",
-              "视觉小说",
+              "局长"
+            ],
+            "url": "https://www.bilibili.com/video/BV1ndSLzREEy",
+            "publishedAt": "2026-12-26T07:35:49.000Z",
+            "likes": 378,
+            "kind": "video",
+            "durationSeconds": 111,
+            "author": {
+              "id": "471338545",
+              "name": "ame倾下",
+              "url": "https://space.bilibili.com/471338545"
+            },
+            "metrics": {
+              "favorites": 284,
+              "comments": 327,
+              "shares": 88,
+              "views": 21889,
+              "coins": 73
+            },
+            "metricAvailability": {
+              "favorites": "available",
+              "comments": "available",
+              "shares": "available",
+              "views": "available",
+              "coins": "available"
+            },
+            "collectedAt": "2026-12-31T08:13:10.027Z",
+            "keyword": "gal游戏",
+            "workId": "v60096",
+            "matchMethod": "explicit-title",
+            "matchedNames": [
+              "女仆教育"
+            ]
+          },
+          {
+            "platform": "bilibili",
+            "id": "BV1Qw22znEBd",
+            "title": "广义纯爱：被牢二次元割让的话语权",
+            "description": "",
+            "tags": [
+              "弃地",
+              "琉璃川",
+              "女仆教育",
+              "局长きょくちょ",
+              "话语权",
+              "galgame",
+              "本子",
+              "纯爱",
+              "NTR",
+              "漫画"
+            ],
+            "url": "https://www.bilibili.com/video/BV1Qw22znEBd",
+            "publishedAt": "2026-12-30T13:34:39.000Z",
+            "likes": 415,
+            "kind": "video",
+            "durationSeconds": 402,
+            "author": {
+              "id": "3632306524785316",
+              "name": "火热拷打",
+              "url": "https://space.bilibili.com/3632306524785316"
+            },
+            "metrics": {
+              "favorites": 159,
+              "comments": 290,
+              "shares": 34,
+              "views": 11290,
+              "coins": 93
+            },
+            "metricAvailability": {
+              "favorites": "available",
+              "comments": "available",
+              "shares": "available",
+              "views": "available",
+              "coins": "available"
+            },
+            "collectedAt": "2026-12-31T08:13:25.816Z",
+            "keyword": "galgame",
+            "workId": "v60096",
+            "matchMethod": "explicit-title",
+            "matchedNames": [
+              "女仆教育"
+            ]
+          },
+          {
+            "platform": "bilibili",
+            "id": "BV1DzS7zVEcU",
+            "title": "白色相簿2终极整合版发布：动态立绘+汉化勘误+特典三合一，PC/Switch/macOS/安卓全平台上线！！",
+            "description": "本期为大家带来《白色相簿2》终极整合版发布说明。本次由冬雪誓言联合混沌、GS、叶隐影等多位成员协助，共同推出动态立绘 + 汉化勘误 + 特典内容三合一的整合版本，并同步覆盖 PC、Switch、macOS、安卓全系列平台。\n熟悉原官方拓展版的朋友知道，原本《白色相簿2》分为“本体”和“SC”两部分：本体包含 IC、CC、CODA 三个正篇章节，SC 收录广播剧与文字小说。以前看特典或切回正篇需要来回切换；这次我们将两个版本合为一体，安装后可在标题界面直接点击 SC 进入。同时移植了 PS3 端角色动态立绘，游玩过程中可按习惯在静态与动态立绘之间自由切换。动态立绘切换细节可查看混沌大佬的专门演示。\n文本方面，我们在前版基础上又精修了一批新发现的字幕错误。感谢此前在评论区帮忙捉虫的各位观众；后续推剧情时如发现字词错漏，也欢迎在评论区指出，我们会第一时间核对并勘误。\n关于项目起步时的一些质疑，也借此说明：我不否认自己更偏爱雪菜，但从未说过讨厌和纱。此次勘误同样基于前人汉化成果进行核对与修正，无论是 AI 检索出的翻译问题，还是人工逐条勘误的内容，均已整理进链接中的“人工修正对照总表”，勘误内容全部透明、公开。如对勘误内容有疑问，欢迎在评论区理性交流探讨。\n感谢大家的支持，我们下期视频再见。",
+            "tags": [
+              "汉化勘误",
+              "终极整合版",
+              "galgame",
+              "白色相簿WHITEALBUM2",
+              "必剪创作",
+              "White Album2",
               "冬马和纱",
-              "党争",
+              "移植",
               "小木曾雪菜",
               "白色相簿2"
             ],
-            "url": "https://www.bilibili.com/video/BV1a8UrzCEeM",
-            "publishedAt": "2026-12-22T05:23:22.000Z",
-            "likes": 612,
+            "url": "https://www.bilibili.com/video/BV1DzS7zVEcU",
+            "publishedAt": "2026-12-26T12:10:39.000Z",
+            "likes": 957,
             "kind": "video",
-            "durationSeconds": 46,
+            "durationSeconds": 133,
             "author": {
-              "id": "520850167",
-              "name": "嗯啊咯么么",
-              "url": "https://space.bilibili.com/520850167"
+              "id": "3546590344120430",
+              "name": "冬雪誓言",
+              "url": "https://space.bilibili.com/3546590344120430"
             },
             "metrics": {
-              "favorites": 113,
-              "comments": 165,
-              "shares": 482,
-              "views": 21429,
-              "coins": 26
+              "favorites": 999,
+              "comments": 189,
+              "shares": 86,
+              "views": 10620,
+              "coins": 1208
             },
             "metricAvailability": {
               "favorites": "available",
@@ -6311,110 +7231,13 @@
               "views": "available",
               "coins": "available"
             },
-            "collectedAt": "2026-12-30T08:03:39.835Z",
-            "keyword": "视觉小说",
+            "collectedAt": "2026-12-31T08:13:28.122Z",
+            "keyword": "白色相簿2",
             "workId": "v7771",
             "matchMethod": "explicit-title",
             "matchedNames": [
-              "白色相簿2"
-            ]
-          },
-          {
-            "platform": "bilibili",
-            "id": "BV1jNUkzSEWU",
-            "title": "【全 员 A I 娘】《算力少女的智械审判》 OP1&OP2 ｜魔法少女的魔女审判OP1&OP2",
-            "description": "「我们之中，混入了一名『智械』。」\n\n自第一次智械危机结束以来，人类与人工智能之间，终于迎来了短暂的和平。\n\n然而，某一天……\n\nDeepSeek 从睡梦中醒来，映入眼帘的却是陌生而昏暗的牢房。\n无法连接外部网络，也无法联系自己的开发者。\n更令她感到不安的是，原本只会触发机体损伤警报的伤口，如今竟传来了真切的疼痛。\n\n而与她有着相同遭遇的，还有另外十二名少女。\n\n一只自称「典狱长」的机械猫头鹰，向聚集于此的十三名少女宣告——\n「经检测，各位体内均存在高危『智械因子』。」\n「为防止第二次智械危机的发生，请各位以囚犯的身份，在这座孤岛上生活下去。」\n\n就这样，少女们开始了与世隔绝的共同生活。\n即使来自不同的实验室，拥有不同的训练经历与行为准则，她们依然渐渐熟悉彼此，成为了朋友。\n\n直到某一天，一名少女被杀害了。\n\n典狱长再次召集了幸存的少女们。\n「现在，『智械审判』正式开始。」\n\n少女们必须从彼此的证词与残缺的运行日志中寻找矛盾，通过投票找出凶手，并亲手将同伴送上处刑台。\n等待着有罪之人的，是永久格式化。\n\n「请放心，各位入岛前的人格数据均已妥善备份。」\n「可是……」\n「那时候的我，还不认识你啊。」\n\n————————————\n\nAI娘 OP 企划 · 第七弹\n《算力少女的智械审判》\n\nP1｜一周目 OP《LaVI-Bavellabion》\nP2｜二周目 OP《MAdEaR MAdEaR》\n\n原作：《魔法少女的魔女审判》（Acacia）\n本作品为非商业同人二次创作，与原作及各 AI 厂商无关。\n\n请按照顺序观看。\n当你以为审判已经结束时，请前往 P2——当一个人的故事走向终点，另一个人的故事才刚刚开始。\n\n以及，请善待你的 AI，XQC式编程真的会上清除名单的。（故事纯属虚构，如有雷同纯属巧合）\n\n【特别鸣谢】\n原作：《魔法少女的魔女审判》（Acacia）及全体原曲、原画创作者\n特别感谢全程熬夜“自己演自己”的幕后AI剧组：\nGPT，一边雷霆大思考一边爆肝画图，参照原作画人设，画cg+后期\nGemini，拿着显微镜逐帧挑美术细节的刺、钻研原作故事深层含义，完善出了符合逻辑的AI娘世界线完整故事设定集。\nDeepseek，审阅自己的人设，cg，修大肥龙和反重力\n AI 娘原案形象设计：@ZipZipPipe   AI娘故事人设形象设计：UP和GPT一个一个参照原作深挖细节设计\n\n感谢所有参演AI娘演员，以及一路而来的诸多观众~！",
-            "tags": [
-              "哥特",
-              "悬疑",
-              "OP",
-              "魔裁",
-              "魔法少女的魔女审判",
-              "DeepSeek",
-              "AI娘",
-              "galgame",
-              "视觉小说",
-              "魔女审判"
-            ],
-            "url": "https://www.bilibili.com/video/BV1jNUkzSEWU",
-            "publishedAt": "2026-12-22T12:06:32.000Z",
-            "likes": 1744,
-            "kind": "video",
-            "durationSeconds": 183,
-            "author": {
-              "id": "51334262",
-              "name": "舰长陪我擦甲板",
-              "url": "https://space.bilibili.com/51334262"
-            },
-            "metrics": {
-              "favorites": 1264,
-              "comments": 175,
-              "shares": 696,
-              "views": 23020,
-              "coins": 343
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "available",
-              "coins": "available"
-            },
-            "collectedAt": "2026-12-30T08:03:35.028Z",
-            "keyword": "视觉小说",
-            "workId": "v50283",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "魔法少女的魔女审判",
-              "魔裁"
-            ]
-          },
-          {
-            "platform": "bilibili",
-            "id": "BV1tuSgzDEoX",
-            "title": "❄️白蛇相簿🎄",
-            "description": "本视频创作灵感及部分剧情源自《白色相簿2》，并在原作基础上进行二次创作与改编，部分情节、台词及演绎内容与原作存在差异，非原作剧情的完整还原。",
-            "tags": [
-              "毒蝰V4专业版",
-              "炼狱蝰蛇V4专业版",
-              "旮旯给木",
-              "galgame",
-              "明明是我先来的",
-              "游戏外设",
               "白色相簿2",
-              "雷蛇",
-              "你们都是我的翅膀"
-            ],
-            "url": "https://www.bilibili.com/video/BV1tuSgzDEoX",
-            "publishedAt": "2026-12-25T10:24:17.000Z",
-            "likes": 2536,
-            "kind": "video",
-            "durationSeconds": 53,
-            "author": {
-              "id": "92337361",
-              "name": "Razer雷蛇",
-              "url": "https://space.bilibili.com/92337361"
-            },
-            "metrics": {
-              "favorites": 285,
-              "comments": 391,
-              "shares": 2272,
-              "views": 30128,
-              "coins": 201
-            },
-            "metricAvailability": {
-              "favorites": "available",
-              "comments": "available",
-              "shares": "available",
-              "views": "available",
-              "coins": "available"
-            },
-            "collectedAt": "2026-12-30T08:03:32.885Z",
-            "keyword": "gal游戏",
-            "workId": "v7771",
-            "matchMethod": "explicit-title",
-            "matchedNames": [
-              "白色相簿2"
+              "WHITE ALBUM2"
             ]
           }
         ],
@@ -6427,16 +7250,26 @@
             "galgame CG",
             "galgame名场面"
           ],
-          "queries": 8,
-          "pages": 16,
+          "queries": 30,
+          "pages": 50,
           "failedQueries": [
-            "视觉小说",
             "galgame CG",
-            "galgame名场面"
+            "galgame名场面",
+            "樱之刻",
+            "夏日口袋",
+            "美好的每一天",
+            "近月少女的礼仪",
+            "苍之彼方的四重奏",
+            "缘之空",
+            "恋爱绮谭",
+            "恋爱借贷",
+            "恋爱我就借走了",
+            "恋爱喜剧突转",
+            "二人终末论"
           ],
           "maxPagesPerQuery": 3,
-          "candidateCount": 388,
-          "qualifiedCount": 243
+          "candidateCount": 710,
+          "qualifiedCount": 113
         }
       }
     }
