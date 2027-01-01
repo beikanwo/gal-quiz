@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:27:18.663Z",
+  "updatedAt": "2027-01-01T07:54:41.146Z",
   "entries": [
     {
       "id": "v69315",
@@ -1492,7 +1492,7 @@
         "Me, and Our Summer",
         "我与、我们的夏天"
       ],
-      "image": "https://t.vndb.org/cv/10/98110.jpg",
+      "image": "https://t.vndb.org/cv/21/154821.jpg",
       "subtitle": "light",
       "path": "works/v2574/"
     },
@@ -1552,7 +1552,7 @@
         "ラブリークエスト",
         "ラブクエ"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/08/103108.jpg",
       "subtitle": "HOOKSOFT",
       "path": "works/v10341/"
     },
@@ -3059,7 +3059,7 @@
         "タイム・ウィル・トラベル"
       ],
       "image": "https://t.vndb.org/cv/70/115970.jpg",
-      "subtitle": "花ネズミ プロジェクト",
+      "subtitle": "licorice codeline",
       "path": "works/v59095/"
     },
     {
@@ -3185,7 +3185,7 @@
         "姦染 ～淫欲的連鎖～"
       ],
       "image": null,
-      "subtitle": "SPEED",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v2655/"
     },
     {
@@ -3199,7 +3199,7 @@
         "Witch's Slave～舔我的脚吧～"
       ],
       "image": null,
-      "subtitle": "NOA",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v2691/"
     },
     {
@@ -3214,7 +3214,7 @@
         "姦染2～淫罪都市～"
       ],
       "image": null,
-      "subtitle": "SPEED",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v2916/"
     },
     {
@@ -3244,7 +3244,7 @@
         "姦染3～首都崩壊～"
       ],
       "image": null,
-      "subtitle": "SPEED",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v3230/"
     },
     {
@@ -3276,7 +3276,7 @@
         "奸染4 ～the day after～"
       ],
       "image": null,
-      "subtitle": "SPEED",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v3851/"
     },
     {
@@ -3485,7 +3485,7 @@
         "姦染5～The Daybreak～"
       ],
       "image": null,
-      "subtitle": "SPEED",
+      "subtitle": "有限会社パームツリー",
       "path": "works/v7804/"
     },
     {
@@ -4496,7 +4496,7 @@
         "失眠的羊與孤獨的狼 -A Tale of Cutthroat Lovers-",
         "yourou"
       ],
-      "image": "https://t.vndb.org/cv/48/90248.jpg",
+      "image": "https://t.vndb.org/cv/41/90241.jpg",
       "subtitle": "CLOCKUP",
       "path": "works/v21620/"
     },
@@ -4556,7 +4556,7 @@
         "Yourou Gaiden",
         "YRG"
       ],
-      "image": "https://t.vndb.org/cv/51/90251.jpg",
+      "image": "https://t.vndb.org/cv/38/90238.jpg",
       "subtitle": "CLOCKUP",
       "path": "works/v30835/"
     },
@@ -7604,7 +7604,7 @@
         "机械学报告",
         "機械學報告"
       ],
-      "image": "https://t.vndb.org/cv/53/75853.jpg",
+      "image": "https://t.vndb.org/cv/87/94587.jpg",
       "subtitle": "ニトロプラス / MAGES.",
       "path": "works/v5883/"
     },
@@ -7648,7 +7648,7 @@
         "雪之华"
       ],
       "image": null,
-      "subtitle": "Raptor",
+      "subtitle": "ivory",
       "path": "works/v7483/"
     },
     {
@@ -7679,7 +7679,7 @@
         "Magic Palette",
         "魔法调色板"
       ],
-      "image": "https://t.vndb.org/cv/50/11450.jpg",
+      "image": "https://t.vndb.org/cv/07/158907.jpg",
       "subtitle": "ivory",
       "path": "works/v9032/"
     },
@@ -7763,10 +7763,10 @@
         "色紙",
         "色紙",
         "Shikigami",
-        "シキガミ",
+        "色紙 〜シキガミ〜",
         "色纸"
       ],
-      "image": "https://t.vndb.org/cv/76/29676.jpg",
+      "image": "https://t.vndb.org/cv/95/158395.jpg",
       "subtitle": "Catarite",
       "path": "works/v19552/"
     },
@@ -8033,7 +8033,7 @@
         "Minikiss ~Tsuyokiss Fan Disc~",
         "迷你强吻 ～强吻粉丝碟～"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/85/157785.jpg",
       "subtitle": "きゃんでぃそふと",
       "path": "works/v399/"
     },
@@ -8143,7 +8143,7 @@
         "MMMWB",
         "皋月物语"
       ],
-      "image": "https://t.vndb.org/cv/27/98927.jpg",
+      "image": "https://t.vndb.org/cv/10/104710.jpg",
       "subtitle": "キッド",
       "path": "works/v3697/"
     },
@@ -8442,6 +8442,7 @@
         "Memo-Off",
         "メモオフ",
         "秋之回忆1",
+        "MO1",
         "秋之回忆",
         "秋之回憶"
       ],
@@ -8462,6 +8463,7 @@
         "Memo-Off 2",
         "メモオフ2",
         "MemoOff2nd",
+        "MO2",
         "秋之回忆2",
         "秋之回憶2"
       ],
@@ -9057,7 +9059,7 @@
         "L的季节 A piece of memories"
       ],
       "image": "https://t.vndb.org/cv/15/96615.jpg",
-      "subtitle": "MAGES. / トンキンハウス",
+      "subtitle": "トンキンハウス",
       "path": "works/v6011/"
     },
     {
@@ -9875,7 +9877,7 @@
         "Pastel",
         "粉彩"
       ],
-      "image": "https://t.vndb.org/cv/22/1922.jpg",
+      "image": "https://t.vndb.org/cv/84/156084.jpg",
       "subtitle": "Siesta",
       "path": "works/v1569/"
     },
@@ -10564,7 +10566,7 @@
         "Yandere Imouto ni Aisaresugite Kozukuri Seikatsu",
         "妹妹太爱我了~所以决定和她生个孩子"
       ],
-      "image": "https://t.vndb.org/cv/72/52572.jpg",
+      "image": "https://t.vndb.org/cv/07/159607.jpg",
       "subtitle": "すふれそふと",
       "path": "works/v33719/"
     },
@@ -12486,7 +12488,7 @@
         "Myself ; Yourself",
         "我自己;你自己"
       ],
-      "image": "https://t.vndb.org/cv/79/82879.jpg",
+      "image": "https://t.vndb.org/cv/86/82886.jpg",
       "subtitle": "有限会社レジスタ",
       "path": "works/v1151/"
     },
@@ -12527,7 +12529,8 @@
       "aliases": [
         "Starry☆Sky ~in Summer~",
         "Starry☆Sky ~in Summer~",
-        "スタスカ, sutasuka,",
+        "スタスカ",
+        "Sutasuka",
         "星座彼氏-夏季篇"
       ],
       "image": "https://t.vndb.org/cv/74/77074.jpg",
@@ -12541,10 +12544,11 @@
       "aliases": [
         "Starry☆Sky ~in Autumn~",
         "Starry☆Sky ~in Autumn~",
-        "スタスカ, sutasuka,",
+        "スタスカ",
+        "Sutasuka",
         "星座彼氏-秋季篇"
       ],
-      "image": "https://t.vndb.org/cv/43/49043.jpg",
+      "image": "https://t.vndb.org/cv/61/44761.jpg",
       "subtitle": "honeybee",
       "path": "works/v2023/"
     },
@@ -12555,7 +12559,8 @@
       "aliases": [
         "Starry☆Sky ~in Winter~",
         "Starry☆Sky ~in Winter~",
-        "スタスカ, sutasuka,",
+        "スタスカ",
+        "Sutasuka",
         "星座彼氏-冬季篇"
       ],
       "image": "https://t.vndb.org/cv/29/77029.jpg",
@@ -12601,9 +12606,10 @@
       "aliases": [
         "Starry☆Sky ~After Spring~",
         "Starry☆Sky ~After Spring~",
-        "スタスカ, sutasuka,"
+        "スタスカ",
+        "Sutasuka"
       ],
-      "image": "https://t.vndb.org/cv/65/80365.jpg",
+      "image": "https://t.vndb.org/cv/15/78415.jpg",
       "subtitle": "honeybee",
       "path": "works/v5258/"
     },
@@ -12630,7 +12636,8 @@
       "aliases": [
         "Starry☆Sky ~After Summer~",
         "Starry☆Sky ~After Summer~",
-        "スタスカ, sutasuka"
+        "スタスカ",
+        "Sutasuka"
       ],
       "image": "https://t.vndb.org/cv/24/77824.jpg",
       "subtitle": "honeybee",
@@ -12643,9 +12650,10 @@
       "aliases": [
         "Starry☆Sky ~After Autumn~",
         "Starry☆Sky ~After Autumn~",
-        "スタスカ, sutasuka,"
+        "スタスカ",
+        "Sutasuka"
       ],
-      "image": "https://t.vndb.org/cv/38/78438.jpg",
+      "image": "https://t.vndb.org/cv/40/78440.jpg",
       "subtitle": "honeybee",
       "path": "works/v7540/"
     },
@@ -12656,7 +12664,8 @@
       "aliases": [
         "Starry☆Sky ~After Winter~",
         "Starry☆Sky ~After Winter~",
-        "スタスカ, sutasuka,",
+        "スタスカ",
+        "Sutasuka",
         "星座彼氏-冬后篇"
       ],
       "image": "https://t.vndb.org/cv/24/77124.jpg",
@@ -12795,7 +12804,7 @@
         "I\"s Pure",
         "I\"s Pure"
       ],
-      "image": "https://t.vndb.org/cv/61/35561.jpg",
+      "image": "https://t.vndb.org/cv/92/159392.jpg",
       "subtitle": "有限会社レジスタ",
       "path": "works/v23296/"
     },
@@ -13744,7 +13753,7 @@
         "Mashifoni",
         "Mashiroiro Symphony -Sana Edition-"
       ],
-      "image": "https://t.vndb.org/cv/16/90216.jpg",
+      "image": "https://t.vndb.org/cv/43/68843.jpg",
       "subtitle": "ぱれっと",
       "path": "works/v37651/"
     },
@@ -14557,7 +14566,7 @@
         "Azanael",
         "Azanaeru"
       ],
-      "image": null,
+      "image": "https://t.vndb.org/cv/55/93355.jpg",
       "subtitle": "ニトロプラス",
       "path": "works/v3971/"
     },
@@ -15831,7 +15840,7 @@
         "Tsuma Mix",
         "妻子混合"
       ],
-      "image": "https://t.vndb.org/cv/21/144621.jpg",
+      "image": null,
       "subtitle": "セレン",
       "path": "works/v6301/"
     },
@@ -20723,7 +20732,7 @@
         "TORAWASE: The Girl in the Mirror",
         "TORAWASE ～被囚禁的偽妃夢寐以求的幸福～"
       ],
-      "image": "https://t.vndb.org/cv/36/130236.jpg",
+      "image": null,
       "subtitle": "だーくワン！",
       "path": "works/v43468/"
     },
@@ -22286,8 +22295,8 @@
         "Dennou Yousei Elfan",
         "电脑妖精艾尔凡"
       ],
-      "image": "https://t.vndb.org/cv/67/25567.jpg",
-      "subtitle": "NOA",
+      "image": "https://t.vndb.org/cv/12/158312.jpg",
+      "subtitle": "ASTRO",
       "path": "works/v2254/"
     },
     {
@@ -22701,7 +22710,7 @@
         "新同居時代..."
       ],
       "image": "https://t.vndb.org/cv/07/99407.jpg",
-      "subtitle": "Beyond Interactive",
+      "subtitle": "ビヨンド・インタラクティブ株式会社",
       "path": "works/v20615/"
     },
     {
@@ -23443,7 +23452,7 @@
         "嘘デレ！",
         "说谎！"
       ],
-      "image": "https://t.vndb.org/cv/48/28848.jpg",
+      "image": "https://t.vndb.org/cv/68/159368.jpg",
       "subtitle": "脳内彼女",
       "path": "works/v2933/"
     },
@@ -23556,7 +23565,7 @@
         "Yomejuu!",
         "梦想成真！"
       ],
-      "image": "https://t.vndb.org/cv/23/26323.jpg",
+      "image": "https://t.vndb.org/cv/70/159370.jpg",
       "subtitle": "脳内彼女",
       "path": "works/v9175/"
     },
@@ -23627,7 +23636,7 @@
         "Josou Gakuen",
         "Josou Gakunin"
       ],
-      "image": "https://t.vndb.org/cv/57/25857.jpg",
+      "image": "https://t.vndb.org/cv/73/159373.jpg",
       "subtitle": "脳内彼女",
       "path": "works/v15446/"
     },
@@ -26930,9 +26939,10 @@
     {
       "id": "v972",
       "type": "work",
-      "name": "水平線まで何マイル？ - Deep Blue Sky ＆ Pure White Wings -",
+      "name": "离水平线还有多远？-深蓝的天空和洁白的翅膀-",
       "aliases": [
         "水平線まで何マイル？ - Deep Blue Sky ＆ Pure White Wings -",
+        "离水平线还有多远？-深蓝的天空和洁白的翅膀-",
         "水平線まで何マイル？ - Deep Blue Sky ＆ Pure White Wings -",
         "Suiheisen made Nan Mile? - Deep Blue Sky & Pure White Wings -",
         "SMILE",
@@ -26955,7 +26965,7 @@
         "星空ぷらねっと ～夢箱～",
         "星空☆行星"
       ],
-      "image": "https://t.vndb.org/cv/86/99886.jpg",
+      "image": "https://t.vndb.org/cv/56/143856.jpg",
       "subtitle": "D.O.",
       "path": "works/v1094/"
     },
@@ -27460,7 +27470,7 @@
         "BIND -紧缚寻问传说-"
       ],
       "image": null,
-      "subtitle": "フライングシャイン / 桜桃書房・淫・ＳＩＤＥ",
+      "subtitle": "フライングシャイン / 桜桃書房・淫・SIDE",
       "path": "works/v8573/"
     },
     {
@@ -27765,7 +27775,7 @@
         "TsuiRE",
         "TnSR"
       ],
-      "image": "https://t.vndb.org/cv/59/78659.jpg",
+      "image": "https://t.vndb.org/cv/76/119576.jpg",
       "subtitle": "ケロQ",
       "path": "works/v28806/"
     },
@@ -28064,7 +28074,7 @@
         "Nekonade Distortion",
         "猫抚DISTORTION"
       ],
-      "image": "https://t.vndb.org/cv/62/98662.jpg",
+      "image": "https://t.vndb.org/cv/62/150662.jpg",
       "subtitle": "Whitesoft",
       "path": "works/v4909/"
     },
@@ -28106,7 +28116,7 @@
         "Nekonade Distortion Exodus",
         "猫抚DISTORTION Exodus"
       ],
-      "image": "https://t.vndb.org/cv/64/98664.jpg",
+      "image": "https://t.vndb.org/cv/64/150664.jpg",
       "subtitle": "Whitesoft",
       "path": "works/v8171/"
     },
@@ -29339,7 +29349,7 @@
         "Machine Child",
         "机器之子"
       ],
-      "image": "https://t.vndb.org/cv/87/120587.jpg",
+      "image": "https://t.vndb.org/cv/36/129936.jpg",
       "subtitle": "少女騎士団",
       "path": "works/v21440/"
     },
@@ -32123,12 +32133,12 @@
     {
       "id": "v26814",
       "type": "work",
-      "name": "Эра милых вещей",
+      "name": "Moe Era",
       "aliases": [
+        "Moe Era",
+        "Moe Era",
         "Эра милых вещей",
-        "Эра милых вещей",
-        "Era milyh veschej",
-        "Moe Era"
+        "Era milyh veschej"
       ],
       "image": "https://t.vndb.org/cv/00/85200.jpg",
       "subtitle": "Comfy Company",
@@ -32368,7 +32378,7 @@
         "LACKGIRL",
         "LACKGIRL I - \"Astra inclinant, sed non obligant.\""
       ],
-      "image": "https://t.vndb.org/cv/03/62103.jpg",
+      "image": "https://t.vndb.org/cv/34/158334.jpg",
       "subtitle": "Dontsugel",
       "path": "works/v26869/"
     },
@@ -32686,9 +32696,10 @@
         "不要践踏天使的羽毛",
         "天使の羽根を踏まないでっ",
         "Tenshi no Hane o Fumanaide",
-        "Tenshihane"
+        "Tenshihane",
+        "踩羽毛"
       ],
-      "image": "https://t.vndb.org/cv/81/63081.jpg",
+      "image": "https://t.vndb.org/cv/56/156156.jpg",
       "subtitle": "MEPHISTO",
       "path": "works/v6411/"
     },
@@ -32835,7 +32846,7 @@
         "Side Kicks!",
         "サイドキックス"
       ],
-      "image": "https://t.vndb.org/cv/47/35147.jpg",
+      "image": "https://t.vndb.org/cv/08/102708.jpg",
       "subtitle": "トイボックス株式会社 / 株式会社文化放送エクステンド",
       "path": "works/v19743/"
     },
@@ -33106,7 +33117,7 @@
         "恋チョコ",
         "恋选"
       ],
-      "image": "https://t.vndb.org/cv/32/88032.jpg",
+      "image": "https://t.vndb.org/cv/04/87404.jpg",
       "subtitle": "株式会社ブリッジ / sprite",
       "path": "works/v4028/"
     },
