@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:54:41.146Z",
+  "updatedAt": "2027-01-01T08:56:26.671Z",
   "entries": [
     {
       "id": "v69315",
@@ -37162,7 +37162,7 @@
         "Juusou Koujo Metal Princess",
         "重装皇女金属公主"
       ],
-      "image": "https://t.vndb.org/cv/82/26582.jpg",
+      "image": null,
       "subtitle": "有限会社シルバー",
       "path": "works/v2813/"
     },
@@ -37302,8 +37302,8 @@
         "殻ノ少女",
         "Kara no Shoujo",
         "Kara no Shojo",
-        "Thiếu Nữ Trong Vỏ Trứng",
         "殼之少女",
+        "Thiếu Nữ Trong Vỏ Trứng",
         "Girl in the Shell",
         "Kara no Shoujo - The First Episode",
         "KnS1"
@@ -37633,7 +37633,7 @@
         "カルテット！",
         "四重奏！"
       ],
-      "image": "https://t.vndb.org/cv/65/98565.jpg",
+      "image": "https://t.vndb.org/cv/54/86254.jpg",
       "subtitle": "リトルウィッチ",
       "path": "works/v82/"
     },
@@ -58780,7 +58780,7 @@
         "Prince of Tennis",
         "網球王子 心跳求生 Tie break ♡ game"
       ],
-      "image": "https://t.vndb.org/cv/71/99071.jpg",
+      "image": "https://t.vndb.org/cv/53/137853.jpg",
       "subtitle": "コナミ",
       "path": "works/v10044/"
     },
@@ -58871,7 +58871,7 @@
         "The Prince of Tennis Sweet School Festival 0-40 and more...",
         "Prince of the School Festival"
       ],
-      "image": "https://t.vndb.org/cv/28/132328.jpg",
+      "image": "https://t.vndb.org/cv/70/99070.jpg",
       "subtitle": "コナミ",
       "path": "works/v16438/"
     },
@@ -59422,6 +59422,346 @@
       "image": "https://t.vndb.org/cv/84/159484.jpg",
       "subtitle": "",
       "path": "works/v72140/"
+    },
+    {
+      "id": "v1054",
+      "type": "work",
+      "name": "乃木坂春香の秘密 こすぷれ、はじめました♥",
+      "aliases": [
+        "乃木坂春香の秘密 こすぷれ、はじめました♥",
+        "乃木坂春香の秘密 こすぷれ、はじめました♥",
+        "Nogizaka Haruka no Himitsu: Cosplay, Hajimemashita♥"
+      ],
+      "image": null,
+      "subtitle": "株式会社ブリッジ",
+      "path": "works/v1054/"
+    },
+    {
+      "id": "v1418",
+      "type": "work",
+      "name": "リトルアンカー",
+      "aliases": [
+        "リトルアンカー",
+        "リトルアンカー",
+        "Little Anchor"
+      ],
+      "image": "https://t.vndb.org/cv/88/90388.jpg",
+      "subtitle": "株式会社ブリッジ",
+      "path": "works/v1418/"
+    },
+    {
+      "id": "v4597",
+      "type": "work",
+      "name": "STORM LOVER",
+      "aliases": [
+        "STORM LOVER",
+        "STORM LOVER",
+        "StormLover",
+        "ストームラバー"
+      ],
+      "image": "https://t.vndb.org/cv/64/98164.jpg",
+      "subtitle": "株式会社ブリッジ",
+      "path": "works/v4597/"
+    },
+    {
+      "id": "v7316",
+      "type": "work",
+      "name": "日本之旅",
+      "aliases": [
+        "Go! Go! Nippon! ~My First Trip to Japan~",
+        "日本之旅",
+        "Go! Go! Nippon! ~My First Trip to Japan~",
+        "ゴ－！ゴ－！日本！",
+        "Go Go Japan!",
+        "GGN"
+      ],
+      "image": "https://t.vndb.org/cv/34/76334.jpg",
+      "subtitle": "OVERDRIVE",
+      "path": "works/v7316/"
+    },
+    {
+      "id": "v4349",
+      "type": "work",
+      "name": "ナコルル～あのひとからのおくりもの～",
+      "aliases": [
+        "ナコルル～あのひとからのおくりもの～",
+        "ナコルル～あのひとからのおくりもの～",
+        "Nakoruru ~Ano Hito kara no Okurimono~"
+      ],
+      "image": "https://t.vndb.org/cv/48/100648.jpg",
+      "subtitle": "有限会社インターレッツ",
+      "path": "works/v4349/"
+    },
+    {
+      "id": "v9630",
+      "type": "work",
+      "name": "性痕のク○イサー～聖乳貪淫～",
+      "aliases": [
+        "性痕のク○イサー～聖乳貪淫～",
+        "性痕のク○イサー～聖乳貪淫～",
+        "Seikon no Qw○ser ~Souma Donin~",
+        "The Qw*ser of Spermsplatter (Holy Covetous Cum)",
+        "Seikon no Qwaser ~Souma Donin~"
+      ],
+      "image": null,
+      "subtitle": "セイバーフィッシュ",
+      "path": "works/v9630/"
+    },
+    {
+      "id": "v11351",
+      "type": "work",
+      "name": "マク○スF～輪姦監獄の離移民船～",
+      "aliases": [
+        "マク○スF～輪姦監獄の離移民船～",
+        "マク○スF～輪姦監獄の離移民船～",
+        "Mac○ss F ~Rinkan Kangoku no Riiminsen~",
+        "Macross F ~Rinkan Kangoku no Riiminsen~",
+        "Macr*ss F -Immigrant ship as a gangbang jail-"
+      ],
+      "image": null,
+      "subtitle": "セイバーフィッシュ",
+      "path": "works/v11351/"
+    },
+    {
+      "id": "v11745",
+      "type": "work",
+      "name": "元,伝説の勇者達…",
+      "aliases": [
+        "元,伝説の勇者達…",
+        "元,伝説の勇者達…",
+        "Moto, Densetsu no Yuusha-tachi ...",
+        "Ex-legendary heroes..."
+      ],
+      "image": null,
+      "subtitle": "セイバーフィッシュ",
+      "path": "works/v11745/"
+    },
+    {
+      "id": "v11795",
+      "type": "work",
+      "name": "想い人がいる娘達がおじさんとエッチしてたらどう思う?-T●L●veる!-",
+      "aliases": [
+        "想い人がいる娘達がおじさんとエッチしてたらどう思う?-T●L●veる!-",
+        "想い人がいる娘達がおじさんとエッチしてたらどう思う?-T●L●veる!-",
+        "Omoibito ga Iru Musume-tachi ga Oji-san to Ecchi Shitetara dou Omou? -T* L*ve-ru!-",
+        "Omoibito ga Iru Musume-tachi ga Oji-san to Ecchi Shitetara dou Omou? -To Love-ru!-",
+        "Ojisan Has Sex With Girls Who Admire Someone Else... What Think You? -To L*ve-ru!-"
+      ],
+      "image": null,
+      "subtitle": "セイバーフィッシュ",
+      "path": "works/v11795/"
+    },
+    {
+      "id": "v15176",
+      "type": "work",
+      "name": "いきなりＨ -瞳が合っただけで欲情挑発即ハメ-",
+      "aliases": [
+        "いきなりＨ -瞳が合っただけで欲情挑発即ハメ-",
+        "いきなりＨ -瞳が合っただけで欲情挑発即ハメ-",
+        "Ikinari H -Hitomi ga Atta Dake de Yokujou Chouhatsu Soku Hame-",
+        "Spontaneous H -It's F*ck At First Glance-"
+      ],
+      "image": null,
+      "subtitle": "セイバーフィッシュ",
+      "path": "works/v15176/"
+    },
+    {
+      "id": "v516",
+      "type": "work",
+      "name": "シャッターチャンス・ラブ",
+      "aliases": [
+        "シャッターチャンス・ラブ",
+        "シャッターチャンス・ラブ",
+        "Shutterchance Love"
+      ],
+      "image": null,
+      "subtitle": "PUZZLEBOX / 有限会社スノーフレイク / 有限会社アールピーエム",
+      "path": "works/v516/"
+    },
+    {
+      "id": "v526",
+      "type": "work",
+      "name": "TACTICSBRID",
+      "aliases": [
+        "TACTICSBRID",
+        "TACTICSBRID",
+        "タクティクスブリッド",
+        "Tacticsbirds",
+        "Tactics birds"
+      ],
+      "image": null,
+      "subtitle": "BLIP",
+      "path": "works/v526/"
+    },
+    {
+      "id": "v830",
+      "type": "work",
+      "name": "萌日記",
+      "aliases": [
+        "萌日記",
+        "萌日記",
+        "Moe Nikki"
+      ],
+      "image": null,
+      "subtitle": "有限会社スノーフレイク",
+      "path": "works/v830/"
+    },
+    {
+      "id": "v1648",
+      "type": "work",
+      "name": "フォルト!!",
+      "aliases": [
+        "フォルト!!",
+        "フォルト!!",
+        "Fault!!"
+      ],
+      "image": null,
+      "subtitle": "Ciel / 有限会社アールピーエム",
+      "path": "works/v1648/"
+    },
+    {
+      "id": "v4820",
+      "type": "work",
+      "name": "超満淫 ～女子性奴車内調教～",
+      "aliases": [
+        "超満淫 ～女子性奴車内調教～",
+        "超満淫 ～女子性奴車内調教～",
+        "Chou Man'in ~Joshi Seido Shanai Choukyou~"
+      ],
+      "image": null,
+      "subtitle": "黒雛",
+      "path": "works/v4820/"
+    },
+    {
+      "id": "v8532",
+      "type": "work",
+      "name": "昼は別の顔",
+      "aliases": [
+        "昼は別の顔",
+        "昼は別の顔",
+        "Hiru wa Betsu no Kao",
+        "Behind the Mask"
+      ],
+      "image": null,
+      "subtitle": "でこポン!",
+      "path": "works/v8532/"
+    },
+    {
+      "id": "v10392",
+      "type": "work",
+      "name": "フォルト!!S（サービス）～新たなる恋敵（ライバル）～",
+      "aliases": [
+        "フォルト!!S（サービス）～新たなる恋敵（ライバル）～",
+        "フォルト!!S（サービス）～新たなる恋敵（ライバル）～",
+        "Fault!! Service ~Aratanaru Rival~"
+      ],
+      "image": null,
+      "subtitle": "Ciel / 有限会社アールピーエム",
+      "path": "works/v10392/"
+    },
+    {
+      "id": "v12588",
+      "type": "work",
+      "name": "サムライホルモン",
+      "aliases": [
+        "サムライホルモン",
+        "サムライホルモン",
+        "Samurai Hormone"
+      ],
+      "image": null,
+      "subtitle": "くらむちゃうだー / 有限会社スノーフレイク",
+      "path": "works/v12588/"
+    },
+    {
+      "id": "v16905",
+      "type": "work",
+      "name": "裏技スペクトラム",
+      "aliases": [
+        "裏技スペクトラム",
+        "裏技スペクトラム",
+        "Urawaza Spectrum"
+      ],
+      "image": null,
+      "subtitle": "くらむちゃうだー",
+      "path": "works/v16905/"
+    },
+    {
+      "id": "v18101",
+      "type": "work",
+      "name": "スタープラチナ",
+      "aliases": [
+        "スタープラチナ",
+        "スタープラチナ",
+        "Star Platinum"
+      ],
+      "image": null,
+      "subtitle": "有限会社カスタム",
+      "path": "works/v18101/"
+    },
+    {
+      "id": "v25330",
+      "type": "work",
+      "name": "エフィカス この想いを君に…",
+      "aliases": [
+        "エフィカス この想いを君に…",
+        "エフィカス この想いを君に…",
+        "Efficus: Kono Omoi o Kimi ni..."
+      ],
+      "image": "https://t.vndb.org/cv/66/120366.jpg",
+      "subtitle": "元気株式会社",
+      "path": "works/v25330/"
+    },
+    {
+      "id": "v8450",
+      "type": "work",
+      "name": "となりのプリンセスRolfee",
+      "aliases": [
+        "となりのプリンセスRolfee",
+        "となりのプリンセスRolfee",
+        "Tonari no Princess Rolfee"
+      ],
+      "image": "https://t.vndb.org/cv/33/99033.jpg",
+      "subtitle": "NECホームエレクトロニクス",
+      "path": "works/v8450/"
+    },
+    {
+      "id": "v4704",
+      "type": "work",
+      "name": "Natural2 -DUO-",
+      "aliases": [
+        "Natural2 -DUO-",
+        "Natural2 -DUO-",
+        "ナチュラル2 デュオ"
+      ],
+      "image": "https://t.vndb.org/cv/61/98861.jpg",
+      "subtitle": "フェアリーテール / 有限会社エムツー",
+      "path": "works/v4704/"
+    },
+    {
+      "id": "v16800",
+      "type": "work",
+      "name": "Tokyo School Life",
+      "aliases": [
+        "Tokyo School Life",
+        "Tokyo School Life",
+        "とーきょーすくーるらいふ",
+        "TSL"
+      ],
+      "image": "https://t.vndb.org/cv/08/78208.jpg",
+      "subtitle": "有限会社エムツー",
+      "path": "works/v16800/"
+    },
+    {
+      "id": "v19287",
+      "type": "work",
+      "name": "Malus Code",
+      "aliases": [
+        "Malus Code",
+        "Malus Code"
+      ],
+      "image": "https://t.vndb.org/cv/20/78220.jpg",
+      "subtitle": "有限会社エムツー",
+      "path": "works/v19287/"
     },
     {
       "id": "s722",
@@ -63019,6 +63359,105 @@
       "path": "staff/s11746/"
     },
     {
+      "id": "s6155",
+      "type": "staff",
+      "name": "安本 了",
+      "aliases": [
+        "Yasumoto Tooru",
+        "安本 了"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s6155/"
+    },
+    {
+      "id": "s6156",
+      "type": "staff",
+      "name": "たきもと まさし",
+      "aliases": [
+        "Takimoto Masashi",
+        "たきもと まさし"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s6156/"
+    },
+    {
+      "id": "s6157",
+      "type": "staff",
+      "name": "土屋 つかさ",
+      "aliases": [
+        "Tsuchiya Tsukasa",
+        "土屋 つかさ"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s6157/"
+    },
+    {
+      "id": "s8775",
+      "type": "staff",
+      "name": "甚六",
+      "aliases": [
+        "Jingrock",
+        "甚六"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s8775/"
+    },
+    {
+      "id": "s9952",
+      "type": "staff",
+      "name": "すずき めい",
+      "aliases": [
+        "Suzuki Mei",
+        "すずき めい"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s9952/"
+    },
+    {
+      "id": "s10852",
+      "type": "staff",
+      "name": "撫荒 武吉",
+      "aliases": [
+        "Nadeara Bukichi",
+        "撫荒 武吉"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s10852/"
+    },
+    {
+      "id": "s12438",
+      "type": "staff",
+      "name": "福田 知則",
+      "aliases": [
+        "Fukuda Tomonori",
+        "福田 知則"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s12438/"
+    },
+    {
+      "id": "s14439",
+      "type": "staff",
+      "name": "上野 こけもも‏",
+      "aliases": [
+        "Ueno Kokemomo",
+        "上野 こけもも‏"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s14439/"
+    },
+    {
+      "id": "s15534",
+      "type": "staff",
+      "name": "只野 和子",
+      "aliases": [
+        "Tadano Kazuko",
+        "只野 和子"
+      ],
+      "subtitle": "剧本作者 / 原画师",
+      "path": "staff/s15534/"
+    },
+    {
       "id": "p31674",
       "type": "producer",
       "name": "C#4R4CT3R",
@@ -63811,6 +64250,27 @@
       ],
       "subtitle": "制作商",
       "path": "producers/p27326/"
+    },
+    {
+      "id": "p10436",
+      "type": "producer",
+      "name": "Shiratamaco",
+      "aliases": [
+        "Shiratamaco"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p10436/"
+    },
+    {
+      "id": "p5008",
+      "type": "producer",
+      "name": "有限会社エムツー",
+      "aliases": [
+        "M2 Co., Ltd.",
+        "有限会社エムツー"
+      ],
+      "subtitle": "制作商",
+      "path": "producers/p5008/"
     }
   ]
 }
