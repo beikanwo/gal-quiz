@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T07:19:43.652Z",
+  "updatedAt": "2027-01-02T08:21:10.061Z",
   "entries": [
     {
       "id": "v69315",
@@ -1770,7 +1770,7 @@
         "Oyatsu no Jikan",
         "点心时间"
       ],
-      "image": "https://t.vndb.org/cv/68/60768.jpg",
+      "image": null,
       "subtitle": "Studio Ring",
       "path": "works/v5835/"
     },
@@ -8529,7 +8529,7 @@
         "秋之回忆～从今以后 again～"
       ],
       "image": "https://t.vndb.org/cv/94/113994.jpg",
-      "subtitle": "キッド / MAGES.",
+      "subtitle": "キッド",
       "path": "works/v1173/"
     },
     {
@@ -8580,7 +8580,7 @@
         "秋之回憶#5 安可"
       ],
       "image": "https://t.vndb.org/cv/60/77160.jpg",
-      "subtitle": "キッド / MAGES.",
+      "subtitle": "キッド",
       "path": "works/v1326/"
     },
     {
@@ -8595,7 +8595,7 @@
         "秋之回憶：雨後"
       ],
       "image": "https://t.vndb.org/cv/92/113992.jpg",
-      "subtitle": "キッド / MAGES.",
+      "subtitle": "キッド",
       "path": "works/v1331/"
     },
     {
@@ -13523,7 +13523,7 @@
         "Yukikoi Melt",
         "yukimel"
       ],
-      "image": "https://t.vndb.org/cv/67/95567.jpg",
+      "image": "https://t.vndb.org/cv/39/95939.jpg",
       "subtitle": "フロントウイング",
       "path": "works/v15064/"
     },
@@ -25520,7 +25520,7 @@
         "白1",
         "白色相簿1"
       ],
-      "image": "https://t.vndb.org/cv/04/78304.jpg",
+      "image": "https://t.vndb.org/cv/75/116575.jpg",
       "subtitle": "Leaf / AQUAPLUS",
       "path": "works/v236/"
     },
@@ -31032,11 +31032,12 @@
     {
       "id": "v978",
       "type": "work",
-      "name": "ＶＩＰＥＲ－ＣＴＲ ～あすか～",
+      "name": "VIPER-CTR ～あすか～",
       "aliases": [
-        "ＶＩＰＥＲ－ＣＴＲ ～あすか～",
-        "ＶＩＰＥＲ－ＣＴＲ ～あすか～",
+        "VIPER-CTR ～あすか～",
+        "VIPER-CTR ～あすか～",
         "Viper-CTR ~Asuka~",
+        "ＶＩＰＥＲ－ＣＴＲ ～あすか～",
         "VIPER CTR 〜明日香〜"
       ],
       "image": "https://t.vndb.org/cv/67/128367.jpg",
@@ -31138,7 +31139,7 @@
         "Jinmon Yuugi",
         "寻问游戏"
       ],
-      "image": "https://t.vndb.org/cv/25/11325.jpg",
+      "image": "https://t.vndb.org/cv/61/160461.jpg",
       "subtitle": "RED-ZONE",
       "path": "works/v8920/"
     },
@@ -41372,7 +41373,7 @@
         "Gun Knight Girl",
         "枪骑士少女"
       ],
-      "image": "https://t.vndb.org/cv/87/157787.jpg",
+      "image": "https://t.vndb.org/cv/44/89244.jpg",
       "subtitle": "きゃんでぃそふと",
       "path": "works/v10614/"
     },
@@ -46335,7 +46336,7 @@
         "Nanpa 1",
         "同级生Remake"
       ],
-      "image": "https://t.vndb.org/cv/79/78179.jpg",
+      "image": "https://t.vndb.org/cv/24/75624.jpg",
       "subtitle": "elf / FANZA GAMES / FG Remake",
       "path": "works/v34136/"
     },
@@ -59783,6 +59784,19 @@
       "image": "https://t.vndb.org/cv/20/78220.jpg",
       "subtitle": "有限会社エムツー",
       "path": "works/v19287/"
+    },
+    {
+      "id": "v61532",
+      "type": "work",
+      "name": "中国式相亲",
+      "aliases": [
+        "Matchmaking Inc.",
+        "中国式相亲",
+        "Matchmaking Inc."
+      ],
+      "image": "https://t.vndb.org/cv/74/122874.jpg",
+      "subtitle": "",
+      "path": "works/v61532/"
     },
     {
       "id": "s722",
